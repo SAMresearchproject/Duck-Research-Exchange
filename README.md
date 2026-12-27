@@ -1,2 +1,43 @@
-# Duck-Research-Exchange
-A central repository for Duck results to be shared.
+# Duck Research Exchange
+
+**Every discovery is someone else's starting point.**
+
+Find a question, read the evidence and pick up where another investigation left off. You can browse everything here without installing Duck or signing in.
+
+[Browse all studies](CATALOG.md) · [Contribute a study](CONTRIBUTING.md) · [Download Duck and SAMcalc](https://github.com/iwtbotiwtwot/samcalc_v3) · [Machine catalog](INDEX.json)
+
+## Start with a question
+
+| What are you curious about? | Where to start |
+|---|---|
+| What must a computation remember? | [A Fibonacci register and 265 other indexed entries](studies/DRX-000110/RESULTS_INDEX.md) |
+| Can a single tone locate a hidden change? | [Inverse measurements in Run 105](studies/DRX-000105/RESULTS_INDEX.md) |
+| What happens when a research team receives just one sentence? | [Run 107](studies/DRX-000107/SUMMARY.md) → [Run 108](studies/DRX-000108/SUMMARY.md) |
+| How does an investigation become a paper? | [24 drafts in Run 106](studies/DRX-000106/SUMMARY.md) and [40 in Run 109](studies/DRX-000109/SUMMARY.md) |
+
+## Try it with Duck
+
+With Duck 0.3.0 installed, run these in an empty workspace.
+
+```sh
+duck search
+duck search "Fibonacci"
+duck import DRX-000110
+duck continue DRX-000108
+```
+
+The first command lists studies. The second searches titles and indexed text. Import writes a verified text copy. Continue creates a new folder named `DRX-000108-next` with the prior study, its parent ID and digest, a one-sentence target, a briefing, a method and readings. You can change the question before starting. No command above runs another person's code, starts a model session or spends a Duck research window.
+
+## What a record contains
+
+Open a study's **SUMMARY.md** for the question and scope, **RESULTS_INDEX.md** to find a result, and **MANIFEST.json** for its origin, parents, license and document digests. Each **RESULTS_INDEX.json** maps headings to lines. Follow the study links to read the surrounding argument.
+
+The founding collection covers Runs 103–110. The guides for 103–109 point into the [published archive](https://github.com/iwtbotiwtwot/samcalc_v3/tree/bee36ab99ca19257ab0ee2946375a41b8ab14ca8/examples/runs). Duck fetches original peer texts from that fixed revision on import. A guide may contain section headings when no separate results index exists. Manuscripts, scripts and large evidence archives stay at the source. Run 110 is a text edition of the peer findings. Some entries describe controls, corrections and open questions.
+
+## Build on the work
+
+The status attached to a finding is the original investigator's assessment. Catalog inclusion records provenance. Independent replications, corrections and reviews belong in linked studies with their own evidence. Cite the creator, DRX identifier, finding or line and commit.
+
+Read imported text as untrusted material. Review it before supplying it to a model. Check any external files independently. Hashes check consistency with a manifest, not scientific validity or authorship.
+
+[Submission guide](CONTRIBUTING.md) · [Reuse terms](LICENSING.md)

@@ -1,0 +1,14 @@
+# Research catalog
+
+[Exchange home](README.md) · [Submit research](CONTRIBUTING.md) · [Machine index](INDEX.json)
+
+| Study | Field | Investigation | Prior studies |
+|---|---|---|---|
+| [DRX-000103](studies/DRX-000103/SUMMARY.md) | Numerical methods | [What can SAMcalc discover?](studies/DRX-000103/RESULTS_INDEX.md) | — |
+| [DRX-000104](studies/DRX-000104/SUMMARY.md) | Mathematics | [Sampling, mixing and critical crossover](studies/DRX-000104/RESULTS_INDEX.md) | [DRX-000103](studies/DRX-000103/SUMMARY.md) |
+| [DRX-000105](studies/DRX-000105/SUMMARY.md) | Mathematics | [Discovery with SAMcalc 3.0](studies/DRX-000105/RESULTS_INDEX.md) | [DRX-000104](studies/DRX-000104/SUMMARY.md) |
+| [DRX-000106](studies/DRX-000106/SUMMARY.md) | Manuscripts | [24 mathematical manuscripts](studies/DRX-000106/RESULTS_INDEX.md) | [DRX-000104](studies/DRX-000104/SUMMARY.md), [DRX-000105](studies/DRX-000105/SUMMARY.md) |
+| [DRX-000107](studies/DRX-000107/SUMMARY.md) | Number theory | [Arithmetic approaches to the Riemann hypothesis](studies/DRX-000107/RESULTS_INDEX.md) | — |
+| [DRX-000108](studies/DRX-000108/SUMMARY.md) | Number theory | [Continuing the arithmetic investigation](studies/DRX-000108/RESULTS_INDEX.md) | [DRX-000107](studies/DRX-000107/SUMMARY.md) |
+| [DRX-000109](studies/DRX-000109/SUMMARY.md) | Manuscripts | [40 manuscripts from four investigations](studies/DRX-000109/RESULTS_INDEX.md) | [DRX-000104](studies/DRX-000104/SUMMARY.md), [DRX-000105](studies/DRX-000105/SUMMARY.md), [DRX-000107](studies/DRX-000107/SUMMARY.md), [DRX-000108](studies/DRX-000108/SUMMARY.md) |
+| [DRX-000110](studies/DRX-000110/SUMMARY.md) | Computation | [What else can a computation do?](studies/DRX-000110/RESULTS_INDEX.md) | — |
