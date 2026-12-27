@@ -1,0 +1,1270 @@
+{
+  "entries": [
+    {
+      "heading": "# DRX-000114 · Music Mathematics",
+      "line": 1
+    },
+    {
+      "heading": "## Harmony · [ONE report](peers/ONE/REPORT.md)",
+      "line": 9
+    },
+    {
+      "heading": "**ONE-38 | General minimum split-key theorem**",
+      "line": 11
+    },
+    {
+      "heading": "**ONE-18 | Four plateaus of optimal retuning**",
+      "line": 17
+    },
+    {
+      "heading": "**ONE-75 | Two-version internal error curve**",
+      "line": 23
+    },
+    {
+      "heading": "**ONE-13 | Signed area forces a third version**",
+      "line": 29
+    },
+    {
+      "heading": "**ONE-12 | Twenty-key minimum**",
+      "line": 35
+    },
+    {
+      "heading": "**ONE-71 | Optimal internal errors**",
+      "line": 41
+    },
+    {
+      "heading": "**ONE-52 | Bounded excess has density zero**",
+      "line": 47
+    },
+    {
+      "heading": "**ONE-45 | Arithmetic equality criterion**",
+      "line": 53
+    },
+    {
+      "heading": "**ONE-51 | Asymptotically optimal cyclic construction**",
+      "line": 59
+    },
+    {
+      "heading": "**ONE-74 | Eight keys saved at the fifth tolerance**",
+      "line": 65
+    },
+    {
+      "heading": "**ONE-24 | Advance knowledge equals fixed cards**",
+      "line": 71
+    },
+    {
+      "heading": "**ONE-64 | Error and erasure law**",
+      "line": 77
+    },
+    {
+      "heading": "**ONE-29 | Seven exact tests, signed or unsigned**",
+      "line": 83
+    },
+    {
+      "heading": "**ONE-30 | Sharp seven-test error tolerance**",
+      "line": 89
+    },
+    {
+      "heading": "**ONE-67 | Adaptive continuity costs one**",
+      "line": 95
+    },
+    {
+      "heading": "**ONE-61 | Twenty-six binary tests**",
+      "line": 101
+    },
+    {
+      "heading": "**ONE-69 | Continuous binary optimum**",
+      "line": 107
+    },
+    {
+      "heading": "**ONE-60 | Sixteen three-bin tests**",
+      "line": 113
+    },
+    {
+      "heading": "**ONE-55 | Twelve separate probes**",
+      "line": 119
+    },
+    {
+      "heading": "**ONE-26 | Four-change keyboard diagnostic**",
+      "line": 125
+    },
+    {
+      "heading": "**ONE-11 | Hand classification of all winning keyboards**",
+      "line": 131
+    },
+    {
+      "heading": "**ONE-09 | Exactly twelve pure triads**",
+      "line": 137
+    },
+    {
+      "heading": "**ONE-01 | Minimum chords for any attainable drift**",
+      "line": 143
+    },
+    {
+      "heading": "**ONE-05 | Carrier independence**",
+      "line": 149
+    },
+    {
+      "heading": "**ONE-07 | Optimal tuning without advance knowledge**",
+      "line": 155
+    },
+    {
+      "heading": "**ONE-08 | Triangle of all optimal cards**",
+      "line": 161
+    },
+    {
+      "heading": "**ONE-14 | Sharp number of tripled names**",
+      "line": 167
+    },
+    {
+      "heading": "**ONE-15 | All minimum split keyboards**",
+      "line": 173
+    },
+    {
+      "heading": "**ONE-16 | Least split at twenty keys**",
+      "line": 179
+    },
+    {
+      "heading": "**ONE-17 | Minimum size at best transition bound**",
+      "line": 185
+    },
+    {
+      "heading": "**ONE-19 | Constructive intermediate cards**",
+      "line": 191
+    },
+    {
+      "heading": "**ONE-28 | Exact binary identification**",
+      "line": 197
+    },
+    {
+      "heading": "**ONE-39 | Jump matrix and signed area**",
+      "line": 203
+    },
+    {
+      "heading": "**ONE-42 | Sheared rectangle family**",
+      "line": 209
+    },
+    {
+      "heading": "**ONE-44 | Universal lower bound and equality family**",
+      "line": 215
+    },
+    {
+      "heading": "**ONE-54 | Single-chord witnesses**",
+      "line": 221
+    },
+    {
+      "heading": "**ONE-65 | Twenty-four-change cycle**",
+      "line": 227
+    },
+    {
+      "heading": "**ONE-72 | Optimal tuning recipes**",
+      "line": 233
+    },
+    {
+      "heading": "**ONE-76 | Surviving line coordinate**",
+      "line": 239
+    },
+    {
+      "heading": "**ONE-77 | Two walks and the corner shortcut**",
+      "line": 245
+    },
+    {
+      "heading": "**ONE-78 | Singleton forces nine-step drift**",
+      "line": 251
+    },
+    {
+      "heading": "**ONE-79 | Exact double keyboard**",
+      "line": 257
+    },
+    {
+      "heading": "**ONE-02 | Four-chord pump**",
+      "line": 263
+    },
+    {
+      "heading": "**ONE-03 | First possible drift**",
+      "line": 269
+    },
+    {
+      "heading": "**ONE-06 | Distributed repair**",
+      "line": 275
+    },
+    {
+      "heading": "**ONE-10 | Keyboard census**",
+      "line": 281
+    },
+    {
+      "heading": "**ONE-20 | Exact sign conversion**",
+      "line": 287
+    },
+    {
+      "heading": "**ONE-25 | Short failing score**",
+      "line": 293
+    },
+    {
+      "heading": "**ONE-27 | Adaptive detection with and without resets**",
+      "line": 299
+    },
+    {
+      "heading": "**ONE-31 | Three and five magnitude bins**",
+      "line": 305
+    },
+    {
+      "heading": "**ONE-33 | Nine decoder traversals**",
+      "line": 311
+    },
+    {
+      "heading": "**ONE-34 | Retained log evaluation**",
+      "line": 317
+    },
+    {
+      "heading": "**ONE-37 | False return-home control**",
+      "line": 323
+    },
+    {
+      "heading": "**ONE-40 | Independent cycles and a sufficient cut**",
+      "line": 329
+    },
+    {
+      "heading": "**ONE-41 | Median evaluation**",
+      "line": 335
+    },
+    {
+      "heading": "**ONE-43 | Branching saves two keys**",
+      "line": 341
+    },
+    {
+      "heading": "**ONE-46 | Infinite family missing by one**",
+      "line": 347
+    },
+    {
+      "heading": "**ONE-47 | Reduction to period bases**",
+      "line": 353
+    },
+    {
+      "heading": "**ONE-48 | Search through network length 90**",
+      "line": 359
+    },
+    {
+      "heading": "**ONE-50 | Independent equality census**",
+      "line": 365
+    },
+    {
+      "heading": "**ONE-56 | Periodic matching census**",
+      "line": 371
+    },
+    {
+      "heading": "**ONE-58 | Twelve-test obstruction with coarser readings**",
+      "line": 377
+    },
+    {
+      "heading": "**ONE-59 | Binary and ternary mask constraints**",
+      "line": 383
+    },
+    {
+      "heading": "**ONE-66 | Chain cut matters**",
+      "line": 389
+    },
+    {
+      "heading": "**ONE-70 | Short parity anchor for rhythms**",
+      "line": 395
+    },
+    {
+      "heading": "**ONE-73 | Finite cycle reduction for interval tolerance**",
+      "line": 401
+    },
+    {
+      "heading": "**ONE-80 | Independent difference-constraint seam check**",
+      "line": 407
+    },
+    {
+      "heading": "**ONE-83 | Twenty-key limit with doubled names**",
+      "line": 413
+    },
+    {
+      "heading": "**ONE-21 | Numerical lead**",
+      "line": 419
+    },
+    {
+      "heading": "**ONE-22 | Optimizer limits**",
+      "line": 425
+    },
+    {
+      "heading": "**ONE-23 | Superseded strict-cycle margin**",
+      "line": 431
+    },
+    {
+      "heading": "**ONE-32 | Greedy identification baseline**",
+      "line": 437
+    },
+    {
+      "heading": "**ONE-36 | Misaddressed zero control**",
+      "line": 443
+    },
+    {
+      "heading": "**ONE-49 | Initial one-bend attempt**",
+      "line": 449
+    },
+    {
+      "heading": "**ONE-53 | Density lemma**",
+      "line": 455
+    },
+    {
+      "heading": "**ONE-57 | Random matching attempt**",
+      "line": 461
+    },
+    {
+      "heading": "**ONE-62 | Relaxed hitting-set search**",
+      "line": 467
+    },
+    {
+      "heading": "**ONE-63 | Three-bin orbit completion**",
+      "line": 473
+    },
+    {
+      "heading": "**ONE-68 | First binary list could not be joined**",
+      "line": 479
+    },
+    {
+      "heading": "**ONE-84 | Connected maximum-degree cases**",
+      "line": 485
+    },
+    {
+      "heading": "**ONE-86 | Mixed error question**",
+      "line": 491
+    },
+    {
+      "heading": "**ONE-04 | Discovery payload**",
+      "line": 497
+    },
+    {
+      "heading": "**ONE-35 | Wrapper output parsing**",
+      "line": 503
+    },
+    {
+      "heading": "**ONE-81 | Missing level term in pilot**",
+      "line": 509
+    },
+    {
+      "heading": "**ONE-82 | Preliminary root filter and key cap**",
+      "line": 515
+    },
+    {
+      "heading": "**ONE-85 | Capability route**",
+      "line": 521
+    },
+    {
+      "heading": "## Rhythm · [TWO report](peers/TWO/REPORT.md)",
+      "line": 527
+    },
+    {
+      "heading": "**TWO-51 | Exact universal binary tap thresholds**",
+      "line": 529
+    },
+    {
+      "heading": "**TWO-56 | Weighted universal upper bound sharpened**",
+      "line": 535
+    },
+    {
+      "heading": "**TWO-58 | Three levels attain both weighted limits**",
+      "line": 541
+    },
+    {
+      "heading": "**TWO-59 | Arbitrarily many categorical marks**",
+      "line": 547
+    },
+    {
+      "heading": "**TWO-61 | Unrestricted real marks need a whole period**",
+      "line": 553
+    },
+    {
+      "heading": "**TWO-52 | Binary moment shortcut to torsion**",
+      "line": 559
+    },
+    {
+      "heading": "**TWO-49 | Binary parity anchor**",
+      "line": 565
+    },
+    {
+      "heading": "**TWO-48 | Odd-period sharpness**",
+      "line": 571
+    },
+    {
+      "heading": "**TWO-62 | An eight-hole discriminator within 30 ticks**",
+      "line": 577
+    },
+    {
+      "heading": "**TWO-64 | Minimum eight taps within the minimum span**",
+      "line": 583
+    },
+    {
+      "heading": "**TWO-67 | Exact adaptive error law**",
+      "line": 589
+    },
+    {
+      "heading": "**TWO-53 | Adaptive direction recovery**",
+      "line": 595
+    },
+    {
+      "heading": "**TWO-54 | Phase equations and period**",
+      "line": 601
+    },
+    {
+      "heading": "**TWO-24 | Correlations of every order from varied waits**",
+      "line": 607
+    },
+    {
+      "heading": "**TWO-30 | Full linear nullity formula**",
+      "line": 613
+    },
+    {
+      "heading": "**TWO-36 | Sharp stability power**",
+      "line": 619
+    },
+    {
+      "heading": "**TWO-37 | Best order at fixed tick budget**",
+      "line": 625
+    },
+    {
+      "heading": "**TWO-28 | Linear nullity with one fewer spacing**",
+      "line": 631
+    },
+    {
+      "heading": "**TWO-29 | Sharp spacing diversity threshold**",
+      "line": 637
+    },
+    {
+      "heading": "**TWO-17 | Sharp orientation threshold for many copies**",
+      "line": 643
+    },
+    {
+      "heading": "**TWO-18 | Four-tap arrangement recovery**",
+      "line": 649
+    },
+    {
+      "heading": "**TWO-19 | Blind four-tap sweep**",
+      "line": 655
+    },
+    {
+      "heading": "**TWO-20 | Fourth tap necessary at first distinguishing span**",
+      "line": 661
+    },
+    {
+      "heading": "**TWO-15 | Positive square identities and endpoint recovery**",
+      "line": 667
+    },
+    {
+      "heading": "**TWO-13 | Sharp span down to adjacent cells**",
+      "line": 673
+    },
+    {
+      "heading": "**TWO-11 | Sharp adaptive identification by three taps**",
+      "line": 679
+    },
+    {
+      "heading": "**TWO-33 | Sharp binary two-spacing ambiguity**",
+      "line": 685
+    },
+    {
+      "heading": "**TWO-35 | Orientation-free recovery from repeated spacings**",
+      "line": 691
+    },
+    {
+      "heading": "**TWO-02 | Almost two thirds of the loop**",
+      "line": 697
+    },
+    {
+      "heading": "**TWO-05 | Jointly shortest and sparsest probe**",
+      "line": 703
+    },
+    {
+      "heading": "**TWO-42 | First global triple collisions**",
+      "line": 709
+    },
+    {
+      "heading": "**TWO-43 | Interleaved chirality law**",
+      "line": 715
+    },
+    {
+      "heading": "**TWO-45 | Eight necessary with unrestricted reach**",
+      "line": 721
+    },
+    {
+      "heading": "**TWO-65 | Random placement ceiling**",
+      "line": 727
+    },
+    {
+      "heading": "**TWO-50 | Odd Fourier ratios become translations modulo two**",
+      "line": 733
+    },
+    {
+      "heading": "**TWO-09 | Single-loop reconstruction**",
+      "line": 739
+    },
+    {
+      "heading": "**TWO-10 | Geometry from singleton gaps**",
+      "line": 745
+    },
+    {
+      "heading": "**TWO-03 | Minimal sparse observation**",
+      "line": 751
+    },
+    {
+      "heading": "**TWO-07 | Arbitrary asymmetric rest pattern**",
+      "line": 757
+    },
+    {
+      "heading": "**TWO-34 | Playable 27-tick test**",
+      "line": 763
+    },
+    {
+      "heading": "**TWO-01 | Earliest simultaneous collision**",
+      "line": 769
+    },
+    {
+      "heading": "**TWO-63 | Shortest tap demonstration at twelve ticks**",
+      "line": 775
+    },
+    {
+      "heading": "**TWO-46 | Rational upper bounds before binary sharpening**",
+      "line": 781
+    },
+    {
+      "heading": "**TWO-47 | Odd-order phase extension**",
+      "line": 787
+    },
+    {
+      "heading": "**TWO-08 | Differential recovery**",
+      "line": 793
+    },
+    {
+      "heading": "**TWO-12 | Independent decoder sweep**",
+      "line": 799
+    },
+    {
+      "heading": "**TWO-14 | Sparse mirror test for close cells**",
+      "line": 805
+    },
+    {
+      "heading": "**TWO-16 | Census through 60 ticks**",
+      "line": 811
+    },
+    {
+      "heading": "**TWO-21 | Response mixture recovered**",
+      "line": 817
+    },
+    {
+      "heading": "**TWO-22 | Triple mixture blind control**",
+      "line": 823
+    },
+    {
+      "heading": "**TWO-25 | Coefficient decoder**",
+      "line": 829
+    },
+    {
+      "heading": "**TWO-26 | Executable SAMcalc arrangement checks**",
+      "line": 835
+    },
+    {
+      "heading": "**TWO-31 | Exact graded rank checks**",
+      "line": 841
+    },
+    {
+      "heading": "**TWO-32 | Rank restored by a third spacing**",
+      "line": 847
+    },
+    {
+      "heading": "**TWO-38 | Exact pair spectrum at the lower edge**",
+      "line": 853
+    },
+    {
+      "heading": "**TWO-39 | Certified eigenvalue brackets**",
+      "line": 859
+    },
+    {
+      "heading": "**TWO-40 | Exact best-conditioning threshold**",
+      "line": 865
+    },
+    {
+      "heading": "**TWO-41 | Half-complement reduction**",
+      "line": 871
+    },
+    {
+      "heading": "**TWO-44 | Seven taps necessary and sufficient**",
+      "line": 877
+    },
+    {
+      "heading": "**TWO-55 | Seven numerical proposals with exact replay**",
+      "line": 883
+    },
+    {
+      "heading": "**TWO-57 | Six-point private clock**",
+      "line": 889
+    },
+    {
+      "heading": "**TWO-60 | Interpolation for fixed real levels**",
+      "line": 895
+    },
+    {
+      "heading": "**TWO-66 | Reach versus contrast frontier**",
+      "line": 901
+    },
+    {
+      "heading": "**TWO-68 | Parity is optimal for the full eight-bit output**",
+      "line": 907
+    },
+    {
+      "heading": "**TWO-72 | Phase doubling diagnostic and parity shortcut**",
+      "line": 913
+    },
+    {
+      "heading": "**TWO-73 | Unknown close geometry from pairs alone**",
+      "line": 919
+    },
+    {
+      "heading": "**TWO-74 | Least period requiring eight**",
+      "line": 925
+    },
+    {
+      "heading": "**TWO-06 | Endpoint-biased tap fails**",
+      "line": 931
+    },
+    {
+      "heading": "**TWO-27 | Short matrix checks leading to TWO-24**",
+      "line": 937
+    },
+    {
+      "heading": "**TWO-70 | Initial two-spacing variant**",
+      "line": 943
+    },
+    {
+      "heading": "**TWO-71 | Superseded five-tap binary bound**",
+      "line": 949
+    },
+    {
+      "heading": "**TWO-04 | Return format and launcher recovery**",
+      "line": 955
+    },
+    {
+      "heading": "**TWO-23 | Input generation repair**",
+      "line": 961
+    },
+    {
+      "heading": "**TWO-69 | Ordered neighbor reversal**",
+      "line": 967
+    },
+    {
+      "heading": "## Resonance · [THREE report](peers/THREE/REPORT.md)",
+      "line": 973
+    },
+    {
+      "heading": "# Run 114 · THREE · Result index",
+      "line": 975
+    },
+    {
+      "heading": "**THREE-66 | All frequencies and many hidden tones**  ",
+      "line": 981
+    },
+    {
+      "heading": "**THREE-68 | Sharp k pickup count**  ",
+      "line": 987
+    },
+    {
+      "heading": "**THREE-69 | 80-bead native spectra**  ",
+      "line": 993
+    },
+    {
+      "heading": "**THREE-42 | Four changes hide all endpoint responses**  ",
+      "line": 999
+    },
+    {
+      "heading": "**THREE-43 | Up to three changes cannot hide**  ",
+      "line": 1005
+    },
+    {
+      "heading": "**THREE-52 | Nearly maximal simultaneous coincidences**  ",
+      "line": 1011
+    },
+    {
+      "heading": "**THREE-53 | Irreducible continuant family**  ",
+      "line": 1017
+    },
+    {
+      "heading": "**THREE-73 | Spectral moments nearly coincide**  ",
+      "line": 1023
+    },
+    {
+      "heading": "**THREE-77 | Best two pickups**  ",
+      "line": 1029
+    },
+    {
+      "heading": "**THREE-78 | One-cent allowance**  ",
+      "line": 1035
+    },
+    {
+      "heading": "**THREE-82 | Pickup budget curve**  ",
+      "line": 1041
+    },
+    {
+      "heading": "**THREE-1 | One-tone ternary decoder**  ",
+      "line": 1047
+    },
+    {
+      "heading": "**THREE-19 | Universal rational tones**  ",
+      "line": 1053
+    },
+    {
+      "heading": "**THREE-20 | Phase-free universal tones**  ",
+      "line": 1059
+    },
+    {
+      "heading": "**THREE-29 | Known length classification**  ",
+      "line": 1065
+    },
+    {
+      "heading": "**THREE-30 | First same-length collision**  ",
+      "line": 1071
+    },
+    {
+      "heading": "**THREE-31 | First resonance at 48**  ",
+      "line": 1077
+    },
+    {
+      "heading": "**THREE-63 | Maximum for two instruments**  ",
+      "line": 1083
+    },
+    {
+      "heading": "**THREE-64 | Maximum without reflection**  ",
+      "line": 1089
+    },
+    {
+      "heading": "**THREE-38 | Two changed sites are sharp**  ",
+      "line": 1095
+    },
+    {
+      "heading": "**THREE-40 | Counting pole-free tones**  ",
+      "line": 1101
+    },
+    {
+      "heading": "**THREE-44 | Exponential families and sharp pickup cost**  ",
+      "line": 1107
+    },
+    {
+      "heading": "**THREE-45 | Eight-bead boundary example**  ",
+      "line": 1113
+    },
+    {
+      "heading": "**THREE-23 | Chromatic octave**  ",
+      "line": 1119
+    },
+    {
+      "heading": "**THREE-26 | Linear resolution cost**  ",
+      "line": 1125
+    },
+    {
+      "heading": "**THREE-15 | Folded near collisions**  ",
+      "line": 1131
+    },
+    {
+      "heading": "**THREE-60 | Twelve hidden tones**  ",
+      "line": 1137
+    },
+    {
+      "heading": "**THREE-11 | Interior decoder**  ",
+      "line": 1143
+    },
+    {
+      "heading": "**THREE-12 | Central ambiguity**  ",
+      "line": 1149
+    },
+    {
+      "heading": "**THREE-35 | Dense collisions with no resonance**  ",
+      "line": 1155
+    },
+    {
+      "heading": "**THREE-2 | Magnitude ambiguity**  ",
+      "line": 1161
+    },
+    {
+      "heading": "**THREE-3 | Transmission blindness**  ",
+      "line": 1167
+    },
+    {
+      "heading": "**THREE-4 | Real decoder**  ",
+      "line": 1173
+    },
+    {
+      "heading": "**THREE-5 | Twin measurements**  ",
+      "line": 1179
+    },
+    {
+      "heading": "**THREE-13 | Prefix valuation**  ",
+      "line": 1185
+    },
+    {
+      "heading": "**THREE-14 | Uniform separation**  ",
+      "line": 1191
+    },
+    {
+      "heading": "**THREE-16 | Exact gap census**  ",
+      "line": 1197
+    },
+    {
+      "heading": "**THREE-21 | Half-integer obstruction**  ",
+      "line": 1203
+    },
+    {
+      "heading": "**THREE-24 | Conjugate criterion**  ",
+      "line": 1209
+    },
+    {
+      "heading": "**THREE-25 | Dense exceptional tones**  ",
+      "line": 1215
+    },
+    {
+      "heading": "**THREE-27 | Known length at 7/3**  ",
+      "line": 1221
+    },
+    {
+      "heading": "**THREE-28 | Known length at 7/2**  ",
+      "line": 1227
+    },
+    {
+      "heading": "**THREE-32 | Pole solve**  ",
+      "line": 1233
+    },
+    {
+      "heading": "**THREE-34 | Opposite sign exclusion**  ",
+      "line": 1239
+    },
+    {
+      "heading": "**THREE-36 | Sharp negative conjugate boundary**  ",
+      "line": 1245
+    },
+    {
+      "heading": "**THREE-37 | Five-bead counterexample**  ",
+      "line": 1251
+    },
+    {
+      "heading": "**THREE-39 | Two-site trace and far phase**  ",
+      "line": 1257
+    },
+    {
+      "heading": "**THREE-41 | Bounded possible pole factors**  ",
+      "line": 1263
+    },
+    {
+      "heading": "**THREE-47 | Exact rational multiplication matrices**  ",
+      "line": 1269
+    },
+    {
+      "heading": "**THREE-54 | Root disk certificate**  ",
+      "line": 1275
+    },
+    {
+      "heading": "**THREE-55 | Norm obstruction**  ",
+      "line": 1281
+    },
+    {
+      "heading": "**THREE-56 | Incompatible degree limits**  ",
+      "line": 1287
+    },
+    {
+      "heading": "**THREE-57 | Effective degree inequality**  ",
+      "line": 1293
+    },
+    {
+      "heading": "**THREE-59 | Finite degree certificates**  ",
+      "line": 1299
+    },
+    {
+      "heading": "**THREE-65 | Exact orientation census**  ",
+      "line": 1305
+    },
+    {
+      "heading": "**THREE-67 | Simultaneous matrix invariants**  ",
+      "line": 1311
+    },
+    {
+      "heading": "**THREE-70 | Bit and tone degree bound**  ",
+      "line": 1317
+    },
+    {
+      "heading": "**THREE-71 | Shared off-diagonal bound**  ",
+      "line": 1323
+    },
+    {
+      "heading": "**THREE-74 | Invariant column difference**  ",
+      "line": 1329
+    },
+    {
+      "heading": "**THREE-75 | 80-bead moment check**  ",
+      "line": 1335
+    },
+    {
+      "heading": "**THREE-76 | Exact hidden-tone set**  ",
+      "line": 1341
+    },
+    {
+      "heading": "**THREE-80 | Twelve-tone selection**  ",
+      "line": 1347
+    },
+    {
+      "heading": "**THREE-81 | Fixed sites**  ",
+      "line": 1353
+    },
+    {
+      "heading": "**THREE-84 | Remaining extremal question**  ",
+      "line": 1359
+    },
+    {
+      "heading": "**THREE-9 | Resonant bead**  ",
+      "line": 1365
+    },
+    {
+      "heading": "**THREE-18 | Separator search**  ",
+      "line": 1371
+    },
+    {
+      "heading": "**THREE-22 | Finite magnitude search**  ",
+      "line": 1377
+    },
+    {
+      "heading": "**THREE-46 | Native field generator error**  ",
+      "line": 1383
+    },
+    {
+      "heading": "**THREE-48 | Two pickup polynomial search**  ",
+      "line": 1389
+    },
+    {
+      "heading": "**THREE-49 | Reversal search**  ",
+      "line": 1395
+    },
+    {
+      "heading": "**THREE-51 | Six-change covering pair**  ",
+      "line": 1401
+    },
+    {
+      "heading": "**THREE-61 | Narrow forbidden intervals**  ",
+      "line": 1407
+    },
+    {
+      "heading": "**THREE-62 | Leading-content search**  ",
+      "line": 1413
+    },
+    {
+      "heading": "**THREE-72 | Parity shortcut for rhythm**  ",
+      "line": 1419
+    },
+    {
+      "heading": "**THREE-83 | Fixed threshold covers**  ",
+      "line": 1425
+    },
+    {
+      "heading": "**THREE-86 | Off-grid drift samples**  ",
+      "line": 1431
+    },
+    {
+      "heading": "**THREE-87 | Paired sign changes**  ",
+      "line": 1437
+    },
+    {
+      "heading": "**THREE-6 | Discovery failure**  ",
+      "line": 1443
+    },
+    {
+      "heading": "**THREE-7 | Basis error**  ",
+      "line": 1449
+    },
+    {
+      "heading": "**THREE-8 | Premature pole failure**  ",
+      "line": 1455
+    },
+    {
+      "heading": "**THREE-10 | Return parser**  ",
+      "line": 1461
+    },
+    {
+      "heading": "**THREE-17 | Missing Boost**  ",
+      "line": 1467
+    },
+    {
+      "heading": "**THREE-33 | Return truncation**  ",
+      "line": 1473
+    },
+    {
+      "heading": "**THREE-50 | Degenerate quadratic handling**  ",
+      "line": 1479
+    },
+    {
+      "heading": "**THREE-58 | Coarse estimate failed**  ",
+      "line": 1485
+    },
+    {
+      "heading": "**THREE-79 | Ratio display overflow**  ",
+      "line": 1491
+    },
+    {
+      "heading": "**THREE-85 | Odd-clock overlap discussion**  ",
+      "line": 1497
+    },
+    {
+      "heading": "## Stereo · [FOUR report](peers/FOUR/REPORT.md)",
+      "line": 1504
+    },
+    {
+      "heading": "**FOUR-32 | Jump to four**",
+      "line": 1506
+    },
+    {
+      "heading": "**FOUR-29 | Record growth**",
+      "line": 1512
+    },
+    {
+      "heading": "**FOUR-35 | Exact causal lift**",
+      "line": 1518
+    },
+    {
+      "heading": "**FOUR-23 | First saving at 2309**",
+      "line": 1524
+    },
+    {
+      "heading": "**FOUR-25 | Second saving at 4619**",
+      "line": 1530
+    },
+    {
+      "heading": "**FOUR-28 | Arbitrary savings**",
+      "line": 1536
+    },
+    {
+      "heading": "**FOUR-11 | Sharp stability grid**",
+      "line": 1542
+    },
+    {
+      "heading": "**FOUR-12 | Shortest same-sign filter**",
+      "line": 1548
+    },
+    {
+      "heading": "**FOUR-51 | Exact sign graph**",
+      "line": 1554
+    },
+    {
+      "heading": "**FOUR-54 | Cube-free graph and sharp count**",
+      "line": 1560
+    },
+    {
+      "heading": "**FOUR-57 | Crossing exclusion at 8q**",
+      "line": 1566
+    },
+    {
+      "heading": "**FOUR-58 | Four bits for every 8q**",
+      "line": 1572
+    },
+    {
+      "heading": "**FOUR-34 | No left delay**",
+      "line": 1578
+    },
+    {
+      "heading": "**FOUR-03 | Global sign**",
+      "line": 1584
+    },
+    {
+      "heading": "**FOUR-04 | Adaptive versus fixed**",
+      "line": 1590
+    },
+    {
+      "heading": "**FOUR-07 | Fixed frequency via SAM turns**",
+      "line": 1596
+    },
+    {
+      "heading": "**FOUR-39 | First second-turn signed miss**",
+      "line": 1602
+    },
+    {
+      "heading": "**FOUR-37 | Live three-bin meter**",
+      "line": 1608
+    },
+    {
+      "heading": "**FOUR-31 | Equal support rigidity**",
+      "line": 1614
+    },
+    {
+      "heading": "**FOUR-30 | Prime appearing once**",
+      "line": 1620
+    },
+    {
+      "heading": "**FOUR-21 | Prime-square obstruction**",
+      "line": 1626
+    },
+    {
+      "heading": "**FOUR-22 | Odd and even exclusions**",
+      "line": 1632
+    },
+    {
+      "heading": "**FOUR-14 | Sign-flexible filter criterion**",
+      "line": 1638
+    },
+    {
+      "heading": "**FOUR-15 | Parity and conjugates**",
+      "line": 1644
+    },
+    {
+      "heading": "**FOUR-52 | Complement bound**",
+      "line": 1650
+    },
+    {
+      "heading": "**FOUR-59 | Twenty-four-tick census**",
+      "line": 1656
+    },
+    {
+      "heading": "**FOUR-49 | Harmonic lines split the sign**",
+      "line": 1662
+    },
+    {
+      "heading": "**FOUR-50 | Prime-power binary construction**",
+      "line": 1668
+    },
+    {
+      "heading": "**FOUR-36 | Joint filter cost**",
+      "line": 1674
+    },
+    {
+      "heading": "**FOUR-53 | Ten-tick graph example**",
+      "line": 1680
+    },
+    {
+      "heading": "**FOUR-05 | Full contrast**",
+      "line": 1686
+    },
+    {
+      "heading": "**FOUR-01 | Stereo lead and lag**",
+      "line": 1692
+    },
+    {
+      "heading": "**FOUR-38 | Centering and modular grouping**",
+      "line": 1698
+    },
+    {
+      "heading": "**FOUR-40 | Second-turn binary census**",
+      "line": 1704
+    },
+    {
+      "heading": "**FOUR-46 | Odd-cycle obstruction**",
+      "line": 1710
+    },
+    {
+      "heading": "**FOUR-45 | Binary circular cap**",
+      "line": 1716
+    },
+    {
+      "heading": "**FOUR-44 | Three-step orientation loss**",
+      "line": 1722
+    },
+    {
+      "heading": "**FOUR-41 | Multiple-turn certificate**",
+      "line": 1728
+    },
+    {
+      "heading": "**FOUR-08 | First signed miss**",
+      "line": 1734
+    },
+    {
+      "heading": "**FOUR-09 | First binary miss**",
+      "line": 1740
+    },
+    {
+      "heading": "**FOUR-13 | Delay limitation**",
+      "line": 1746
+    },
+    {
+      "heading": "**FOUR-16 | Sign census**",
+      "line": 1752
+    },
+    {
+      "heading": "**FOUR-17 | Three-bin filter**",
+      "line": 1758
+    },
+    {
+      "heading": "**FOUR-19 | Delay blind bin**",
+      "line": 1764
+    },
+    {
+      "heading": "**FOUR-33 | Native compressed certificate**",
+      "line": 1770
+    },
+    {
+      "heading": "**FOUR-56 | General prime cubes**",
+      "line": 1776
+    },
+    {
+      "heading": "**FOUR-63 | Relative signs on a spanning tree**",
+      "line": 1782
+    },
+    {
+      "heading": "**FOUR-10 | Direction grouping**",
+      "line": 1788
+    },
+    {
+      "heading": "**FOUR-47 | Coefficient screen**",
+      "line": 1794
+    },
+    {
+      "heading": "**FOUR-06 | Click Gram**",
+      "line": 1800
+    },
+    {
+      "heading": "**FOUR-55 | Crossing test at 24**",
+      "line": 1806
+    },
+    {
+      "heading": "**FOUR-43 | Larger binary signals**",
+      "line": 1812
+    },
+    {
+      "heading": "**FOUR-60 | Phase doubling cross-check**",
+      "line": 1818
+    },
+    {
+      "heading": "**FOUR-61 | Corrected parity labels in the block count**",
+      "line": 1824
+    },
+    {
+      "heading": "**FOUR-62 | Corrected eight-tick harmonic labels**",
+      "line": 1830
+    },
+    {
+      "heading": "**FOUR-02 | Discovery admission fields**",
+      "line": 1836
+    },
+    {
+      "heading": "**FOUR-18 | Initial coefficient error**",
+      "line": 1842
+    },
+    {
+      "heading": "**FOUR-20 | Wrapper diagnostics**",
+      "line": 1848
+    },
+    {
+      "heading": "**FOUR-24 | Half angle error**",
+      "line": 1854
+    },
+    {
+      "heading": "**FOUR-26 | Incomplete doubling**",
+      "line": 1860
+    },
+    {
+      "heading": "**FOUR-27 | Verification target error**",
+      "line": 1866
+    },
+    {
+      "heading": "**FOUR-42 | Counting assertion**",
+      "line": 1872
+    },
+    {
+      "heading": "**FOUR-48 | Shifted variance fault**",
+      "line": 1878
+    }
+  ],
+  "id": "DRX-000114",
+  "source": "RESULTS_INDEX.md"
+}

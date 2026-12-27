@@ -1,0 +1,9 @@
+# Calculation tools
+volume ../../samcalc_v3/SAMcalc/README.md
+volume ../../samcalc_v3/SAMcalc/samcalc_v3_0.py
+# Optional mathematical starting points
+volume ../Run_106/duck_run_20261226T051356Z/peers/FOUR/manuscripts/F-P2.md
+volume ../Run_106/duck_run_20261226T051356Z/peers/FOUR/manuscripts/F-P3.md
+volume ../../output/pdf/MISC/SAM_Native_Arithmetic_Foundations_20261226_rev5.pdf
+# Exchange format
+volume ../../Duck-Research-Exchange/CONTRIBUTING.md

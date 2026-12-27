@@ -1,0 +1,181 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.93in,top=1in,bottom=1.03in,headheight=16pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{tgpagella,tgheros,amsmath,amssymb,tikz,fancyhdr,booktabs,microtype}
+\definecolor{ink}{HTML}{132E40}
+\definecolor{sea}{HTML}{006F70}
+\definecolor{warm}{HTML}{B84324}
+\definecolor{mist}{HTML}{EAF4F1}
+\usepackage[colorlinks,urlcolor=sea,linkcolor=sea]{hyperref}
+\hypersetup{pdftitle={The Mathematics of Music},pdfauthor={Sean Brady}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\linespread{1.07}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\bfseries\small\color{sea}DUCK RESEARCH EXCHANGE}
+\fancyhead[R]{\sffamily\small DRX-000114}
+\fancyfoot[L]{\sffamily\small The Mathematics of Music}
+\fancyfoot[R]{\sffamily\bfseries\thepage\enspace / 6}
+\renewcommand{\headrulewidth}{0.3pt}
+\newcommand{\topic}[2]{{\sffamily\bfseries\color{warm}\small #1\par}\vspace{3pt}{\fontsize{25}{29}\selectfont\bfseries #2\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\smallskip{\sffamily\bfseries\large\color{sea}#1\par}}
+\newcommand{\note}[1]{\par\smallskip\noindent\colorbox{mist}{\parbox{\dimexpr\linewidth-2\fboxsep}{\vspace{5pt}\leftskip=7pt\rightskip=7pt #1\par\vspace{5pt}}}\par}
+\newcommand{\source}[1]{\vfill{\small\sffamily\color{sea}#1\par}}
+\begin{document}\color{ink}
+{\fontsize{33}{38}\selectfont\bfseries The Mathematics of Music\par}
+{\sffamily\Large\color{sea}Harmony, Rhythm, Resonance and the\\[3pt] Information Hidden in Sound\par}
+\medskip Sean Brady \quad $\cdot$ \quad December 27, 2026
+
+\vspace{10pt}
+\begin{center}
+\begin{tikzpicture}[x=.46in,y=.41in]
+\foreach \x in {0,...,11}{\draw[ink!18] (\x,-.3)--(\x,1.3);}
+\foreach \y in {0,1}{\draw[ink!40] (0,\y)--(11,\y);}
+\foreach \x in {0,1,2,4,7,8}{\fill[sea] (\x,1) circle(5pt);}
+\foreach \x in {0,1,2,5,6,8}{\fill[warm] (\x,0) circle(5pt);}
+\node[left] at (-.35,1){\bfseries A};\node[left] at (-.35,0){\bfseries B};
+\end{tikzpicture}
+\end{center}
+Two six-hit loops. The waits between successive hits have the same inventory. Every possible echo falls on a hit equally often in the two loops. Yet tap three times, two ticks apart, and only the upper loop contains all three taps.
+
+\sub{What did the measurement forget?}
+A tuning chart keeps note names. A rhythm analysis counts delays. A pickup records a displacement. A stereo meter records power. In each case, the question is which distinctions survive that choice of record. A useful way to find out is to build two musical situations that give the same reading, then change one thing about the measurement.
+
+This paper develops four examples. Pure intervals accumulate a pitch shift around a closed chord progression. Three taps distinguish two rhythms that defeat every pair count. A signed measurement at one frequency encodes a whole sequence of masses. A one-sample delay reveals which stereo channel leads.
+
+\note{\textbf{The common question.} For a measurement $M$ and a musical property $q$, can we recover $q$ from $M$ alone? Exactly when $M(u)=M(v)$ implies $q(u)=q(v)$ for every admissible pair $u,v$. If it does, define the answer on each reading by taking any one of its possible sources.}
+
+\source{Four worked examples \quad / \quad Exact arithmetic and idealized measurements}
+\newpage
+\topic{01 \quad HARMONY}{When C comes back flat}
+A choir sings C major, A minor, D minor, G major, then C major again. Keep C, A, D and G respectively fixed across the changes. Within each chord use the ratios $1,5/4,3/2$ for major and $1,6/5,3/2$ for minor. We can move notes by octaves.
+
+The first C is the minor third of A minor, so the new root A is $2/(6/5)=5/3$ times the original C, up to octaves. In each subsequent change the old root becomes the fifth of the new chord. Moving up a fourth multiplies the frequency by $4/3$. Returning to the original register removes two octaves.
+\[
+  \frac{C_{\rm final}}{C_{\rm initial}}=
+  \frac{5}{3}\left(\frac43\right)^3\frac14=\frac{80}{81}.
+\]
+Thus 324 Hz returns as 320 Hz. Each local interval is pure. The note name has closed its loop while the frequency has shifted by a syntonic comma.
+
+\sub{A keyboard with twenty pitches}
+Allow a player to choose a tuning of each note afresh for each chord. Start at the lower left. Multiply by $3/2$ for each step right and by $5/4$ for each step up. Fold each result into a single octave.
+\begin{center}
+\begin{tikzpicture}[x=.86in,y=.32in]
+\fill[mist] (0,0) rectangle (1,1);
+\foreach \x in {0,...,4}{\draw[ink!25](\x,0)--(\x,3);}
+\foreach \y in {0,...,3}{\draw[ink!25](0,\y)--(4,\y);}
+\draw[warm,thick] (0,1)--(1,0);
+\foreach \y/\row in {0/{C,G,D,A,E},1/{E,B,F$\sharp$,C$\sharp$,G$\sharp$},2/{A$\flat$,E$\flat$,B$\flat$,F,C},3/{C,G,D,A,E}}{
+\foreach \labelname [count=\x from 0] in \row {\node[fill=white,inner sep=2pt,text=sea] at (\x,\y){\bfseries \labelname};}}
+\end{tikzpicture}
+\end{center}
+The first square gives C--E--G and E--G--B. Each square works the same way. Its lower left has pitch class $7x+4y\bmod12$. For $0\le x<4$, $0\le y<3$, these twelve values are distinct. The upper left adds four, so all twelve minor roots occur too.
+
+The full grid argument establishes twenty as the minimum. A uniform allocation of two versions per name fails even with twenty-four pitches. The grid above spends three tunings on C. Switching tunings between chords can require changing a held note, precisely the freedom the choir lacked.
+
+\source{ONE-02, ONE-12--14 \quad / \quad See the lattice lower bound in the harmony report.}
+\newpage
+\topic{02 \quad RHYTHM}{Which gaps belong together?}
+Number the ticks of a repeating loop from 0 through 11. A hit at the final tick would be followed one tick later by the next zero. The two loops on the opening page have the following positions and cyclic waits.
+\begin{center}
+\begin{tabular}{lll}
+\toprule Loop&Hit positions&Successive waits\\\midrule
+A&$0,1,2,4,7,8$&$1,1,2,3,1,4$\\
+B&$0,1,2,5,6,8$&$1,1,3,1,2,4$\\\bottomrule
+\end{tabular}
+\end{center}
+Sorting the waits makes them identical. Only A puts a wait of two next to one of three. Adjacency survives changing the starting point or running the pattern backwards. Neither operation can turn A into B.
+
+\sub{Try a more powerful recorder}
+Let $f(i)$ be one at a hit and zero at a rest. For each delay $d$ count the hits that coincide with a delayed copy, using indices modulo 12. Both loops give
+\[
+ C(d)=\sum_i f(i)f(i+d),\qquad
+ (C(0),\ldots,C(11))=(6,3,2,2,3,3,4,3,3,2,2,3).
+\]
+The delay-two count is two in each case. In A the two pairs join end to end. In B they do not. A stencil with holes at offsets $0,2,4$ tests exactly this distinction.
+\[
+ \sum_i f(i)f(i+2)f(i+4)=
+ \begin{cases}1&\text{on A, starting at tick 0},\\0&\text{on B}.\end{cases}
+\]
+
+\sub{How large must a stencil ever be?}
+For a known period, allow every choice of offsets up to a given stencil size. The general binary result in TWO-51 gives four as the sharp universal size for reconstruction up to translation. If each count is added to the count for its reversed stencil, eight suffice and are sometimes necessary, allowing a global reversal as well.
+
+\note{The numbers four and eight count holes in one stencil. Many different stencils may be needed. Three holes settle this particular pair, which illustrates the method without proving the universal thresholds.}
+\source{TWO-01, TWO-48, TWO-51, TWO-63 \quad / \quad Exact coincidence counts}
+\newpage
+\topic{03 \quad RESONANCE}{One tone reads a whole string}
+Fix a string at both ends. Place beads of mass $m$ or $2m$ a distance $d$ apart, with massless links under tension $T$. Drive the first bead with sinusoidal force of amplitude $F$. In the small, lossless transverse-motion model let $y$ be its signed in-phase displacement. Write
+\[
+ x=md\omega^2/T,\qquad G=Ty/(dF).
+\]
+We will recover the ordered bead labels $w_j\in\{1,2\}$, including their number, from the exact rational value of $G$ at $x=4/3$.
+
+\sub{Why three appears}
+Force balance gives a tridiagonal matrix with diagonal $2-xw_j$ and neighbors $-1$. Its inverse at entry $(1,1)$ equals $G$. Multiply the matrix by three. Its diagonal entries $a_j=6-4w_j$ are now $2$ or $-2$, and its neighbors are $-3$.
+
+Let $H_j$ be the determinant for the suffix beginning at bead $j$ in this scaled matrix. With $H_{n+1}=1$ and $H_{n+2}=0$, expanding the first row gives
+\[
+ H_j=a_jH_{j+1}-9H_{j+2},\qquad
+ G_j=3H_{j+1}/H_j.
+\]
+Modulo three each nonempty determinant is a product of nonzero diagonal entries. Hence none vanishes. Dividing the recurrence gives the decoder
+\[
+ \boxed{\quad 3/G_j=a_j-3G_{j+1}.\quad}
+\]
+The denominator of $G_{j+1}$ is invertible modulo three. Reduce $3/G_j$ modulo three. Residue two means light and residue one means heavy. Subtract the observed $3/G_j$ from $a_j$ and divide by three. This gives the next reading. Only the empty suffix has reading zero, so the stopping point is unambiguous.
+
+\note{\textbf{Try $G=6/13$.} The first quotient $13/2$ has residue two, so the first bead is light. The next reading is $(2-13/2)/3=-3/2$. Its quotient is $-2$, so the second bead is heavy. The next reading is zero.}
+
+One exact scalar can carry many digits. The precision needed to separate nearby readings grows with the string. The report treats that cost separately from uniqueness.
+
+\source{THREE-1 \quad / \quad Signed compliance at the driven bead}
+\newpage
+\topic{04 \quad STEREO}{Which speaker answered first?}
+A click in the left channel occurs at sample two. On the right, two clicks either precede it or follow it. Entries below are signed amplitudes at consecutive samples.
+\begin{center}
+\begin{tabular}{lrrrrr}
+\toprule Sample&0&1&2&3&4\\\midrule
+Left in both cases&0&0&1&0&0\\
+Right, leading&1&2&0&0&0\\
+Right, trailing&0&0&0&2&1\\\bottomrule
+\end{tabular}
+\end{center}
+The left track is its own time reversal. The two right tracks reverse each other. Every real static mix therefore reverses in time between cases. At each frequency that reversal conjugates the Fourier value and multiplies it by a unit phase. Its power stays fixed.
+
+Delay the right track by one sample before summing. The leading case now has a click of amplitude one and a combined click of amplitude three. In the trailing case all three clicks remain separate. Their energies are $1^2+3^2=10$ and $1^2+2^2+1^2=6$.
+
+\sub{What one delay recovers}
+For real finite tracks of length $N+1$, write their transforms as $L,R$ with positive exponential convention. Set $P=|L|^2$, $Q=|R|^2$ and $\overline L R=S+iA$. The individual spectra and the mono sum give
+\[
+ 2S=|L+R|^2-P-Q,\qquad A^2=PQ-S^2.
+\]
+The imaginary part is a finite sine sum, hence $A=\sin\theta\,H(\cos\theta)$ for a real polynomial $H$. Its square fixes it up to one global sign, since $(H-K)(H+K)=0$ as a polynomial forces one factor to vanish identically. If $A$ is nonzero, select an interior frequency where $A^2>0$. A single extra power reading gives
+\[
+ A=\frac{P+Q+2S\cos\theta-|L+e^{i\theta}R|^2}{2\sin\theta}.
+\]
+This recovers the direction of the full cross-correlation. It does not determine the original tracks uniquely. The argument assumes the three initial power spectra are available across the frequency range.
+
+\source{FOUR-01, FOUR-03--04 \quad / \quad A chosen frequency and a one-sample delay}
+\newpage
+\topic{05 \quad CONTINUATION}{Pick up the investigation}
+The choir needs the pitch carried across each change. The rhythm recorder needs to know which delays share a hit. The vibrating string yields its order through the sign and exact value of a response. The stereo meter learns direction by adding a delay. These are four ways to design an observation around a specific question.
+
+\sub{Four experiments to extend}
+\textbf{Harmony.} Set a maximum retuning distance for a sustained note. How many of the twenty keyboard pitches must a player change to stay within that limit throughout a progression?
+
+\textbf{Rhythm.} Allow one missed hit per cycle. Which short stencils still separate the two loops? Describe the error pattern that defeats them.
+
+\textbf{Resonance.} Round the compliance to a fixed number of places. At which length do two different bead sequences first look identical? Try a second tone only on the ambiguous pairs.
+
+\textbf{Stereo.} Add a bounded error to each measured power. Which delay and frequency keep the sign decision reliable with the smallest margin?
+
+\sub{Reproduce and continue}
+The accompanying \texttt{verify.py} checks the tuning ratio and grid, the twelve-tick collision, 2,046 bead strings of lengths one to ten, and the stereo energies. It uses exact integers and fractions. The four reports contain the longer proofs, derivations, trials and controls. The examples here concern idealized musical structures. No listening experiment is assumed.
+
+\begin{quote}\itshape
+What can mathematics discover about music, and what new mathematics can music lead us to?
+\end{quote}
+That was the opening question of Run 114. The complete prompt, suggested starting directions and evidence index accompany the study. A new investigator can choose a single result ID, state what will change and keep the original as a comparison.
+
+\source{Duck 7.5.3 \quad / \quad Run 20261227T205511Z \quad / \quad December 27, 2026\\
+\href{https://github.com/SAMresearchproject/Duck-Research-Exchange}{Duck Research Exchange}\quad $\cdot$ \quad \texttt{duck continue DRX-000114}}
+\end{document}

@@ -6,6 +6,12 @@ Find a question, read the evidence and pick up where another investigation left 
 
 [Browse all studies](CATALOG.md) · [Contribute a study](CONTRIBUTING.md) · [Download Duck and SAMcalc](https://github.com/iwtbotiwtwot/samcalc_v3) · [Machine catalog](INDEX.json)
 
+## Featured investigation · The Mathematics of Music
+
+How can a choir keep every chord pure and finish on a different C? Can one tone reveal an entire string? [Read the illustrated paper](features/DRX-000114/The_Mathematics_of_Music.pdf), [try four exact examples](features/DRX-000114/README.md) or [explore the 310 indexed entries](studies/DRX-000114/SUMMARY.md).
+
+With Duck installed, run `duck continue DRX-000114` in a fresh folder to begin your own investigation.
+
 ## Start with a question
 
 | What are you curious about? | Where to start |

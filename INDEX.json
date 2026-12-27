@@ -246,6 +246,34 @@
       "license": "CC-BY-4.0",
       "parents": [],
       "title": "What else can a computation do?"
+    },
+    {
+      "creator": "Sean Brady",
+      "field": "Music mathematics",
+      "files": {
+        "RESULTS_INDEX.json": "3a01ab16056e183680ee3d5b7e088f10c7c35807ad5cdb80df726394363229bc",
+        "RESULTS_INDEX.md": "d4277e8a358d031919c68fa5976778e9394ce0bdfec1cae360a1ddabfc615a73",
+        "SUMMARY.md": "0ec2b40fa2f78736a0e810f9de23e43347c8ca20d4bc25af3cb2e4c75822a86f",
+        "briefing.md": "9bf02c656172160a2ad3b63e0d0d70a37fba97fc63220254b10ba61494519c46",
+        "method.md": "ecf1417b00d52f3e687ac388924ee6a069f8a894c0d23f9f49da2085b62665b8",
+        "peers/FOUR/REPORT.md": "588b7b748cebabc3cb3d1a271bcd9638702c9af32172aebc4262e9c00372aae1",
+        "peers/FOUR/RESULTS_INDEX.md": "e3215681d30e2759e41576f299a631049c20fbef05ee27d392145c71b36b49a0",
+        "peers/ONE/REPORT.md": "96aedcde0a6b20e5341de884c710a0187ddf5d73af005f545488beaff052adaa",
+        "peers/ONE/RESULTS_INDEX.md": "9bcb809c9279c34ebe1aaea512c67bfec833fceb8b7559011a56e6cee8782984",
+        "peers/THREE/REPORT.md": "7b5a9aade6f6dfff1cbc7ba73f45eea932b0e3d71a49c090ba9c6c09eb0e4835",
+        "peers/THREE/RESULTS_INDEX.md": "f66f5ac445c2fcbc465d08b1041f40dfe1c2103919a38166c6d4e9578d757ab5",
+        "peers/TWO/REPORT.md": "bbf78858a43105484c9d118310a6ae6b123bcff85099b1ebaaef47aad7481647",
+        "peers/TWO/RESULTS_INDEX.md": "83b9069a223b4aa9e1035c4812ca5c16dd9833545772a013f577fbe44b6a44a5",
+        "readings.txt": "d4118b280a87fececa79dc3f9d1a61c410f806736e9d0c79bc63e2f8671b504c",
+        "target.md": "f0cb9d4cff6302b3aedb028a5cbb954834d60d8254cd446f7ef5179660341a04"
+      },
+      "format": 1,
+      "id": "DRX-000114",
+      "license": "CC-BY-4.0",
+      "parents": [
+        "DRX-000106"
+      ],
+      "title": "The Mathematics of Music"
     }
   ]
 }
