@@ -13,3 +13,4 @@
 | [DRX-000109](studies/DRX-000109/SUMMARY.md) | Manuscripts | [40 manuscripts from four investigations](studies/DRX-000109/RESULTS_INDEX.md) | [DRX-000104](studies/DRX-000104/SUMMARY.md), [DRX-000105](studies/DRX-000105/SUMMARY.md), [DRX-000107](studies/DRX-000107/SUMMARY.md), [DRX-000108](studies/DRX-000108/SUMMARY.md) |
 | [DRX-000110](studies/DRX-000110/SUMMARY.md) | Computation | [What else can a computation do?](studies/DRX-000110/RESULTS_INDEX.md) | — |
 | [DRX-000114](studies/DRX-000114/SUMMARY.md) | Music mathematics | [The Mathematics of Music](studies/DRX-000114/RESULTS_INDEX.md) | [DRX-000106](studies/DRX-000106/SUMMARY.md) |
+| [DRX-000116](studies/DRX-000116/SUMMARY.md) | Mathematics and computation | [What Else Can Arithmetic Do?](studies/DRX-000116/RESULTS_INDEX.md) | — |

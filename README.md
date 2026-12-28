@@ -6,6 +6,10 @@ Find a question, read the evidence and pick up where another investigation left 
 
 [Browse all studies](CATALOG.md) · [Contribute a study](CONTRIBUTING.md) · [Download Duck and SAMcalc](https://github.com/iwtbotiwtwot/samcalc_v3) · [Machine catalog](INDEX.json)
 
+## New study · What Else Can Arithmetic Do?
+
+Can a single probability reveal the history that produced it? [Explore DRX-000116](studies/DRX-000116/SUMMARY.md), [try seven calculator experiments](features/DRX-000116/README.md) or [browse all 1,577 entries](studies/DRX-000116/RESULTS_INDEX.md).
+
 ## Featured investigation · The Mathematics of Music
 
 How can a choir keep every chord pure and finish on a different C? Can one tone reveal an entire string? [Read the illustrated paper](features/DRX-000114/The_Mathematics_of_Music.pdf), [try four exact examples](features/DRX-000114/README.md) or [explore the 310 indexed entries](studies/DRX-000114/SUMMARY.md).

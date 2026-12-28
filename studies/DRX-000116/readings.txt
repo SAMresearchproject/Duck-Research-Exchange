@@ -1,0 +1,32 @@
+# Working research edition
+volume ../../samcalc3_1/README.md
+volume ../../samcalc3_1/samcalc_v3_1.py
+volume ../../samcalc3_1/sam_gaussian_kernel.py
+volume ../../samcalc3_1/test_v31.py
+# Completed parent run, paired indexes
+volume ../Run_115/duck_run_20261227T235708Z/peers/ONE/RESULTS_INDEX.md
+volume ../Run_115/duck_run_20261227T235708Z/peers/ONE/UPGRADE_INDEX.md
+volume ../Run_115/duck_run_20261227T235708Z/peers/TWO/RESULTS_INDEX.md
+volume ../Run_115/duck_run_20261227T235708Z/peers/TWO/UPGRADE_INDEX.md
+volume ../Run_115/duck_run_20261227T235708Z/peers/THREE/RESULTS_INDEX.md
+volume ../Run_115/duck_run_20261227T235708Z/peers/THREE/UPGRADE_INDEX.md
+volume ../Run_115/duck_run_20261227T235708Z/peers/FOUR/RESULTS_INDEX.md
+volume ../Run_115/duck_run_20261227T235708Z/peers/FOUR/UPGRADE_INDEX.md
+volume ../../output/pdf/MISC/SAM_Native_Arithmetic_Foundations_20261226_rev5.pdf
+# Duck Essentials and public reproduction
+volume ../../../.local/share/puck/guides/Puck.md
+volume ../../../.local/share/puck/guides/SAMcalc.md
+volume ../../Duck-Research-Exchange/CONTRIBUTING.md
+# Earlier work, for targeted lookup
+volume ../Run_103/duck_run_20261226T001407Z/peers/ONE/RESULTS_INDEX.md
+volume ../Run_103/duck_run_20261226T001407Z/peers/TWO/RESULTS_INDEX.md
+volume ../Run_103/duck_run_20261226T001407Z/peers/THREE/RESULTS_INDEX.md
+volume ../Run_103/duck_run_20261226T001407Z/peers/FOUR/RESULTS_INDEX.md
+volume ../Run_104/duck_run_20261226T015207Z/peers/ONE/RESULTS_INDEX.md
+volume ../Run_104/duck_run_20261226T015207Z/peers/TWO/RESULTS_INDEX.md
+volume ../Run_104/duck_run_20261226T015207Z/peers/THREE/RESULTS_INDEX.md
+volume ../Run_104/duck_run_20261226T015207Z/peers/FOUR/RESULTS_INDEX.md
+volume ../Run_105/duck_run_20261226T034032Z/peers/ONE/RESULTS_INDEX.md
+volume ../Run_105/duck_run_20261226T034032Z/peers/TWO/RESULTS_INDEX.md
+volume ../Run_105/duck_run_20261226T034032Z/peers/THREE/RESULTS_INDEX.md
+volume ../Run_105/duck_run_20261226T034032Z/peers/FOUR/RESULTS_INDEX.md

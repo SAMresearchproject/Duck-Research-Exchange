@@ -1,0 +1,6334 @@
+{
+  "entries": [
+    {
+      "heading": "# Results by peer",
+      "line": 1
+    },
+    {
+      "heading": "## FOUR · RESULTS_INDEX",
+      "line": 3
+    },
+    {
+      "heading": "**FOUR-123 | Rate one for every length sequence**  ",
+      "line": 5
+    },
+    {
+      "heading": "**FOUR-01 | Error tomography**  ",
+      "line": 11
+    },
+    {
+      "heading": "**FOUR-06 | Sharp integer profile separation**  ",
+      "line": 17
+    },
+    {
+      "heading": "**FOUR-193 | Polynomial encoder above .651**  ",
+      "line": 23
+    },
+    {
+      "heading": "**FOUR-445 | Unique seven-level multiplication table**  ",
+      "line": 29
+    },
+    {
+      "heading": "**FOUR-454 | Write data under a fixed multiplication table**  ",
+      "line": 35
+    },
+    {
+      "heading": "**FOUR-333 | Every limiting design curve has exponent four**  ",
+      "line": 41
+    },
+    {
+      "heading": "**FOUR-382 | Optimal fixed-radius observation law**  ",
+      "line": 47
+    },
+    {
+      "heading": "**FOUR-430 | Unique four-way triple ring**  ",
+      "line": 53
+    },
+    {
+      "heading": "**FOUR-05 | Uniform noise margin**  ",
+      "line": 59
+    },
+    {
+      "heading": "**FOUR-08 | Correction at the optimal radius**  ",
+      "line": 65
+    },
+    {
+      "heading": "**FOUR-10 | Exact one-site measurement improves separation**  ",
+      "line": 71
+    },
+    {
+      "heading": "**FOUR-14 | Marker reads ordered bits**  ",
+      "line": 77
+    },
+    {
+      "heading": "**FOUR-15 | Noisy marker decoder**  ",
+      "line": 83
+    },
+    {
+      "heading": "**FOUR-17 | Optimal ring length with one marker**  ",
+      "line": 89
+    },
+    {
+      "heading": "**FOUR-19 | Short-layout uniqueness and first stability bound**  ",
+      "line": 95
+    },
+    {
+      "heading": "**FOUR-20 | Sharp rigidity threshold**  ",
+      "line": 101
+    },
+    {
+      "heading": "**FOUR-21 | Divisor law for direct isolation**  ",
+      "line": 107
+    },
+    {
+      "heading": "**FOUR-23 | Exact unrestricted marker capacity**  ",
+      "line": 113
+    },
+    {
+      "heading": "**FOUR-25 | Asymptotically optimal two-marker rate**  ",
+      "line": 119
+    },
+    {
+      "heading": "**FOUR-26 | Exact sign recovery from cyclic power**  ",
+      "line": 125
+    },
+    {
+      "heading": "**FOUR-29 | Optimal interleaved ternary layout**  ",
+      "line": 131
+    },
+    {
+      "heading": "**FOUR-30 | Matching obstruction by reflected fibers**  ",
+      "line": 137
+    },
+    {
+      "heading": "**FOUR-31 | Signed layer reconstruction**  ",
+      "line": 143
+    },
+    {
+      "heading": "**FOUR-33 | All even lengths attain asymptotic half rate**  ",
+      "line": 149
+    },
+    {
+      "heading": "**FOUR-35 | Exact two-prime zero count**  ",
+      "line": 155
+    },
+    {
+      "heading": "**FOUR-38 | Exact all-length decoder**  ",
+      "line": 161
+    },
+    {
+      "heading": "**FOUR-40 | Complete compatible lists**  ",
+      "line": 167
+    },
+    {
+      "heading": "**FOUR-41 | Component law for every prime-power list**  ",
+      "line": 173
+    },
+    {
+      "heading": "**FOUR-42 | Sharp prime-power ambiguities**  ",
+      "line": 179
+    },
+    {
+      "heading": "**FOUR-44 | Integral projection criterion**  ",
+      "line": 185
+    },
+    {
+      "heading": "**FOUR-45 | Cube-free ambiguity graph**  ",
+      "line": 191
+    },
+    {
+      "heading": "**FOUR-46 | Quadratic site changes**  ",
+      "line": 197
+    },
+    {
+      "heading": "**FOUR-47 | First non-power-of-two list**  ",
+      "line": 203
+    },
+    {
+      "heading": "**FOUR-50 | Exact dyadic layout overhead**  ",
+      "line": 209
+    },
+    {
+      "heading": "**FOUR-51 | Dyadic simultaneous missing orders**  ",
+      "line": 215
+    },
+    {
+      "heading": "**FOUR-54 | Odd prime-power placement law**  ",
+      "line": 221
+    },
+    {
+      "heading": "**FOUR-56 | Contiguous strip on every ring**  ",
+      "line": 227
+    },
+    {
+      "heading": "**FOUR-57 | Five-class readout**  ",
+      "line": 233
+    },
+    {
+      "heading": "**FOUR-58 | Sharp five-class overhead at prime powers**  ",
+      "line": 239
+    },
+    {
+      "heading": "**FOUR-60 | Exact symmetry test above half density**  ",
+      "line": 245
+    },
+    {
+      "heading": "**FOUR-62 | Dense symmetry-free collisions**  ",
+      "line": 251
+    },
+    {
+      "heading": "**FOUR-66 | Opposite cells split the profile**  ",
+      "line": 257
+    },
+    {
+      "heading": "**FOUR-67 | Two linear sign readouts**  ",
+      "line": 263
+    },
+    {
+      "heading": "**FOUR-68 | Complementary rank bound**  ",
+      "line": 269
+    },
+    {
+      "heading": "**FOUR-69 | Exact asymptotic rate of paired sign encoder**  ",
+      "line": 275
+    },
+    {
+      "heading": "**FOUR-70 | 64-cell codebook**  ",
+      "line": 281
+    },
+    {
+      "heading": "**FOUR-71 | Symmetric central choice**  ",
+      "line": 287
+    },
+    {
+      "heading": "**FOUR-72 | Same rate without full dictionary**  ",
+      "line": 293
+    },
+    {
+      "heading": "**FOUR-76 | Modulo-eight encoded rate**  ",
+      "line": 299
+    },
+    {
+      "heading": "**FOUR-77 | Two disjoint determining sets**  ",
+      "line": 305
+    },
+    {
+      "heading": "**FOUR-78 | Crossing equations and mean list**  ",
+      "line": 311
+    },
+    {
+      "heading": "**FOUR-81 | Working 41-bit code**  ",
+      "line": 317
+    },
+    {
+      "heading": "**FOUR-82 | Higher rate at all multiples of four**  ",
+      "line": 323
+    },
+    {
+      "heading": "**FOUR-84 | Crossing rank from variation**  ",
+      "line": 329
+    },
+    {
+      "heading": "**FOUR-87 | Collision counts as addresses**  ",
+      "line": 335
+    },
+    {
+      "heading": "**FOUR-91 | Forty-two whole bits**  ",
+      "line": 341
+    },
+    {
+      "heading": "**FOUR-93 | Forty-three bits from two extents**  ",
+      "line": 347
+    },
+    {
+      "heading": "**FOUR-94 | Forty-five bits by unrestricted masks**  ",
+      "line": 353
+    },
+    {
+      "heading": "**FOUR-96 | Optimal whole bits for parity and mod-four design**  ",
+      "line": 359
+    },
+    {
+      "heading": "**FOUR-99 | Multiple masks per label reach 46 bits**  ",
+      "line": 365
+    },
+    {
+      "heading": "**FOUR-100 | Forty-seven whole bits**  ",
+      "line": 371
+    },
+    {
+      "heading": "**FOUR-103 | 47 bits with 5660 bytes of stored table data**  ",
+      "line": 377
+    },
+    {
+      "heading": "**FOUR-104 | Exact parity label fibers**  ",
+      "line": 383
+    },
+    {
+      "heading": "**FOUR-106 | Direct 47-bit code**  ",
+      "line": 389
+    },
+    {
+      "heading": "**FOUR-108 | Forty-seven bits without an external data table**  ",
+      "line": 395
+    },
+    {
+      "heading": "**FOUR-109 | Exact sign rank balance**  ",
+      "line": 401
+    },
+    {
+      "heading": "**FOUR-113 | Exact residual pairing**  ",
+      "line": 407
+    },
+    {
+      "heading": "**FOUR-117 | Six singles defeat the common kernel test**  ",
+      "line": 413
+    },
+    {
+      "heading": "**FOUR-120 | Uniform prescribed-label sampler**  ",
+      "line": 419
+    },
+    {
+      "heading": "**FOUR-126 | Frequency ambiguity by ideal exponents**  ",
+      "line": 425
+    },
+    {
+      "heading": "**FOUR-127 | Sublinear total ambiguity**  ",
+      "line": 431
+    },
+    {
+      "heading": "**FOUR-128 | Logarithmic redundancy bound**  ",
+      "line": 437
+    },
+    {
+      "heading": "**FOUR-130 | Entropy rate of primitive finite-state outputs**  ",
+      "line": 443
+    },
+    {
+      "heading": "**FOUR-133 | All finite-state Markov entropy rates**  ",
+      "line": 449
+    },
+    {
+      "heading": "**FOUR-136 | Reversible candidate header**  ",
+      "line": 455
+    },
+    {
+      "heading": "**FOUR-138 | Constructive rate one for every payload**  ",
+      "line": 461
+    },
+    {
+      "heading": "**FOUR-140 | Half-exponent search at rate one**  ",
+      "line": 467
+    },
+    {
+      "heading": "**FOUR-142 | Binary unfolding bound**  ",
+      "line": 473
+    },
+    {
+      "heading": "**FOUR-144 | Rate one with one-eighth search exponent**  ",
+      "line": 479
+    },
+    {
+      "heading": "**FOUR-147 | Typical one-sixth deficiency**  ",
+      "line": 485
+    },
+    {
+      "heading": "**FOUR-148 | Typical charge across folds**  ",
+      "line": 491
+    },
+    {
+      "heading": "**FOUR-149 | Faster rate-one family with shared advice**  ",
+      "line": 497
+    },
+    {
+      "heading": "**FOUR-152 | Advice-free 11/96 exponent**  ",
+      "line": 503
+    },
+    {
+      "heading": "**FOUR-155 | Uniform rate-one exponent 13411/131072**  ",
+      "line": 509
+    },
+    {
+      "heading": "**FOUR-162 | Geometric rank defect**  ",
+      "line": 515
+    },
+    {
+      "heading": "**FOUR-168 | Linear quadratic reader**  ",
+      "line": 521
+    },
+    {
+      "heading": "**FOUR-169 | Two parity bits for a single marker**  ",
+      "line": 527
+    },
+    {
+      "heading": "**FOUR-175 | Near-complete polynomial addressing**  ",
+      "line": 533
+    },
+    {
+      "heading": "**FOUR-177 | Sharp marker deficit exponent**  ",
+      "line": 539
+    },
+    {
+      "heading": "**FOUR-178 | Exact optimal marker bits**  ",
+      "line": 545
+    },
+    {
+      "heading": "**FOUR-179 | Three ones achieve fixed-track optimum**  ",
+      "line": 551
+    },
+    {
+      "heading": "**FOUR-180 | Universal fixed-track ceiling**  ",
+      "line": 557
+    },
+    {
+      "heading": "**FOUR-182 | Two-track polynomial reader**  ",
+      "line": 563
+    },
+    {
+      "heading": "**FOUR-185 | Six choices per four cells**  ",
+      "line": 569
+    },
+    {
+      "heading": "**FOUR-188 | Typical surplus for every basis**  ",
+      "line": 575
+    },
+    {
+      "heading": "**FOUR-194 | Eight-bit pivot coding**  ",
+      "line": 581
+    },
+    {
+      "heading": "**FOUR-199 | Finite onset of fallback budget**  ",
+      "line": 587
+    },
+    {
+      "heading": "**FOUR-200 | End-to-end forced fallback**  ",
+      "line": 593
+    },
+    {
+      "heading": "**FOUR-202 | Product-only exact dyadic inversion**  ",
+      "line": 599
+    },
+    {
+      "heading": "**FOUR-205 | Matrix-free forward and byte route**  ",
+      "line": 605
+    },
+    {
+      "heading": "**FOUR-206 | 4096-cell composed demonstration**  ",
+      "line": 611
+    },
+    {
+      "heading": "**FOUR-207 | All-length integer scan transform**  ",
+      "line": 617
+    },
+    {
+      "heading": "**FOUR-208 | Euler-filtered inverse**  ",
+      "line": 623
+    },
+    {
+      "heading": "**FOUR-210 | Constant list at sharp radius**  ",
+      "line": 629
+    },
+    {
+      "heading": "**FOUR-212 | Sharp uniform inverse norm**  ",
+      "line": 635
+    },
+    {
+      "heading": "**FOUR-217 | Sharp constrained rounding threshold**  ",
+      "line": 641
+    },
+    {
+      "heading": "**FOUR-220 | Sharp normalized inverse contrast**  ",
+      "line": 647
+    },
+    {
+      "heading": "**FOUR-221 | Unique exceptional rounding pair**  ",
+      "line": 653
+    },
+    {
+      "heading": "**FOUR-223 | Full exceptional contrast classification**  ",
+      "line": 659
+    },
+    {
+      "heading": "**FOUR-224 | Finite-precision one-reading repair**  ",
+      "line": 665
+    },
+    {
+      "heading": "**FOUR-225 | Sharp five-free lattice separation**  ",
+      "line": 671
+    },
+    {
+      "heading": "**FOUR-232 | Second pattern excluded at all lengths**  ",
+      "line": 677
+    },
+    {
+      "heading": "**FOUR-240 | Five-free robust reconstruction**  ",
+      "line": 683
+    },
+    {
+      "heading": "**FOUR-252 | One size for arbitrary amplitudes**  ",
+      "line": 689
+    },
+    {
+      "heading": "**FOUR-254 | Universal randomized size**  ",
+      "line": 695
+    },
+    {
+      "heading": "**FOUR-255 | Minimax sharpness**  ",
+      "line": 701
+    },
+    {
+      "heading": "**FOUR-258 | Binary minimax limit at all lengths**  ",
+      "line": 707
+    },
+    {
+      "heading": "**FOUR-259 | Preimages remove the prime hypothesis**  ",
+      "line": 713
+    },
+    {
+      "heading": "**FOUR-260 | Binary sparse spectral approximation**  ",
+      "line": 719
+    },
+    {
+      "heading": "**FOUR-261 | Binary transfer of uniform power ratios**  ",
+      "line": 725
+    },
+    {
+      "heading": "**FOUR-263 | Envelope principle**  ",
+      "line": 731
+    },
+    {
+      "heading": "**FOUR-264 | Total variation stability**  ",
+      "line": 737
+    },
+    {
+      "heading": "**FOUR-266 | Partial bias price at every length**  ",
+      "line": 743
+    },
+    {
+      "heading": "**FOUR-268 | Square-root transition for one lost size**  ",
+      "line": 749
+    },
+    {
+      "heading": "**FOUR-269 | Small missing sets**  ",
+      "line": 755
+    },
+    {
+      "heading": "**FOUR-270 | No collapse at fixed multiples**  ",
+      "line": 761
+    },
+    {
+      "heading": "**FOUR-272 | High-size isolation**  ",
+      "line": 767
+    },
+    {
+      "heading": "**FOUR-274 | Adjacent sizes with opposite efficiency**  ",
+      "line": 773
+    },
+    {
+      "heading": "**FOUR-277 | Binary obstruction at high density**  ",
+      "line": 779
+    },
+    {
+      "heading": "**FOUR-279 | All erasure patterns on one ring**  ",
+      "line": 785
+    },
+    {
+      "heading": "**FOUR-281 | Simultaneous protection**  ",
+      "line": 791
+    },
+    {
+      "heading": "**FOUR-285 | Complete prefix transition**  ",
+      "line": 797
+    },
+    {
+      "heading": "**FOUR-287 | Positive critical-window bound**  ",
+      "line": 803
+    },
+    {
+      "heading": "**FOUR-289 | Redistribution cannot rescue a long lost prefix**  ",
+      "line": 809
+    },
+    {
+      "heading": "**FOUR-290 | Constrained menu rounding**  ",
+      "line": 815
+    },
+    {
+      "heading": "**FOUR-293 | Critical quarter-fill law**  ",
+      "line": 821
+    },
+    {
+      "heading": "**FOUR-296 | Sharp half-fill critical exponent**  ",
+      "line": 827
+    },
+    {
+      "heading": "**FOUR-297 | Odd convolution interval correction**  ",
+      "line": 833
+    },
+    {
+      "heading": "**FOUR-299 | Twenty erased tones and fifteen constraints**  ",
+      "line": 839
+    },
+    {
+      "heading": "**FOUR-301 | Priority rounding**  ",
+      "line": 845
+    },
+    {
+      "heading": "**FOUR-305 | Probability cap needed only at sparse exceptional sizes**  ",
+      "line": 851
+    },
+    {
+      "heading": "**FOUR-312 | Optimized critical exponent four**  ",
+      "line": 857
+    },
+    {
+      "heading": "**FOUR-313 | Extra erased tones cancel near-zero aliases**  ",
+      "line": 863
+    },
+    {
+      "heading": "**FOUR-318 | Rich prime divisor condition**  ",
+      "line": 869
+    },
+    {
+      "heading": "**FOUR-325 | Critical exponent on primes and prime powers**  ",
+      "line": 875
+    },
+    {
+      "heading": "**FOUR-331 | Single-bit cumulative noise shaping**  ",
+      "line": 881
+    },
+    {
+      "heading": "**FOUR-334 | Arbitrarily slow acquisition of prime divisors**  ",
+      "line": 887
+    },
+    {
+      "heading": "**FOUR-338 | A half-billion-cell scan pulse**  ",
+      "line": 893
+    },
+    {
+      "heading": "**FOUR-339 | Exact repeated-sum compression**  ",
+      "line": 899
+    },
+    {
+      "heading": "**FOUR-340 | Odd-profile writer**  ",
+      "line": 905
+    },
+    {
+      "heading": "**FOUR-343 | Exact least repeats**  ",
+      "line": 911
+    },
+    {
+      "heading": "**FOUR-344 | Primitive quarter pulse**  ",
+      "line": 917
+    },
+    {
+      "heading": "**FOUR-349 | Unbounded normalized pulse cost**  ",
+      "line": 923
+    },
+    {
+      "heading": "**FOUR-352 | Atomless staircase law**  ",
+      "line": 929
+    },
+    {
+      "heading": "**FOUR-353 | Smooth staircase limit**  ",
+      "line": 935
+    },
+    {
+      "heading": "**FOUR-356 | Rapid characteristic decay**  ",
+      "line": 941
+    },
+    {
+      "heading": "**FOUR-357 | Smooth or singular filter test**  ",
+      "line": 947
+    },
+    {
+      "heading": "**FOUR-358 | Zero-dimensional neighbor law**  ",
+      "line": 953
+    },
+    {
+      "heading": "**FOUR-360 | Smooth even after revealing hits**  ",
+      "line": 959
+    },
+    {
+      "heading": "**FOUR-361 | Exactly one smooth direction**  ",
+      "line": 965
+    },
+    {
+      "heading": "**FOUR-362 | Infinite hits from one exact product**  ",
+      "line": 971
+    },
+    {
+      "heading": "**FOUR-364 | Optimal prediction halves variance**  ",
+      "line": 977
+    },
+    {
+      "heading": "**FOUR-365 | Conditional normal limit**  ",
+      "line": 983
+    },
+    {
+      "heading": "**FOUR-368 | Direct position reader**  ",
+      "line": 989
+    },
+    {
+      "heading": "**FOUR-371 | Robust ascending reader**  ",
+      "line": 995
+    },
+    {
+      "heading": "**FOUR-372 | Logarithmic precision**  ",
+      "line": 1001
+    },
+    {
+      "heading": "**FOUR-374 | Nearly linear typical window**  ",
+      "line": 1007
+    },
+    {
+      "heading": "**FOUR-377 | Sharp leading threshold for this reader**  ",
+      "line": 1013
+    },
+    {
+      "heading": "**FOUR-379 | Two parallel passes**  ",
+      "line": 1019
+    },
+    {
+      "heading": "**FOUR-381 | Any-reader lower bound**  ",
+      "line": 1025
+    },
+    {
+      "heading": "**FOUR-387 | Sharp second observation term**  ",
+      "line": 1031
+    },
+    {
+      "heading": "**FOUR-391 | Matching second-order obstruction**  ",
+      "line": 1037
+    },
+    {
+      "heading": "**FOUR-392 | Smooth conditional clock correction**  ",
+      "line": 1043
+    },
+    {
+      "heading": "**FOUR-395 | Unattained Gevrey infimum**  ",
+      "line": 1049
+    },
+    {
+      "heading": "**FOUR-396 | Optimal Fourier logarithmic power**  ",
+      "line": 1055
+    },
+    {
+      "heading": "**FOUR-397 | Negative covariance criterion**  ",
+      "line": 1061
+    },
+    {
+      "heading": "**FOUR-404 | Eventual two-prime classification**  ",
+      "line": 1067
+    },
+    {
+      "heading": "**FOUR-409 | Universal three-prime construction**  ",
+      "line": 1073
+    },
+    {
+      "heading": "**FOUR-410 | All-order phase bound**  ",
+      "line": 1079
+    },
+    {
+      "heading": "**FOUR-411 | Six cubic pairs**  ",
+      "line": 1085
+    },
+    {
+      "heading": "**FOUR-413 | Finite hull for all lengths**  ",
+      "line": 1091
+    },
+    {
+      "heading": "**FOUR-416 | Universal saturation**  ",
+      "line": 1097
+    },
+    {
+      "heading": "**FOUR-422 | Universal bound at least 51**  ",
+      "line": 1103
+    },
+    {
+      "heading": "**FOUR-424 | Four-way phase from three marks**  ",
+      "line": 1109
+    },
+    {
+      "heading": "**FOUR-425 | Integer scanner from binary calls**  ",
+      "line": 1115
+    },
+    {
+      "heading": "**FOUR-426 | Exact five-free integer gap**  ",
+      "line": 1121
+    },
+    {
+      "heading": "**FOUR-435 | Eight marks give six phases**  ",
+      "line": 1127
+    },
+    {
+      "heading": "**FOUR-436 | Complete atlas through eight**  ",
+      "line": 1133
+    },
+    {
+      "heading": "**FOUR-440 | One-size multiplication table**  ",
+      "line": 1139
+    },
+    {
+      "heading": "**FOUR-441 | Seven-level precision and weight**  ",
+      "line": 1145
+    },
+    {
+      "heading": "**FOUR-447 | Energy forces short period**  ",
+      "line": 1151
+    },
+    {
+      "heading": "**FOUR-449 | First and fifth harmonic exclusions**  ",
+      "line": 1157
+    },
+    {
+      "heading": "**FOUR-453 | Exact multiplication table fiber**  ",
+      "line": 1163
+    },
+    {
+      "heading": "**FOUR-456 | One trit per extracted lag**  ",
+      "line": 1169
+    },
+    {
+      "heading": "**FOUR-02 | Integer inversion**  ",
+      "line": 1175
+    },
+    {
+      "heading": "**FOUR-03 | Exhaustive and live recovery**  ",
+      "line": 1181
+    },
+    {
+      "heading": "**FOUR-09 | Plain rounding fails and midpoint is ambiguous**  ",
+      "line": 1187
+    },
+    {
+      "heading": "**FOUR-11 | Equal-weight gap search**  ",
+      "line": 1193
+    },
+    {
+      "heading": "**FOUR-13 | Known-weight decoder**  ",
+      "line": 1199
+    },
+    {
+      "heading": "**FOUR-16 | Marker trials and open sharp radius**  ",
+      "line": 1205
+    },
+    {
+      "heading": "**FOUR-18 | Exceptional layouts and failed shorter designs**  ",
+      "line": 1211
+    },
+    {
+      "heading": "**FOUR-22 | Direct enumeration and initial raw upper bound**  ",
+      "line": 1217
+    },
+    {
+      "heading": "**FOUR-24 | Raw capacity check and full decoding**  ",
+      "line": 1223
+    },
+    {
+      "heading": "**FOUR-27 | Exact composite exception**  ",
+      "line": 1229
+    },
+    {
+      "heading": "**FOUR-28 | Two-marker census**  ",
+      "line": 1235
+    },
+    {
+      "heading": "**FOUR-32 | Layer trials and insufficient pins**  ",
+      "line": 1241
+    },
+    {
+      "heading": "**FOUR-34 | Matching scale and mixed checks**  ",
+      "line": 1247
+    },
+    {
+      "heading": "**FOUR-36 | Two-prime lower-budget controls**  ",
+      "line": 1253
+    },
+    {
+      "heading": "**FOUR-39 | General inversion trials**  ",
+      "line": 1259
+    },
+    {
+      "heading": "**FOUR-49 | Sharp one-quarter branch bound**  ",
+      "line": 1265
+    },
+    {
+      "heading": "**FOUR-52 | Dyadic collision decision**  ",
+      "line": 1271
+    },
+    {
+      "heading": "**FOUR-53 | Collision-test validation**  ",
+      "line": 1277
+    },
+    {
+      "heading": "**FOUR-55 | Odd-prime layer decoding**  ",
+      "line": 1283
+    },
+    {
+      "heading": "**FOUR-59 | Five-class sign demonstrations**  ",
+      "line": 1289
+    },
+    {
+      "heading": "**FOUR-61 | Sharp symmetry-only rate**  ",
+      "line": 1295
+    },
+    {
+      "heading": "**FOUR-63 | Three-marker finite half ceiling**  ",
+      "line": 1301
+    },
+    {
+      "heading": "**FOUR-64 | First surviving layout and its prime-length collision**  ",
+      "line": 1307
+    },
+    {
+      "heading": "**FOUR-73 | On-demand examples through 256 cells**  ",
+      "line": 1313
+    },
+    {
+      "heading": "**FOUR-74 | Address crowding and finite guarantee**  ",
+      "line": 1319
+    },
+    {
+      "heading": "**FOUR-75 | Single-message readout**  ",
+      "line": 1325
+    },
+    {
+      "heading": "**FOUR-79 | Exact modulo-eight checks**  ",
+      "line": 1331
+    },
+    {
+      "heading": "**FOUR-80 | Rank-based avoidance of ambiguous signs**  ",
+      "line": 1337
+    },
+    {
+      "heading": "**FOUR-83 | Symmetric projection lemma**  ",
+      "line": 1343
+    },
+    {
+      "heading": "**FOUR-85 | Entropy of unit masks**  ",
+      "line": 1349
+    },
+    {
+      "heading": "**FOUR-86 | Mixed-length rank controls**  ",
+      "line": 1355
+    },
+    {
+      "heading": "**FOUR-88 | Integer refinement**  ",
+      "line": 1361
+    },
+    {
+      "heading": "**FOUR-89 | Sum-track routing examples**  ",
+      "line": 1367
+    },
+    {
+      "heading": "**FOUR-90 | Anchored orientation**  ",
+      "line": 1373
+    },
+    {
+      "heading": "**FOUR-92 | Exact difference routing**  ",
+      "line": 1379
+    },
+    {
+      "heading": "**FOUR-95 | Label coefficient constraint and saturation**  ",
+      "line": 1385
+    },
+    {
+      "heading": "**FOUR-97 | Middle-lag parity identity**  ",
+      "line": 1391
+    },
+    {
+      "heading": "**FOUR-101 | Folded parity replay**  ",
+      "line": 1397
+    },
+    {
+      "heading": "**FOUR-102 | Threshold selection**  ",
+      "line": 1403
+    },
+    {
+      "heading": "**FOUR-105 | Direct label generation**  ",
+      "line": 1409
+    },
+    {
+      "heading": "**FOUR-107 | Folded labels and multiplier symmetry**  ",
+      "line": 1415
+    },
+    {
+      "heading": "**FOUR-110 | Odd half-length rank correction**  ",
+      "line": 1421
+    },
+    {
+      "heading": "**FOUR-111 | Self-dual lift criterion**  ",
+      "line": 1427
+    },
+    {
+      "heading": "**FOUR-112 | Two labels despite exponential full rank count**  ",
+      "line": 1433
+    },
+    {
+      "heading": "**FOUR-114 | Minimum number of successful orientations**  ",
+      "line": 1439
+    },
+    {
+      "heading": "**FOUR-115 | Failed independent partitions**  ",
+      "line": 1445
+    },
+    {
+      "heading": "**FOUR-118 | Classification of singular binary affine planes**  ",
+      "line": 1451
+    },
+    {
+      "heading": "**FOUR-119 | Boolean reduction and higher dimensional failures**  ",
+      "line": 1457
+    },
+    {
+      "heading": "**FOUR-121 | Self-regenerating mask reader**  ",
+      "line": 1463
+    },
+    {
+      "heading": "**FOUR-122 | Three-quarter rate question**  ",
+      "line": 1469
+    },
+    {
+      "heading": "**FOUR-124 | Bounded signed subgroup sums**  ",
+      "line": 1475
+    },
+    {
+      "heading": "**FOUR-125 | Binary residue estimate**  ",
+      "line": 1481
+    },
+    {
+      "heading": "**FOUR-129 | Exact binary profile census**  ",
+      "line": 1487
+    },
+    {
+      "heading": "**FOUR-131 | No-adjacent-ones profile entropy**  ",
+      "line": 1493
+    },
+    {
+      "heading": "**FOUR-132 | Geometric interval estimate**  ",
+      "line": 1499
+    },
+    {
+      "heading": "**FOUR-134 | One-zero geometry change**  ",
+      "line": 1505
+    },
+    {
+      "heading": "**FOUR-135 | Worst-case list with odd alternating support**  ",
+      "line": 1511
+    },
+    {
+      "heading": "**FOUR-137 | Header budgets and failures**  ",
+      "line": 1517
+    },
+    {
+      "heading": "**FOUR-139 | Quadratic completion of one track**  ",
+      "line": 1523
+    },
+    {
+      "heading": "**FOUR-141 | Integrated candidate selection**  ",
+      "line": 1529
+    },
+    {
+      "heading": "**FOUR-143 | Simultaneous short lists**  ",
+      "line": 1535
+    },
+    {
+      "heading": "**FOUR-145 | Unfolding census**  ",
+      "line": 1541
+    },
+    {
+      "heading": "**FOUR-146 | Squared thinning bound**  ",
+      "line": 1547
+    },
+    {
+      "heading": "**FOUR-151 | Adaptive information-set quotas**  ",
+      "line": 1553
+    },
+    {
+      "heading": "**FOUR-153 | Two-threshold rank potential**  ",
+      "line": 1559
+    },
+    {
+      "heading": "**FOUR-154 | Enumerative chunk control**  ",
+      "line": 1565
+    },
+    {
+      "heading": "**FOUR-156 | Three-stage 128-cell demonstration**  ",
+      "line": 1571
+    },
+    {
+      "heading": "**FOUR-157 | Half-turn candidate control**  ",
+      "line": 1577
+    },
+    {
+      "heading": "**FOUR-158 | Injectivity inherited through doubling**  ",
+      "line": 1583
+    },
+    {
+      "heading": "**FOUR-159 | Direct parity-column reader**  ",
+      "line": 1589
+    },
+    {
+      "heading": "**FOUR-161 | Scalar trace at half width**  ",
+      "line": 1595
+    },
+    {
+      "heading": "**FOUR-163 | Two pins remove two dimensions**  ",
+      "line": 1601
+    },
+    {
+      "heading": "**FOUR-165 | Half-width polynomial placement**  ",
+      "line": 1607
+    },
+    {
+      "heading": "**FOUR-167 | Odd tracks leave two completions**  ",
+      "line": 1613
+    },
+    {
+      "heading": "**FOUR-171 | Quadratic kernel at any weight**  ",
+      "line": 1619
+    },
+    {
+      "heading": "**FOUR-172 | Small mean dimension, exponential mean list**  ",
+      "line": 1625
+    },
+    {
+      "heading": "**FOUR-173 | Extra even-weight addresses**  ",
+      "line": 1631
+    },
+    {
+      "heading": "**FOUR-181 | Asymmetric track reader**  ",
+      "line": 1637
+    },
+    {
+      "heading": "**FOUR-184 | Weight-independent decoding**  ",
+      "line": 1643
+    },
+    {
+      "heading": "**FOUR-186 | Surplus rank converts to addresses**  ",
+      "line": 1649
+    },
+    {
+      "heading": "**FOUR-189 | Short relation entropy bound**  ",
+      "line": 1655
+    },
+    {
+      "heading": "**FOUR-191 | Certified sign count above .651**  ",
+      "line": 1661
+    },
+    {
+      "heading": "**FOUR-195 | Mixed radix implementation**  ",
+      "line": 1667
+    },
+    {
+      "heading": "**FOUR-196 | Constructing exceptional masks**  ",
+      "line": 1673
+    },
+    {
+      "heading": "**FOUR-197 | Outer compressor executed**  ",
+      "line": 1679
+    },
+    {
+      "heading": "**FOUR-203 | Fold bound failure and repair**  ",
+      "line": 1685
+    },
+    {
+      "heading": "**FOUR-211 | Near-boundary all-length stress**  ",
+      "line": 1691
+    },
+    {
+      "heading": "**FOUR-213 | Fixed-row exact weights**  ",
+      "line": 1697
+    },
+    {
+      "heading": "**FOUR-214 | Grouped Möbius cross terms**  ",
+      "line": 1703
+    },
+    {
+      "heading": "**FOUR-215 | Small-order rational certificate**  ",
+      "line": 1709
+    },
+    {
+      "heading": "**FOUR-216 | Nearest binary rival wins incorrectly**  ",
+      "line": 1715
+    },
+    {
+      "heading": "**FOUR-218 | Unequal order contrast**  ",
+      "line": 1721
+    },
+    {
+      "heading": "**FOUR-219 | Three harmonics suffice**  ",
+      "line": 1727
+    },
+    {
+      "heading": "**FOUR-222 | Prime-two contrast estimate**  ",
+      "line": 1733
+    },
+    {
+      "heading": "**FOUR-226 | Fourth moment sparsity**  ",
+      "line": 1739
+    },
+    {
+      "heading": "**FOUR-227 | Short relation reduction**  ",
+      "line": 1745
+    },
+    {
+      "heading": "**FOUR-228 | Torsion quotient check**  ",
+      "line": 1751
+    },
+    {
+      "heading": "**FOUR-229 | Survivors and lifts**  ",
+      "line": 1757
+    },
+    {
+      "heading": "**FOUR-230 | Binary weight obstruction**  ",
+      "line": 1763
+    },
+    {
+      "heading": "**FOUR-233 | First pattern needs heavy weight**  ",
+      "line": 1769
+    },
+    {
+      "heading": "**FOUR-238 | Only 23 heavy targets**  ",
+      "line": 1775
+    },
+    {
+      "heading": "**FOUR-239 | No binary equality on 51 cells**  ",
+      "line": 1781
+    },
+    {
+      "heading": "**FOUR-241 | 205 forward checks suffice**  ",
+      "line": 1787
+    },
+    {
+      "heading": "**FOUR-243 | One transform after inversion**  ",
+      "line": 1793
+    },
+    {
+      "heading": "**FOUR-244 | Constructive moment separation**  ",
+      "line": 1799
+    },
+    {
+      "heading": "**FOUR-246 | Corrected ratio-three size in FOUR-226**  ",
+      "line": 1805
+    },
+    {
+      "heading": "**FOUR-247 | Sparse geometric sum implementation**  ",
+      "line": 1811
+    },
+    {
+      "heading": "**FOUR-249 | No prime list needed**  ",
+      "line": 1817
+    },
+    {
+      "heading": "**FOUR-250 | Integer energy-ten witness**  ",
+      "line": 1823
+    },
+    {
+      "heading": "**FOUR-256 | Sharp uniform-size loss**  ",
+      "line": 1829
+    },
+    {
+      "heading": "**FOUR-257 | Uniform sizes exceed loss 900**  ",
+      "line": 1835
+    },
+    {
+      "heading": "**FOUR-265 | Removing a vanishing fraction can destroy power**  ",
+      "line": 1841
+    },
+    {
+      "heading": "**FOUR-271 | One-switch rounding**  ",
+      "line": 1847
+    },
+    {
+      "heading": "**FOUR-275 | Submultiple density**  ",
+      "line": 1853
+    },
+    {
+      "heading": "**FOUR-276 | Necessary amplitude for fixed loss**  ",
+      "line": 1859
+    },
+    {
+      "heading": "**FOUR-280 | Disjoint placement with private multiples**  ",
+      "line": 1865
+    },
+    {
+      "heading": "**FOUR-286 | Improved small-erasure rate**  ",
+      "line": 1871
+    },
+    {
+      "heading": "**FOUR-288 | High interval collapse**  ",
+      "line": 1877
+    },
+    {
+      "heading": "**FOUR-291 | Bounded synthesis at prime erased sizes**  ",
+      "line": 1883
+    },
+    {
+      "heading": "**FOUR-292 | Primary frequency protection**  ",
+      "line": 1889
+    },
+    {
+      "heading": "**FOUR-294 | Four tones remove alias leakage**  ",
+      "line": 1895
+    },
+    {
+      "heading": "**FOUR-298 | Uniform control of rotation sums**  ",
+      "line": 1901
+    },
+    {
+      "heading": "**FOUR-302 | Uniform noise by mixing repeat counts**  ",
+      "line": 1907
+    },
+    {
+      "heading": "**FOUR-306 | Product of repeat pools**  ",
+      "line": 1913
+    },
+    {
+      "heading": "**FOUR-307 | Prime phase shift bounds the tail**  ",
+      "line": 1919
+    },
+    {
+      "heading": "**FOUR-308 | Outside the repeat support**  ",
+      "line": 1925
+    },
+    {
+      "heading": "**FOUR-309 | Moving harmonic synthesis**  ",
+      "line": 1931
+    },
+    {
+      "heading": "**FOUR-310 | Random rotations and spare intervals**  ",
+      "line": 1937
+    },
+    {
+      "heading": "**FOUR-311 | Simultaneous control and sparse-cap closure**  ",
+      "line": 1943
+    },
+    {
+      "heading": "**FOUR-314 | Two physical markers open the missing modes**  ",
+      "line": 1949
+    },
+    {
+      "heading": "**FOUR-315 | Outside target cost tends to zero**  ",
+      "line": 1955
+    },
+    {
+      "heading": "**FOUR-316 | Repairing the marker cells**  ",
+      "line": 1961
+    },
+    {
+      "heading": "**FOUR-319 | Repeated prime factors allowed**  ",
+      "line": 1967
+    },
+    {
+      "heading": "**FOUR-320 | Odd parity by one negative marker**  ",
+      "line": 1973
+    },
+    {
+      "heading": "**FOUR-321 | Random singleton reciprocal bound**  ",
+      "line": 1979
+    },
+    {
+      "heading": "**FOUR-322 | Clearing with separated kernels**  ",
+      "line": 1985
+    },
+    {
+      "heading": "**FOUR-323 | Variable-capacity rounding**  ",
+      "line": 1991
+    },
+    {
+      "heading": "**FOUR-326 | Submultiple cancellation to growing cutoff**  ",
+      "line": 1997
+    },
+    {
+      "heading": "**FOUR-327 | Radical denominator**  ",
+      "line": 2003
+    },
+    {
+      "heading": "**FOUR-328 | Two marker pairs with short phase shifts**  ",
+      "line": 2009
+    },
+    {
+      "heading": "**FOUR-329 | Localized correction for high harmonics**  ",
+      "line": 2015
+    },
+    {
+      "heading": "**FOUR-330 | Low-mode compatibility**  ",
+      "line": 2021
+    },
+    {
+      "heading": "**FOUR-335 | Repeated alias estimate**  ",
+      "line": 2027
+    },
+    {
+      "heading": "**FOUR-336 | Slow-prime outside estimate**  ",
+      "line": 2033
+    },
+    {
+      "heading": "**FOUR-337 | Joint marker rounding**  ",
+      "line": 2039
+    },
+    {
+      "heading": "**FOUR-341 | Bounded dyadic pulse**  ",
+      "line": 2045
+    },
+    {
+      "heading": "**FOUR-342 | Compressed power controls**  ",
+      "line": 2051
+    },
+    {
+      "heading": "**FOUR-346 | Staircase cost**  ",
+      "line": 2057
+    },
+    {
+      "heading": "**FOUR-347 | Sharp product bound**  ",
+      "line": 2063
+    },
+    {
+      "heading": "**FOUR-350 | Limit with unbounded support**  ",
+      "line": 2069
+    },
+    {
+      "heading": "**FOUR-351 | Negative peaks and neighbor product**  ",
+      "line": 2075
+    },
+    {
+      "heading": "**FOUR-354 | Prime interaction moments**  ",
+      "line": 2081
+    },
+    {
+      "heading": "**FOUR-355 | One-prime alternating signal**  ",
+      "line": 2087
+    },
+    {
+      "heading": "**FOUR-363 | Exact neighbor information**  ",
+      "line": 2093
+    },
+    {
+      "heading": "**FOUR-366 | Exact finite threshold**  ",
+      "line": 2099
+    },
+    {
+      "heading": "**FOUR-369 | 1379-bit period**  ",
+      "line": 2105
+    },
+    {
+      "heading": "**FOUR-370 | Shortest-window precision**  ",
+      "line": 2111
+    },
+    {
+      "heading": "**FOUR-375 | One-corner certificate**  ",
+      "line": 2117
+    },
+    {
+      "heading": "**FOUR-378 | Progression covering second moment**  ",
+      "line": 2123
+    },
+    {
+      "heading": "**FOUR-380 | Counting surviving false classes**  ",
+      "line": 2129
+    },
+    {
+      "heading": "**FOUR-383 | Uniform visibility on progressions**  ",
+      "line": 2135
+    },
+    {
+      "heading": "**FOUR-384 | Invisible hits count negligibly**  ",
+      "line": 2141
+    },
+    {
+      "heading": "**FOUR-385 | Parallel finite setback and closure principle**  ",
+      "line": 2147
+    },
+    {
+      "heading": "**FOUR-386 | Singleton closure sample improvement**  ",
+      "line": 2153
+    },
+    {
+      "heading": "**FOUR-388 | Fine visibility estimate**  ",
+      "line": 2159
+    },
+    {
+      "heading": "**FOUR-389 | Strong children in unresolved sets**  ",
+      "line": 2165
+    },
+    {
+      "heading": "**FOUR-390 | Two weights on a growing witness list**  ",
+      "line": 2171
+    },
+    {
+      "heading": "**FOUR-393 | Persistent first harmonic**  ",
+      "line": 2177
+    },
+    {
+      "heading": "**FOUR-394 | Interaction bound**  ",
+      "line": 2183
+    },
+    {
+      "heading": "**FOUR-399 | Four-prime sign forcing**  ",
+      "line": 2189
+    },
+    {
+      "heading": "**FOUR-402 | Two-factor parity law**  ",
+      "line": 2195
+    },
+    {
+      "heading": "**FOUR-405 | Rational direction bound**  ",
+      "line": 2201
+    },
+    {
+      "heading": "**FOUR-406 | Explicit two-prime threshold**  ",
+      "line": 2207
+    },
+    {
+      "heading": "**FOUR-407 | Unit covariance with mixed moments**  ",
+      "line": 2213
+    },
+    {
+      "heading": "**FOUR-408 | Natural density one eighteenth**  ",
+      "line": 2219
+    },
+    {
+      "heading": "**FOUR-414 | Positive projector polynomial**  ",
+      "line": 2225
+    },
+    {
+      "heading": "**FOUR-415 | Power reduction**  ",
+      "line": 2231
+    },
+    {
+      "heading": "**FOUR-417 | Concentration limits multiplicities**  ",
+      "line": 2237
+    },
+    {
+      "heading": "**FOUR-418 | Exact orbit hull examples**  ",
+      "line": 2243
+    },
+    {
+      "heading": "**FOUR-419 | Translated-score pruning**  ",
+      "line": 2249
+    },
+    {
+      "heading": "**FOUR-420 | Orbit search recovery**  ",
+      "line": 2255
+    },
+    {
+      "heading": "**FOUR-427 | Ternary profile inventory**  ",
+      "line": 2261
+    },
+    {
+      "heading": "**FOUR-428 | Phase and level controls**  ",
+      "line": 2267
+    },
+    {
+      "heading": "**FOUR-429 | Three marks are minimal**  ",
+      "line": 2273
+    },
+    {
+      "heading": "**FOUR-431 | Order and period reduction**  ",
+      "line": 2279
+    },
+    {
+      "heading": "**FOUR-432 | Sparse jump bound**  ",
+      "line": 2285
+    },
+    {
+      "heading": "**FOUR-433 | Two rows per orbit**  ",
+      "line": 2291
+    },
+    {
+      "heading": "**FOUR-434 | Complete three-mark census**  ",
+      "line": 2297
+    },
+    {
+      "heading": "**FOUR-437 | Finite budget at arbitrary weight**  ",
+      "line": 2303
+    },
+    {
+      "heading": "**FOUR-438 | Anchored pair proof**  ",
+      "line": 2309
+    },
+    {
+      "heading": "**FOUR-442 | Weight mismatch limits length**  ",
+      "line": 2315
+    },
+    {
+      "heading": "**FOUR-443 | Rotated orbit inversion**  ",
+      "line": 2321
+    },
+    {
+      "heading": "**FOUR-446 | Reduction from residue monoids**  ",
+      "line": 2327
+    },
+    {
+      "heading": "**FOUR-448 | Three seven-level candidates**  ",
+      "line": 2333
+    },
+    {
+      "heading": "**FOUR-450 | Sparse catalog at minimum period**  ",
+      "line": 2339
+    },
+    {
+      "heading": "**FOUR-452 | All 35 minimum-period pairs**  ",
+      "line": 2345
+    },
+    {
+      "heading": "**FOUR-455 | End-to-end table code**  ",
+      "line": 2351
+    },
+    {
+      "heading": "**FOUR-457 | Large ternary band controls**  ",
+      "line": 2357
+    },
+    {
+      "heading": "**FOUR-04 | Duplicate row**  ",
+      "line": 2363
+    },
+    {
+      "heading": "**FOUR-07 | Inverse row norms**  ",
+      "line": 2369
+    },
+    {
+      "heading": "**FOUR-12 | Correction of support inference**  ",
+      "line": 2375
+    },
+    {
+      "heading": "**FOUR-37 | Cube step sign correction**  ",
+      "line": 2381
+    },
+    {
+      "heading": "**FOUR-43 | Graph controls and repaired witness**  ",
+      "line": 2387
+    },
+    {
+      "heading": "**FOUR-48 | Divisibility filter correction and checks**  ",
+      "line": 2393
+    },
+    {
+      "heading": "**FOUR-98 | Partial gain from the middle**  ",
+      "line": 2399
+    },
+    {
+      "heading": "**FOUR-116 | Common kernel question**  ",
+      "line": 2405
+    },
+    {
+      "heading": "**FOUR-150 | Finite path charges**  ",
+      "line": 2411
+    },
+    {
+      "heading": "**FOUR-160 | Constant and even weights**  ",
+      "line": 2417
+    },
+    {
+      "heading": "**FOUR-164 | Conditional rank census**  ",
+      "line": 2423
+    },
+    {
+      "heading": "**FOUR-176 | Address trials**  ",
+      "line": 2429
+    },
+    {
+      "heading": "**FOUR-187 | Surplus sample**  ",
+      "line": 2435
+    },
+    {
+      "heading": "**FOUR-198 | Valuation defect and repair**  ",
+      "line": 2441
+    },
+    {
+      "heading": "**FOUR-204 | Dense and product inverse timing**  ",
+      "line": 2447
+    },
+    {
+      "heading": "**FOUR-209 | Nonzero cosine at zero**  ",
+      "line": 2453
+    },
+    {
+      "heading": "**FOUR-231 | Binary attainability of lattice endpoint**  ",
+      "line": 2459
+    },
+    {
+      "heading": "**FOUR-234 | Orbit-mixture searches**  ",
+      "line": 2465
+    },
+    {
+      "heading": "**FOUR-235 | Fourfold elimination**  ",
+      "line": 2471
+    },
+    {
+      "heading": "**FOUR-242 | Five-free boundary controls**  ",
+      "line": 2477
+    },
+    {
+      "heading": "**FOUR-245 | Seventeen candidates at length seventeen**  ",
+      "line": 2483
+    },
+    {
+      "heading": "**FOUR-248 | Separating size census**  ",
+      "line": 2489
+    },
+    {
+      "heading": "**FOUR-251 | Energy-ten and two-fold checks**  ",
+      "line": 2495
+    },
+    {
+      "heading": "**FOUR-253 | Amplitude scaling and distance checks**  ",
+      "line": 2501
+    },
+    {
+      "heading": "**FOUR-262 | Three-class pulse demonstration**  ",
+      "line": 2507
+    },
+    {
+      "heading": "**FOUR-267 | Certified efficiency table**  ",
+      "line": 2513
+    },
+    {
+      "heading": "**FOUR-273 | Composite high-density gap**  ",
+      "line": 2519
+    },
+    {
+      "heading": "**FOUR-278 | Direct density controls**  ",
+      "line": 2525
+    },
+    {
+      "heading": "**FOUR-283 | Individual mask controls**  ",
+      "line": 2531
+    },
+    {
+      "heading": "**FOUR-284 | Simultaneous window census**  ",
+      "line": 2537
+    },
+    {
+      "heading": "**FOUR-300 | Exact simultaneous interval tests**  ",
+      "line": 2543
+    },
+    {
+      "heading": "**FOUR-303 | Exact rank cost comparison**  ",
+      "line": 2549
+    },
+    {
+      "heading": "**FOUR-304 | Critical synthesis gap**  ",
+      "line": 2555
+    },
+    {
+      "heading": "**FOUR-317 | Exact marker controls**  ",
+      "line": 2561
+    },
+    {
+      "heading": "**FOUR-324 | Exact odd marker tests**  ",
+      "line": 2567
+    },
+    {
+      "heading": "**FOUR-332 | Cancellation and writer controls**  ",
+      "line": 2573
+    },
+    {
+      "heading": "**FOUR-348 | Quarter census**  ",
+      "line": 2579
+    },
+    {
+      "heading": "**FOUR-359 | Prime deletion and neighbor checks**  ",
+      "line": 2585
+    },
+    {
+      "heading": "**FOUR-367 | Prediction census**  ",
+      "line": 2591
+    },
+    {
+      "heading": "**FOUR-373 | Adversarial class perturbation**  ",
+      "line": 2597
+    },
+    {
+      "heading": "**FOUR-376 | Short-window census**  ",
+      "line": 2603
+    },
+    {
+      "heading": "**FOUR-400 | Skew product**  ",
+      "line": 2609
+    },
+    {
+      "heading": "**FOUR-401 | Spectral subsequence**  ",
+      "line": 2615
+    },
+    {
+      "heading": "**FOUR-403 | Unit permutation census**  ",
+      "line": 2621
+    },
+    {
+      "heading": "**FOUR-412 | Extremal covariance checks**  ",
+      "line": 2627
+    },
+    {
+      "heading": "**FOUR-423 | Mixed words beat long repeats**  ",
+      "line": 2633
+    },
+    {
+      "heading": "**FOUR-439 | Weight-two extension**  ",
+      "line": 2639
+    },
+    {
+      "heading": "**FOUR-451 | Missing overlap offset**  ",
+      "line": 2645
+    },
+    {
+      "heading": "**FOUR-65 | Superseded signature buffer**  ",
+      "line": 2651
+    },
+    {
+      "heading": "**FOUR-166 | Four singleton groups**  ",
+      "line": 2657
+    },
+    {
+      "heading": "**FOUR-170 | Descending sign attempt corrected**  ",
+      "line": 2663
+    },
+    {
+      "heading": "**FOUR-174 | Offset swap corrected**  ",
+      "line": 2669
+    },
+    {
+      "heading": "**FOUR-183 | Skipped heavy branch**  ",
+      "line": 2675
+    },
+    {
+      "heading": "**FOUR-190 | Short-window correction**  ",
+      "line": 2681
+    },
+    {
+      "heading": "**FOUR-192 | Reference admission corrected**  ",
+      "line": 2687
+    },
+    {
+      "heading": "**FOUR-201 | Filename reuse repaired**  ",
+      "line": 2693
+    },
+    {
+      "heading": "**FOUR-236 | Paired swap search**  ",
+      "line": 2699
+    },
+    {
+      "heading": "**FOUR-237 | Near miss on 51 cells**  ",
+      "line": 2705
+    },
+    {
+      "heading": "**FOUR-282 | Prime powers in placement**  ",
+      "line": 2711
+    },
+    {
+      "heading": "**FOUR-295 | Coarse half-fill rank search**  ",
+      "line": 2717
+    },
+    {
+      "heading": "**FOUR-345 | Missing Fourier denominator**  ",
+      "line": 2723
+    },
+    {
+      "heading": "**FOUR-398 | Retracted factor objection**  ",
+      "line": 2729
+    },
+    {
+      "heading": "**FOUR-421 | Repeated-label screen**  ",
+      "line": 2735
+    },
+    {
+      "heading": "**FOUR-444 | Prime power list correction**  ",
+      "line": 2741
+    },
+    {
+      "heading": "## ONE · RESULTS_INDEX",
+      "line": 2748
+    },
+    {
+      "heading": "**ONE-125 | Optimal 74-trit trillion-label codec**  ",
+      "line": 2750
+    },
+    {
+      "heading": "**ONE-85 | Blind reading in logarithmically many queries**  ",
+      "line": 2756
+    },
+    {
+      "heading": "**ONE-339 | Two readings per trial recover the full histogram**  ",
+      "line": 2762
+    },
+    {
+      "heading": "**ONE-346 | One million rate bins from exact probability data**  ",
+      "line": 2768
+    },
+    {
+      "heading": "**ONE-313 | Optimal number of triple measurements**  ",
+      "line": 2774
+    },
+    {
+      "heading": "**ONE-293 | From dimension zero to full-dimensional smooth density**  ",
+      "line": 2780
+    },
+    {
+      "heading": "**ONE-154 | Worst agreement always includes simultaneous zero**  ",
+      "line": 2786
+    },
+    {
+      "heading": "**ONE-234 | Exact adaptive binary cost**  ",
+      "line": 2792
+    },
+    {
+      "heading": "**ONE-235 | One displaced fixed reading**  ",
+      "line": 2798
+    },
+    {
+      "heading": "**ONE-229 | Twelve floor moment calls**  ",
+      "line": 2804
+    },
+    {
+      "heading": "**ONE-02 | Sharp sparse scan distance**  ",
+      "line": 2810
+    },
+    {
+      "heading": "**ONE-35 | Sparse strided inspection moments**  ",
+      "line": 2816
+    },
+    {
+      "heading": "**ONE-340 | Sharp one-bit sample complexity**  ",
+      "line": 2822
+    },
+    {
+      "heading": "**ONE-345 | Sharp single-tick trial cost**  ",
+      "line": 2828
+    },
+    {
+      "heading": "**ONE-342 | Optimal pair span**  ",
+      "line": 2834
+    },
+    {
+      "heading": "**ONE-320 | One randomized binary probability suffices at each scale**  ",
+      "line": 2840
+    },
+    {
+      "heading": "**ONE-335 | Exact supremum condition number**  ",
+      "line": 2846
+    },
+    {
+      "heading": "**ONE-333 | Packed transform at every histogram size**  ",
+      "line": 2852
+    },
+    {
+      "heading": "**ONE-329 | Twenty-trit rate measurements**  ",
+      "line": 2858
+    },
+    {
+      "heading": "**ONE-287 | Certified component counts**  ",
+      "line": 2864
+    },
+    {
+      "heading": "**ONE-290 | Finite run probabilities identify the calendar**  ",
+      "line": 2870
+    },
+    {
+      "heading": "**ONE-291 | First oriented finite correction**  ",
+      "line": 2876
+    },
+    {
+      "heading": "**ONE-281 | Exact coincidence at every order**  ",
+      "line": 2882
+    },
+    {
+      "heading": "**ONE-271 | Concentration transition at 3/2**  ",
+      "line": 2888
+    },
+    {
+      "heading": "**ONE-278 | Arithmetic of exact durations**  ",
+      "line": 2894
+    },
+    {
+      "heading": "**ONE-298 | Only missing leading frequency**  ",
+      "line": 2900
+    },
+    {
+      "heading": "**ONE-304 | Invert duration averages on prime grids**  ",
+      "line": 2906
+    },
+    {
+      "heading": "**ONE-306 | Complete sensor symmetry and calibrated recovery**  ",
+      "line": 2912
+    },
+    {
+      "heading": "**ONE-258 | Optimal leading error penalty**  ",
+      "line": 2918
+    },
+    {
+      "heading": "**ONE-206 | One true tick resolves the mixed example**  ",
+      "line": 2924
+    },
+    {
+      "heading": "**ONE-185 | Exact Hamming recovery deadline**  ",
+      "line": 2930
+    },
+    {
+      "heading": "**ONE-207 | Optimal independent clock sampling**  ",
+      "line": 2936
+    },
+    {
+      "heading": "**ONE-114 | A random clock remembers half**  ",
+      "line": 2942
+    },
+    {
+      "heading": "**ONE-178 | Unbounded one-bin penalty on both sides**  ",
+      "line": 2948
+    },
+    {
+      "heading": "**ONE-106 | Unbounded waiting advantage with four clocks**  ",
+      "line": 2954
+    },
+    {
+      "heading": "**ONE-103 | Four fixed probes finally catch up**  ",
+      "line": 2960
+    },
+    {
+      "heading": "**ONE-73 | Logarithmic selection without turns**  ",
+      "line": 2966
+    },
+    {
+      "heading": "**ONE-63 | Least accumulator modulus**  ",
+      "line": 2972
+    },
+    {
+      "heading": "**ONE-68 | Sharp five-contact upper bound**  ",
+      "line": 2978
+    },
+    {
+      "heading": "**ONE-37 | Five gaps for two faults**  ",
+      "line": 2984
+    },
+    {
+      "heading": "**ONE-38 | Sharp three gaps per fault**  ",
+      "line": 2990
+    },
+    {
+      "heading": "**ONE-12 | Joint damage threshold**  ",
+      "line": 2996
+    },
+    {
+      "heading": "**ONE-24 | Universal one-third measurement**  ",
+      "line": 3002
+    },
+    {
+      "heading": "**ONE-47 | Cost of detecting any deviation**  ",
+      "line": 3008
+    },
+    {
+      "heading": "**ONE-51 | Mixed universal batch threshold**  ",
+      "line": 3014
+    },
+    {
+      "heading": "**ONE-347 | Standalone pair and packed demonstrations**  ",
+      "line": 3020
+    },
+    {
+      "heading": "**ONE-03 | Sparse decoder**  ",
+      "line": 3026
+    },
+    {
+      "heading": "**ONE-11 | Disjoint box voting**  ",
+      "line": 3032
+    },
+    {
+      "heading": "**ONE-10 | Balanced prime allocation**  ",
+      "line": 3038
+    },
+    {
+      "heading": "**ONE-13 | Exact gain from auxiliary MSE**  ",
+      "line": 3044
+    },
+    {
+      "heading": "**ONE-15 | Adaptive histogram completion**  ",
+      "line": 3050
+    },
+    {
+      "heading": "**ONE-16 | Single fixed separation meter**  ",
+      "line": 3056
+    },
+    {
+      "heading": "**ONE-19 | Logarithmic noisy profile sampling**  ",
+      "line": 3062
+    },
+    {
+      "heading": "**ONE-23 | Three-fault clock ambiguity**  ",
+      "line": 3068
+    },
+    {
+      "heading": "**ONE-27 | Clock-free reconstruction**  ",
+      "line": 3074
+    },
+    {
+      "heading": "**ONE-28 | Four-site criterion with independent starts**  ",
+      "line": 3080
+    },
+    {
+      "heading": "**ONE-31 | Relative orientation threshold**  ",
+      "line": 3086
+    },
+    {
+      "heading": "**ONE-32 | Rigidity below one and a half cubes**  ",
+      "line": 3092
+    },
+    {
+      "heading": "**ONE-33 | Mean-square lift for relative orientation**  ",
+      "line": 3098
+    },
+    {
+      "heading": "**ONE-36 | Return gaps via backward cuts**  ",
+      "line": 3104
+    },
+    {
+      "heading": "**ONE-40 | Every-window optimum**  ",
+      "line": 3110
+    },
+    {
+      "heading": "**ONE-41 | Shortest balance certificate**  ",
+      "line": 3116
+    },
+    {
+      "heading": "**ONE-44 | Optimal inspection with arbitrary whole-pass erasures**  ",
+      "line": 3122
+    },
+    {
+      "heading": "**ONE-48 | Optimal detection in limited batches**  ",
+      "line": 3128
+    },
+    {
+      "heading": "**ONE-49 | Matching universal batch lower bound**  ",
+      "line": 3134
+    },
+    {
+      "heading": "**ONE-52 | Last unseen sites lower bound**  ",
+      "line": 3140
+    },
+    {
+      "heading": "**ONE-54 | Independent false alarms and misses**  ",
+      "line": 3146
+    },
+    {
+      "heading": "**ONE-55 | General superadditive error charge**  ",
+      "line": 3152
+    },
+    {
+      "heading": "**ONE-59 | Count stability and a trillion-tick record**  ",
+      "line": 3158
+    },
+    {
+      "heading": "**ONE-60 | Stable clock polygon**  ",
+      "line": 3164
+    },
+    {
+      "heading": "**ONE-61 | Exhausting remote aliases**  ",
+      "line": 3170
+    },
+    {
+      "heading": "**ONE-62 | Minimum fractional register sizes**  ",
+      "line": 3176
+    },
+    {
+      "heading": "**ONE-65 | Minimal autonomous state count**  ",
+      "line": 3182
+    },
+    {
+      "heading": "**ONE-72 | Four lifted readings preserve the cell**  ",
+      "line": 3188
+    },
+    {
+      "heading": "**ONE-74 | Compile a trillion readings from 138**  ",
+      "line": 3194
+    },
+    {
+      "heading": "**ONE-75 | Exact horizon for one added label**  ",
+      "line": 3200
+    },
+    {
+      "heading": "**ONE-76 | 73 binary samples force a trillion**  ",
+      "line": 3206
+    },
+    {
+      "heading": "**ONE-78 | Fewer samples for a longer recording**  ",
+      "line": 3212
+    },
+    {
+      "heading": "**ONE-80 | Packing charges pair distances**  ",
+      "line": 3218
+    },
+    {
+      "heading": "**ONE-82 | Sharp asymptotic constant reach**  ",
+      "line": 3224
+    },
+    {
+      "heading": "**ONE-83 | Centered verification schedule**  ",
+      "line": 3230
+    },
+    {
+      "heading": "**ONE-84 | Fifty-five binary readings**  ",
+      "line": 3236
+    },
+    {
+      "heading": "**ONE-87 | Lower bounds and exact word count**  ",
+      "line": 3242
+    },
+    {
+      "heading": "**ONE-88 | Period from a single bend**  ",
+      "line": 3248
+    },
+    {
+      "heading": "**ONE-89 | Exact width triangle and compression**  ",
+      "line": 3254
+    },
+    {
+      "heading": "**ONE-90 | Minimum physical replay via two bases**  ",
+      "line": 3260
+    },
+    {
+      "heading": "**ONE-91 | All compatible clocks by exact modulus**  ",
+      "line": 3266
+    },
+    {
+      "heading": "**ONE-92 | Unique source at seven bins**  ",
+      "line": 3272
+    },
+    {
+      "heading": "**ONE-93 | First time forcing the future**  ",
+      "line": 3278
+    },
+    {
+      "heading": "**ONE-94 | Four clocks and a deciding tick**  ",
+      "line": 3284
+    },
+    {
+      "heading": "**ONE-95 | First departure from shortest-period continuation**  ",
+      "line": 3290
+    },
+    {
+      "heading": "**ONE-97 | Bounded forecast and phase-zero crossing**  ",
+      "line": 3296
+    },
+    {
+      "heading": "**ONE-98 | Infinite mean prediction lifetime**  ",
+      "line": 3302
+    },
+    {
+      "heading": "**ONE-100 | All available time-indexed probes**  ",
+      "line": 3308
+    },
+    {
+      "heading": "**ONE-101 | Four adaptive versus ten fixed**  ",
+      "line": 3314
+    },
+    {
+      "heading": "**ONE-102 | Entropy-optimal probe loses earliest finish**  ",
+      "line": 3320
+    },
+    {
+      "heading": "**ONE-104 | Relative crossings suffice**  ",
+      "line": 3326
+    },
+    {
+      "heading": "**ONE-107 | Linear versus quadratic deadline**  ",
+      "line": 3332
+    },
+    {
+      "heading": "**ONE-108 | Partial block chronological capacity**  ",
+      "line": 3338
+    },
+    {
+      "heading": "**ONE-109 | Exact fixed-probe deadline constants**  ",
+      "line": 3344
+    },
+    {
+      "heading": "**ONE-111 | Four separated bits from two quadrant pairs**  ",
+      "line": 3350
+    },
+    {
+      "heading": "**ONE-115 | Second moment and change frequency**  ",
+      "line": 3356
+    },
+    {
+      "heading": "**ONE-116 | Exact period distribution**  ",
+      "line": 3362
+    },
+    {
+      "heading": "**ONE-117 | Limiting period density**  ",
+      "line": 3368
+    },
+    {
+      "heading": "**ONE-118 | Cubic word entropy from quadratic sums**  ",
+      "line": 3374
+    },
+    {
+      "heading": "**ONE-120 | Only the times of period changes matter**  ",
+      "line": 3380
+    },
+    {
+      "heading": "**ONE-121 | Logarithmic runs of period changes**  ",
+      "line": 3386
+    },
+    {
+      "heading": "**ONE-122 | Geometric word addresses**  ",
+      "line": 3392
+    },
+    {
+      "heading": "**ONE-123 | Polylogarithmic near-tight ranking**  ",
+      "line": 3398
+    },
+    {
+      "heading": "**ONE-126 | Self-contained random access**  ",
+      "line": 3404
+    },
+    {
+      "heading": "**ONE-127 | Worst-case future deadline**  ",
+      "line": 3410
+    },
+    {
+      "heading": "**ONE-131 | Complete physical deadline**  ",
+      "line": 3416
+    },
+    {
+      "heading": "**ONE-132 | Intermediate sensor deadline**  ",
+      "line": 3422
+    },
+    {
+      "heading": "**ONE-135 | Last collisions**  ",
+      "line": 3428
+    },
+    {
+      "heading": "**ONE-136 | Last bin count for arbitrary fixed reading budget**  ",
+      "line": 3434
+    },
+    {
+      "heading": "**ONE-138 | Exact sensor design for every budget**  ",
+      "line": 3440
+    },
+    {
+      "heading": "**ONE-143 | Subpolynomial sensor search**  ",
+      "line": 3446
+    },
+    {
+      "heading": "**ONE-144 | Two boundary checks and a trillion-scale block**  ",
+      "line": 3452
+    },
+    {
+      "heading": "**ONE-146 | Every two-reading failure by one division**  ",
+      "line": 3458
+    },
+    {
+      "heading": "**ONE-149 | Exact three-reading obstruction**  ",
+      "line": 3464
+    },
+    {
+      "heading": "**ONE-159 | No tick loop for fine grids**  ",
+      "line": 3470
+    },
+    {
+      "heading": "**ONE-161 | Universal resolution plateaus**  ",
+      "line": 3476
+    },
+    {
+      "heading": "**ONE-162 | Exact two-search compiler**  ",
+      "line": 3482
+    },
+    {
+      "heading": "**ONE-164 | Rational correction dichotomy**  ",
+      "line": 3488
+    },
+    {
+      "heading": "**ONE-166 | Discrete limiting law with all moments**  ",
+      "line": 3494
+    },
+    {
+      "heading": "**ONE-168 | Mean and certified information**  ",
+      "line": 3500
+    },
+    {
+      "heading": "**ONE-169 | Universal irrational search law**  ",
+      "line": 3506
+    },
+    {
+      "heading": "**ONE-170 | Removing all large primes**  ",
+      "line": 3512
+    },
+    {
+      "heading": "**ONE-173 | Fifteen decimal places of search cost**  ",
+      "line": 3518
+    },
+    {
+      "heading": "**ONE-176 | Sublinear tuning restores the universal law**  ",
+      "line": 3524
+    },
+    {
+      "heading": "**ONE-181 | Exact same-rate substitution distance**  ",
+      "line": 3530
+    },
+    {
+      "heading": "**ONE-182 | Closest phase ranks in constant arithmetic**  ",
+      "line": 3536
+    },
+    {
+      "heading": "**ONE-187 | Physical phase repair**  ",
+      "line": 3542
+    },
+    {
+      "heading": "**ONE-188 | Twenty-period list**  ",
+      "line": 3548
+    },
+    {
+      "heading": "**ONE-192 | Period contraction after deletions**  ",
+      "line": 3554
+    },
+    {
+      "heading": "**ONE-195 | Deletion distance phase transition**  ",
+      "line": 3560
+    },
+    {
+      "heading": "**ONE-199 | Exact mixed error deadline**  ",
+      "line": 3566
+    },
+    {
+      "heading": "**ONE-201 | Shortest repeated span**  ",
+      "line": 3572
+    },
+    {
+      "heading": "**ONE-204 | Mixed decoder with exact ambiguity detection**  ",
+      "line": 3578
+    },
+    {
+      "heading": "**ONE-205 | Alignment by modular distance**  ",
+      "line": 3584
+    },
+    {
+      "heading": "**ONE-213 | Extending a progression**  ",
+      "line": 3590
+    },
+    {
+      "heading": "**ONE-214 | Four labels with fixed dependence**  ",
+      "line": 3596
+    },
+    {
+      "heading": "**ONE-215 | Universal carry**  ",
+      "line": 3602
+    },
+    {
+      "heading": "**ONE-218 | Finite emulation criterion**  ",
+      "line": 3608
+    },
+    {
+      "heading": "**ONE-219 | Sharp uniform record budget**  ",
+      "line": 3614
+    },
+    {
+      "heading": "**ONE-221 | Three labels at arbitrary separation**  ",
+      "line": 3620
+    },
+    {
+      "heading": "**ONE-222 | Sharp triple list size**  ",
+      "line": 3626
+    },
+    {
+      "heading": "**ONE-225 | Sparse grid error period**  ",
+      "line": 3632
+    },
+    {
+      "heading": "**ONE-227 | Doubling breaks exactness**  ",
+      "line": 3638
+    },
+    {
+      "heading": "**ONE-230 | Three-gate count for any ring**  ",
+      "line": 3644
+    },
+    {
+      "heading": "**ONE-232 | Reconstruct by arbitrary rank**  ",
+      "line": 3650
+    },
+    {
+      "heading": "**ONE-233 | All binary ring records**  ",
+      "line": 3656
+    },
+    {
+      "heading": "**ONE-238 | Exact two-batch construction**  ",
+      "line": 3662
+    },
+    {
+      "heading": "**ONE-239 | Two-batch sharpness**  ",
+      "line": 3668
+    },
+    {
+      "heading": "**ONE-241 | Optimal total with forty batches**  ",
+      "line": 3674
+    },
+    {
+      "heading": "**ONE-243 | Three-batch complexity**  ",
+      "line": 3680
+    },
+    {
+      "heading": "**ONE-244 | Geometric obstruction to sharing probes**  ",
+      "line": 3686
+    },
+    {
+      "heading": "**ONE-246 | Ten bins recover step for free**  ",
+      "line": 3692
+    },
+    {
+      "heading": "**ONE-248 | Mirrored phase obstruction**  ",
+      "line": 3698
+    },
+    {
+      "heading": "**ONE-252 | Programmable bin offsets**  ",
+      "line": 3704
+    },
+    {
+      "heading": "**ONE-254 | A false step bit is one signed power**  ",
+      "line": 3710
+    },
+    {
+      "heading": "**ONE-255 | Sevenths locate the lie**  ",
+      "line": 3716
+    },
+    {
+      "heading": "**ONE-262 | Two tests for a sparse interval**  ",
+      "line": 3722
+    },
+    {
+      "heading": "**ONE-263 | Nonmonotone error localization**  ",
+      "line": 3728
+    },
+    {
+      "heading": "**ONE-265 | Two batches with b false answers**  ",
+      "line": 3734
+    },
+    {
+      "heading": "**ONE-269 | Extra probes form an error code**  ",
+      "line": 3740
+    },
+    {
+      "heading": "**ONE-272 | Matching clocks concentrate at rational slopes**  ",
+      "line": 3746
+    },
+    {
+      "heading": "**ONE-273 | Agreement lifetime**  ",
+      "line": 3752
+    },
+    {
+      "heading": "**ONE-274 | Logarithmic waiting correction**  ",
+      "line": 3758
+    },
+    {
+      "heading": "**ONE-280 | A dense singular law**  ",
+      "line": 3764
+    },
+    {
+      "heading": "**ONE-282 | Three clocks reveal parity**  ",
+      "line": 3770
+    },
+    {
+      "heading": "**ONE-283 | Finite interval support with singular probabilities**  ",
+      "line": 3776
+    },
+    {
+      "heading": "**ONE-286 | Finite Euler interval algorithm**  ",
+      "line": 3782
+    },
+    {
+      "heading": "**ONE-288 | Minimal periods and band densities**  ",
+      "line": 3788
+    },
+    {
+      "heading": "**ONE-289 | Single-residue duration band**  ",
+      "line": 3794
+    },
+    {
+      "heading": "**ONE-295 | Filtered pair covariance by degree-two floor moments**  ",
+      "line": 3800
+    },
+    {
+      "heading": "**ONE-300 | A triangular filter measures direction**  ",
+      "line": 3806
+    },
+    {
+      "heading": "**ONE-301 | Orientation at every denominator**  ",
+      "line": 3812
+    },
+    {
+      "heading": "**ONE-302 | Rate profile encoded by durations**  ",
+      "line": 3818
+    },
+    {
+      "heading": "**ONE-308 | Recover six quadratic density values from durations**  ",
+      "line": 3824
+    },
+    {
+      "heading": "**ONE-311 | Three ticks read the triangle transform**  ",
+      "line": 3830
+    },
+    {
+      "heading": "**ONE-314 | Certified rational triple reader**  ",
+      "line": 3836
+    },
+    {
+      "heading": "**ONE-315 | Four binary readings reduce to parity**  ",
+      "line": 3842
+    },
+    {
+      "heading": "**ONE-317 | Binary four consecutive criterion**  ",
+      "line": 3848
+    },
+    {
+      "heading": "**ONE-318 | All binary histograms at four ticks**  ",
+      "line": 3854
+    },
+    {
+      "heading": "**ONE-319 | Sharp Fourier decay threshold**  ",
+      "line": 3860
+    },
+    {
+      "heading": "**ONE-323 | Sharp decay law for every spacing**  ",
+      "line": 3866
+    },
+    {
+      "heading": "**ONE-325 | Two signed convolutions read any odd prime grid**  ",
+      "line": 3872
+    },
+    {
+      "heading": "**ONE-326 | Prime transform nearly preserves lengths**  ",
+      "line": 3878
+    },
+    {
+      "heading": "**ONE-327 | Verified packed integer inversion**  ",
+      "line": 3884
+    },
+    {
+      "heading": "**ONE-328 | Exact large rate histogram**  ",
+      "line": 3890
+    },
+    {
+      "heading": "**ONE-330 | Dyadic jump decomposition**  ",
+      "line": 3896
+    },
+    {
+      "heading": "**ONE-331 | Certified dyadic recovery**  ",
+      "line": 3902
+    },
+    {
+      "heading": "**ONE-332 | Universal conditioning of the jump matrix**  ",
+      "line": 3908
+    },
+    {
+      "heading": "**ONE-338 | A quarter turn restores direction**  ",
+      "line": 3914
+    },
+    {
+      "heading": "**ONE-344 | Quarter-bin recovery at span one**  ",
+      "line": 3920
+    },
+    {
+      "heading": "**ONE-348 | No loss of precision order from omitting one row**  ",
+      "line": 3926
+    },
+    {
+      "heading": "**ONE-01 | One scan inversion**  ",
+      "line": 3932
+    },
+    {
+      "heading": "**ONE-04 | Reverse allocation blocks**  ",
+      "line": 3938
+    },
+    {
+      "heading": "**ONE-05 | Rank of systematic inspection**  ",
+      "line": 3944
+    },
+    {
+      "heading": "**ONE-08 | Individual phase distance**  ",
+      "line": 3950
+    },
+    {
+      "heading": "**ONE-09 | Transfer dominance**  ",
+      "line": 3956
+    },
+    {
+      "heading": "**ONE-14 | Enumeration and reflection controls**  ",
+      "line": 3962
+    },
+    {
+      "heading": "**ONE-17 | Hybrid decoding checks**  ",
+      "line": 3968
+    },
+    {
+      "heading": "**ONE-20 | Minimum noisy two-site meters**  ",
+      "line": 3974
+    },
+    {
+      "heading": "**ONE-22 | Coprime clock alignment**  ",
+      "line": 3980
+    },
+    {
+      "heading": "**ONE-25 | Near-half failure and size search**  ",
+      "line": 3986
+    },
+    {
+      "heading": "**ONE-29 | Reflected doublets and resolved triples**  ",
+      "line": 3992
+    },
+    {
+      "heading": "**ONE-30 | Prime weight synchronizes from triple views**  ",
+      "line": 3998
+    },
+    {
+      "heading": "**ONE-39 | Sparse checks, timing and search shortfall**  ",
+      "line": 4004
+    },
+    {
+      "heading": "**ONE-42 | Finite schedule inventory**  ",
+      "line": 4010
+    },
+    {
+      "heading": "**ONE-45 | Nonconsecutive erasure obstruction**  ",
+      "line": 4016
+    },
+    {
+      "heading": "**ONE-46 | Survivor enumeration and dynamic calculation**  ",
+      "line": 4022
+    },
+    {
+      "heading": "**ONE-50 | Feedback checks and fixture correction**  ",
+      "line": 4028
+    },
+    {
+      "heading": "**ONE-53 | Mixed damage verification**  ",
+      "line": 4034
+    },
+    {
+      "heading": "**ONE-57 | Direct depth inversion**  ",
+      "line": 4040
+    },
+    {
+      "heading": "**ONE-58 | Endpoint formula for linear charging**  ",
+      "line": 4046
+    },
+    {
+      "heading": "**ONE-64 | Least immediate period**  ",
+      "line": 4052
+    },
+    {
+      "heading": "**ONE-66 | Clock controls and equality correction**  ",
+      "line": 4058
+    },
+    {
+      "heading": "**ONE-67 | Projection by pairs**  ",
+      "line": 4064
+    },
+    {
+      "heading": "**ONE-69 | Five private witnesses**  ",
+      "line": 4070
+    },
+    {
+      "heading": "**ONE-70 | One-bit linear certificate**  ",
+      "line": 4076
+    },
+    {
+      "heading": "**ONE-71 | Sparse equal bins attain five**  ",
+      "line": 4082
+    },
+    {
+      "heading": "**ONE-77 | Finite constant-word criterion**  ",
+      "line": 4088
+    },
+    {
+      "heading": "**ONE-79 | Multiplicative reach**  ",
+      "line": 4094
+    },
+    {
+      "heading": "**ONE-81 | Consecutive pair array**  ",
+      "line": 4100
+    },
+    {
+      "heading": "**ONE-86 | Centroid area guarantee**  ",
+      "line": 4106
+    },
+    {
+      "heading": "**ONE-96 | Ray updates for later observations**  ",
+      "line": 4112
+    },
+    {
+      "heading": "**ONE-99 | Finite conditional mean**  ",
+      "line": 4118
+    },
+    {
+      "heading": "**ONE-105 | Exact four-site maxima**  ",
+      "line": 4124
+    },
+    {
+      "heading": "**ONE-110 | Dyadic pair observation**  ",
+      "line": 4130
+    },
+    {
+      "heading": "**ONE-112 | Seven dyadic bits**  ",
+      "line": 4136
+    },
+    {
+      "heading": "**ONE-113 | Off-grid seventh width**  ",
+      "line": 4142
+    },
+    {
+      "heading": "**ONE-119 | Seventh fixed deadline constant**  ",
+      "line": 4148
+    },
+    {
+      "heading": "**ONE-128 | Off-center modulus restriction**  ",
+      "line": 4154
+    },
+    {
+      "heading": "**ONE-129 | Exceptional equality witness**  ",
+      "line": 4160
+    },
+    {
+      "heading": "**ONE-130 | Finite worst-case comparisons**  ",
+      "line": 4166
+    },
+    {
+      "heading": "**ONE-134 | Fine resolution graph**  ",
+      "line": 4172
+    },
+    {
+      "heading": "**ONE-139 | Independent table of last delays**  ",
+      "line": 4178
+    },
+    {
+      "heading": "**ONE-140 | Step reduction**  ",
+      "line": 4184
+    },
+    {
+      "heading": "**ONE-141 | Unit step upper bound**  ",
+      "line": 4190
+    },
+    {
+      "heading": "**ONE-142 | Double steps excluded by parity**  ",
+      "line": 4196
+    },
+    {
+      "heading": "**ONE-147 | First safe count and temporary windows**  ",
+      "line": 4202
+    },
+    {
+      "heading": "**ONE-151 | Centered determinant-one hypothesis**  ",
+      "line": 4208
+    },
+    {
+      "heading": "**ONE-152 | One small obstruction**  ",
+      "line": 4214
+    },
+    {
+      "heading": "**ONE-155 | Counterexample length bound**  ",
+      "line": 4220
+    },
+    {
+      "heading": "**ONE-156 | Consecutive grids at high resolution**  ",
+      "line": 4226
+    },
+    {
+      "heading": "**ONE-157 | Coprime shortcut with elementary sieve**  ",
+      "line": 4232
+    },
+    {
+      "heading": "**ONE-158 | Finite remainder and 58 exceptions**  ",
+      "line": 4238
+    },
+    {
+      "heading": "**ONE-163 | Adding 250 billion bins buys seven ticks**  ",
+      "line": 4244
+    },
+    {
+      "heading": "**ONE-165 | Unbounded correction witnesses**  ",
+      "line": 4250
+    },
+    {
+      "heading": "**ONE-167 | Exact distribution at ratio three halves**  ",
+      "line": 4256
+    },
+    {
+      "heading": "**ONE-171 | Universal mean correction on each branch**  ",
+      "line": 4262
+    },
+    {
+      "heading": "**ONE-172 | Ternary universal sieve**  ",
+      "line": 4268
+    },
+    {
+      "heading": "**ONE-174 | Certified long tail**  ",
+      "line": 4274
+    },
+    {
+      "heading": "**ONE-177 | Integer ratios always delay after adding one bin**  ",
+      "line": 4280
+    },
+    {
+      "heading": "**ONE-179 | Timing examples and sweeps**  ",
+      "line": 4286
+    },
+    {
+      "heading": "**ONE-180 | Unequal rate error floor**  ",
+      "line": 4292
+    },
+    {
+      "heading": "**ONE-183 | First unit rank separation**  ",
+      "line": 4298
+    },
+    {
+      "heading": "**ONE-186 | Trillion-grid noise witnesses**  ",
+      "line": 4304
+    },
+    {
+      "heading": "**ONE-189 | Correcting deliberately corrupted labels**  ",
+      "line": 4310
+    },
+    {
+      "heading": "**ONE-191 | Sharp untimed deletion deadline**  ",
+      "line": 4316
+    },
+    {
+      "heading": "**ONE-193 | Count all schedules hiding a loss**  ",
+      "line": 4322
+    },
+    {
+      "heading": "**ONE-194 | Recover an uninterrupted 1425-label loss**  ",
+      "line": 4328
+    },
+    {
+      "heading": "**ONE-196 | Nearly equal alphabets force large grids**  ",
+      "line": 4334
+    },
+    {
+      "heading": "**ONE-197 | Exact cyclic ambiguity decoder**  ",
+      "line": 4340
+    },
+    {
+      "heading": "**ONE-198b | At the limit**  ",
+      "line": 4346
+    },
+    {
+      "heading": "**ONE-200 | Repeated agreement variation**  ",
+      "line": 4352
+    },
+    {
+      "heading": "**ONE-202 | Negative shifts attain the budget**  ",
+      "line": 4358
+    },
+    {
+      "heading": "**ONE-203 | One more ambiguous tick**  ",
+      "line": 4364
+    },
+    {
+      "heading": "**ONE-208 | Phase-independent scheduling**  ",
+      "line": 4370
+    },
+    {
+      "heading": "**ONE-209 | Triple rule**  ",
+      "line": 4376
+    },
+    {
+      "heading": "**ONE-210 | First binary dependence**  ",
+      "line": 4382
+    },
+    {
+      "heading": "**ONE-211 | Two odd times and two even**  ",
+      "line": 4388
+    },
+    {
+      "heading": "**ONE-216 | Fourth label prediction**  ",
+      "line": 4394
+    },
+    {
+      "heading": "**ONE-217 | Exact grid covariance**  ",
+      "line": 4400
+    },
+    {
+      "heading": "**ONE-220 | Exact joint law by quadrature**  ",
+      "line": 4406
+    },
+    {
+      "heading": "**ONE-223 | Trillion tick triple**  ",
+      "line": 4412
+    },
+    {
+      "heading": "**ONE-224 | Sparse pair criterion**  ",
+      "line": 4418
+    },
+    {
+      "heading": "**ONE-226 | Exact collision correction**  ",
+      "line": 4424
+    },
+    {
+      "heading": "**ONE-231 | Unequal bins at huge scale**  ",
+      "line": 4430
+    },
+    {
+      "heading": "**ONE-236 | 159-probe replay**  ",
+      "line": 4436
+    },
+    {
+      "heading": "**ONE-237 | Batched phase bound**  ",
+      "line": 4442
+    },
+    {
+      "heading": "**ONE-240 | Two-batch exhaustive check**  ",
+      "line": 4448
+    },
+    {
+      "heading": "**ONE-242 | Many-batch reconstruction checks**  ",
+      "line": 4454
+    },
+    {
+      "heading": "**ONE-247 | Concurrent phase and step bisection**  ",
+      "line": 4460
+    },
+    {
+      "heading": "**ONE-249 | Multibin enumeration**  ",
+      "line": 4466
+    },
+    {
+      "heading": "**ONE-250 | Odd sensor lower bound**  ",
+      "line": 4472
+    },
+    {
+      "heading": "**ONE-251 | Wide odd sensors**  ",
+      "line": 4478
+    },
+    {
+      "heading": "**ONE-253 | Odd sensor replay**  ",
+      "line": 4484
+    },
+    {
+      "heading": "**ONE-256 | Phase search with one false answer**  ",
+      "line": 4490
+    },
+    {
+      "heading": "**ONE-257 | Single-error reader checks and earlier locator**  ",
+      "line": 4496
+    },
+    {
+      "heading": "**ONE-259 | Ordered phase weights for multiple lies**  ",
+      "line": 4502
+    },
+    {
+      "heading": "**ONE-260 | Local signed correction**  ",
+      "line": 4508
+    },
+    {
+      "heading": "**ONE-261 | Coarse phase reference**  ",
+      "line": 4514
+    },
+    {
+      "heading": "**ONE-264 | Restart and multi-error checks**  ",
+      "line": 4520
+    },
+    {
+      "heading": "**ONE-266 | Triangular phase profile**  ",
+      "line": 4526
+    },
+    {
+      "heading": "**ONE-267 | Stability and exact known-step price**  ",
+      "line": 4532
+    },
+    {
+      "heading": "**ONE-268 | Grid rigidity under unit multiplication**  ",
+      "line": 4538
+    },
+    {
+      "heading": "**ONE-270 | Logarithmic rate test**  ",
+      "line": 4544
+    },
+    {
+      "heading": "**ONE-275 | Exact and ternary power sums**  ",
+      "line": 4550
+    },
+    {
+      "heading": "**ONE-276 | Double endpoint extension**  ",
+      "line": 4556
+    },
+    {
+      "heading": "**ONE-277 | Divisor and coprime cases**  ",
+      "line": 4562
+    },
+    {
+      "heading": "**ONE-279 | All limiting amplitudes**  ",
+      "line": 4568
+    },
+    {
+      "heading": "**ONE-284 | Unbounded band counts**  ",
+      "line": 4574
+    },
+    {
+      "heading": "**ONE-285 | Run counts and band certificates**  ",
+      "line": 4580
+    },
+    {
+      "heading": "**ONE-292 | Numerical resolution of the odd term**  ",
+      "line": 4586
+    },
+    {
+      "heading": "**ONE-296 | Projection by prime permutations**  ",
+      "line": 4592
+    },
+    {
+      "heading": "**ONE-297 | First negative covariance**  ",
+      "line": 4598
+    },
+    {
+      "heading": "**ONE-299 | Orientation on residues modulo three**  ",
+      "line": 4604
+    },
+    {
+      "heading": "**ONE-303 | Isolate rate contrasts by divisibility**  ",
+      "line": 4610
+    },
+    {
+      "heading": "**ONE-305 | Polynomial sufficient sampling length**  ",
+      "line": 4616
+    },
+    {
+      "heading": "**ONE-307 | Quadratic contact quadrature**  ",
+      "line": 4622
+    },
+    {
+      "heading": "**ONE-309 | Consecutive probabilities identify folded histograms**  ",
+      "line": 4628
+    },
+    {
+      "heading": "**ONE-310 | Certified consecutive probability inversion**  ",
+      "line": 4634
+    },
+    {
+      "heading": "**ONE-312 | Continuous profile by odd Möbius inversion**  ",
+      "line": 4640
+    },
+    {
+      "heading": "**ONE-316 | Dilation operators for binary data**  ",
+      "line": 4646
+    },
+    {
+      "heading": "**ONE-321 | Certified binary rate reader**  ",
+      "line": 4652
+    },
+    {
+      "heading": "**ONE-322 | Independent integration of labels**  ",
+      "line": 4658
+    },
+    {
+      "heading": "**ONE-324 | Optimal spacing mixture for the contraction bound**  ",
+      "line": 4664
+    },
+    {
+      "heading": "**ONE-334 | General integer recovery**  ",
+      "line": 4670
+    },
+    {
+      "heading": "**ONE-336 | Optimal universal scalar step**  ",
+      "line": 4676
+    },
+    {
+      "heading": "**ONE-337 | One bit without references**  ",
+      "line": 4682
+    },
+    {
+      "heading": "**ONE-341 | Finite quarter-turn experiment**  ",
+      "line": 4688
+    },
+    {
+      "heading": "**ONE-343 | Centered offsets lose fourth-order precision**  ",
+      "line": 4694
+    },
+    {
+      "heading": "**ONE-07 | Phase sum conjecture corrected**  ",
+      "line": 4700
+    },
+    {
+      "heading": "**ONE-06 | Offline checks and collision**  ",
+      "line": 4706
+    },
+    {
+      "heading": "**ONE-21 | Greedy selection loses at 315**  ",
+      "line": 4712
+    },
+    {
+      "heading": "**ONE-26 | Alignment fixtures and missing coverage**  ",
+      "line": 4718
+    },
+    {
+      "heading": "**ONE-34 | Witnesses and omitted zero bins**  ",
+      "line": 4724
+    },
+    {
+      "heading": "**ONE-43 | Schedule enumeration and growth limit**  ",
+      "line": 4730
+    },
+    {
+      "heading": "**ONE-56 | Five charge models**  ",
+      "line": 4736
+    },
+    {
+      "heading": "**ONE-71b | Sparse binary maximum**  ",
+      "line": 4742
+    },
+    {
+      "heading": "**ONE-124 | Prime cutoff lost one trit**  ",
+      "line": 4748
+    },
+    {
+      "heading": "**ONE-133 | Coprime endpoint gap**  ",
+      "line": 4754
+    },
+    {
+      "heading": "**ONE-137 | Range of last-bin rule**  ",
+      "line": 4760
+    },
+    {
+      "heading": "**ONE-145 | Unbounded sensor penalty**  ",
+      "line": 4766
+    },
+    {
+      "heading": "**ONE-148 | Constructed collision audit**  ",
+      "line": 4772
+    },
+    {
+      "heading": "**ONE-150 | Three-reading replay**  ",
+      "line": 4778
+    },
+    {
+      "heading": "**ONE-153 | Normalized minima**  ",
+      "line": 4784
+    },
+    {
+      "heading": "**ONE-160 | Edge-only search fails**  ",
+      "line": 4790
+    },
+    {
+      "heading": "**ONE-175 | Five irrational sweeps**  ",
+      "line": 4796
+    },
+    {
+      "heading": "**ONE-184 | Rank gap sweep**  ",
+      "line": 4802
+    },
+    {
+      "heading": "**ONE-189a | One substitution destroys three returns**  ",
+      "line": 4808
+    },
+    {
+      "heading": "**ONE-189b | Periodic bottleneck dominates early test**  ",
+      "line": 4814
+    },
+    {
+      "heading": "**ONE-190 | Direct Hamming checks**  ",
+      "line": 4820
+    },
+    {
+      "heading": "**ONE-198 | Transition checks**  ",
+      "line": 4826
+    },
+    {
+      "heading": "**ONE-198a | One cycle per period hides ambiguity**  ",
+      "line": 4832
+    },
+    {
+      "heading": "**ONE-199a | Superseded small-loss shortcut**  ",
+      "line": 4838
+    },
+    {
+      "heading": "**ONE-228 | Divisor scan**  ",
+      "line": 4844
+    },
+    {
+      "heading": "**ONE-240b | Reused separator**  ",
+      "line": 4850
+    },
+    {
+      "heading": "**ONE-245 | Shared sign rank route**  ",
+      "line": 4856
+    },
+    {
+      "heading": "**ONE-294 | Different radicals need not be orthogonal**  ",
+      "line": 4862
+    },
+    {
+      "heading": "**ONE-307a | Two lengths insufficient in a direct comparison**  ",
+      "line": 4868
+    },
+    {
+      "heading": "**ONE-308a | Fine grids amplify residuals**  ",
+      "line": 4874
+    },
+    {
+      "heading": "**ONE-349 | General width of parity probes**  ",
+      "line": 4880
+    },
+    {
+      "heading": "**ONE-350 | First-batch gap law**  ",
+      "line": 4886
+    },
+    {
+      "heading": "**ONE-351 | General odd-bin optimum**  ",
+      "line": 4892
+    },
+    {
+      "heading": "**ONE-352 | Hidden-step coefficient**  ",
+      "line": 4898
+    },
+    {
+      "heading": "**ONE-353 | Duration band growth**  ",
+      "line": 4904
+    },
+    {
+      "heading": "**ONE-354 | Consecutive rank at larger orders**  ",
+      "line": 4910
+    },
+    {
+      "heading": "**ONE-355 | Intermediate separation and statistical cost**  ",
+      "line": 4916
+    },
+    {
+      "heading": "**ONE-356 | Native receipt register**  ",
+      "line": 4922
+    },
+    {
+      "heading": "**ONE-357 | Offline provenance and evidence coverage**  ",
+      "line": 4928
+    },
+    {
+      "heading": "**ONE-18 | Duplicate test site**  ",
+      "line": 4934
+    },
+    {
+      "heading": "**ONE-69a | Boundary conversion**  ",
+      "line": 4940
+    },
+    {
+      "heading": "**ONE-71a | Oversized mask**  ",
+      "line": 4946
+    },
+    {
+      "heading": "**ONE-82a | Array domain guard**  ",
+      "line": 4952
+    },
+    {
+      "heading": "**ONE-104a | Signed time reindexing**  ",
+      "line": 4958
+    },
+    {
+      "heading": "**ONE-109a | Python bisection search stopped**  ",
+      "line": 4964
+    },
+    {
+      "heading": "**ONE-115a | Double-counted initial second moment**  ",
+      "line": 4970
+    },
+    {
+      "heading": "**ONE-121a | All-one increment guard**  ",
+      "line": 4976
+    },
+    {
+      "heading": "**ONE-133a | Empty maximum**  ",
+      "line": 4982
+    },
+    {
+      "heading": "**ONE-137a | Threshold ties**  ",
+      "line": 4988
+    },
+    {
+      "heading": "**ONE-145a | Bracketed row reader**  ",
+      "line": 4994
+    },
+    {
+      "heading": "**ONE-150a | Boundary orientation**  ",
+      "line": 5000
+    },
+    {
+      "heading": "**ONE-153a | Empty lower-bound test**  ",
+      "line": 5006
+    },
+    {
+      "heading": "**ONE-168a | Truncated native previews**  ",
+      "line": 5012
+    },
+    {
+      "heading": "**ONE-174a | Exploratory tilt overflow**  ",
+      "line": 5018
+    },
+    {
+      "heading": "**ONE-212 | Denominator shortcuts fail**  ",
+      "line": 5024
+    },
+    {
+      "heading": "**ONE-228a | Premature residue signs**  ",
+      "line": 5030
+    },
+    {
+      "heading": "**ONE-228b | Single component diagnostic**  ",
+      "line": 5036
+    },
+    {
+      "heading": "**ONE-240a | Duplicate rate interval**  ",
+      "line": 5042
+    },
+    {
+      "heading": "**ONE-245a | Subset maximization detour**  ",
+      "line": 5048
+    },
+    {
+      "heading": "**ONE-253a | Odd modulus count display**  ",
+      "line": 5054
+    },
+    {
+      "heading": "**ONE-257a | Incorrect reflection baseline**  ",
+      "line": 5060
+    },
+    {
+      "heading": "**ONE-264a | Phase harness scope**  ",
+      "line": 5066
+    },
+    {
+      "heading": "**ONE-279a | Type control in product ratio**  ",
+      "line": 5072
+    },
+    {
+      "heading": "**ONE-285a | Ternary truncation boundary**  ",
+      "line": 5078
+    },
+    {
+      "heading": "**ONE-292a | Negative decimal display**  ",
+      "line": 5084
+    },
+    {
+      "heading": "**ONE-299a | Tightening an L-series display**  ",
+      "line": 5090
+    },
+    {
+      "heading": "**ONE-308b | Half-grid integration correction**  ",
+      "line": 5096
+    },
+    {
+      "heading": "**ONE-310a | Correction to survival scaling check**  ",
+      "line": 5102
+    },
+    {
+      "heading": "**ONE-327a | Iterator versus factor list**  ",
+      "line": 5108
+    },
+    {
+      "heading": "**ONE-329a | Scaled acceptance bound**  ",
+      "line": 5114
+    },
+    {
+      "heading": "**ONE-341a | Private helper import**  ",
+      "line": 5120
+    },
+    {
+      "heading": "**ONE-356a | Rank transcript format**  ",
+      "line": 5126
+    },
+    {
+      "heading": "## THREE · RESULTS_INDEX",
+      "line": 5133
+    },
+    {
+      "heading": "**THREE-189 | Exact number of maximal reports before choosing a suffix**",
+      "line": 5135
+    },
+    {
+      "heading": "**THREE-181 | Sharp universal first-message bound**",
+      "line": 5141
+    },
+    {
+      "heading": "**THREE-177 | Exact price list for arbitrary radius inventories**",
+      "line": 5147
+    },
+    {
+      "heading": "**THREE-184 | Minimum encoding for fully covered mixed banks**",
+      "line": 5153
+    },
+    {
+      "heading": "**THREE-185 | Locality for every fixed ordered continuation**",
+      "line": 5159
+    },
+    {
+      "heading": "**THREE-188 | Inventory price from short chains**",
+      "line": 5165
+    },
+    {
+      "heading": "**THREE-190 | One winning profile and 2b+1 losses certify an inventory law**",
+      "line": 5171
+    },
+    {
+      "heading": "**THREE-182 | Implicit drifting bank reads 4099 trits**",
+      "line": 5177
+    },
+    {
+      "heading": "**THREE-183 | Constant number of integer operations for implicit addressing**",
+      "line": 5183
+    },
+    {
+      "heading": "**THREE-174 | Minimal first-message alphabet**",
+      "line": 5189
+    },
+    {
+      "heading": "**THREE-175 | Two weights and three local bins**",
+      "line": 5195
+    },
+    {
+      "heading": "**THREE-169 | Three short windows replace raw enumeration**",
+      "line": 5201
+    },
+    {
+      "heading": "**THREE-171 | A test useless alone can protect another**",
+      "line": 5207
+    },
+    {
+      "heading": "**THREE-186 | Eventual linear growth on any inventory ray**",
+      "line": 5213
+    },
+    {
+      "heading": "**THREE-108 | All polynomial coefficients**",
+      "line": 5219
+    },
+    {
+      "heading": "**THREE-120 | Nonconstant periodic remainder**",
+      "line": 5225
+    },
+    {
+      "heading": "**THREE-140 | One integer square root sets the minimum budget**",
+      "line": 5231
+    },
+    {
+      "heading": "**THREE-125 | Fibonacci tilings classify all optimal first batches**",
+      "line": 5237
+    },
+    {
+      "heading": "**THREE-157 | One square root chooses the schedule**",
+      "line": 5243
+    },
+    {
+      "heading": "**THREE-74 | Universal signed balancing**",
+      "line": 5249
+    },
+    {
+      "heading": "**THREE-96 | Clipping inside the protected set**",
+      "line": 5255
+    },
+    {
+      "heading": "**THREE-176 | Depth 26 bound**",
+      "line": 5261
+    },
+    {
+      "heading": "**THREE-48 | Eight trits with one extra reading**",
+      "line": 5267
+    },
+    {
+      "heading": "**THREE-51 | Eight-copy perfect hybrid**",
+      "line": 5273
+    },
+    {
+      "heading": "**THREE-47 | A single alternate reading**",
+      "line": 5279
+    },
+    {
+      "heading": "**THREE-46 | One saved question**",
+      "line": 5285
+    },
+    {
+      "heading": "**THREE-44 | 23-level finite interval**",
+      "line": 5291
+    },
+    {
+      "heading": "**THREE-43 | Occupancy-weighted certificate**",
+      "line": 5297
+    },
+    {
+      "heading": "**THREE-42 | Compressed monotone frontiers**",
+      "line": 5303
+    },
+    {
+      "heading": "**THREE-41 | Effective convergence rate**",
+      "line": 5309
+    },
+    {
+      "heading": "**THREE-40 | Limiting cost of one wrong threshold answer**",
+      "line": 5315
+    },
+    {
+      "heading": "**THREE-39c | Depth-20 certificate**",
+      "line": 5321
+    },
+    {
+      "heading": "**THREE-37 | Pivot counting**",
+      "line": 5327
+    },
+    {
+      "heading": "**THREE-32 | Exact count conservation**",
+      "line": 5333
+    },
+    {
+      "heading": "**THREE-28 | Many-round capacity with endpoint correction**",
+      "line": 5339
+    },
+    {
+      "heading": "**THREE-26 | Gap allocation and growing-round capacity**",
+      "line": 5345
+    },
+    {
+      "heading": "**THREE-23 | Growing adversarial allowance**",
+      "line": 5351
+    },
+    {
+      "heading": "**THREE-20 | Two-lie order classification**",
+      "line": 5357
+    },
+    {
+      "heading": "**THREE-16 | Unique one-lie slope reversal**",
+      "line": 5363
+    },
+    {
+      "heading": "**THREE-17 | Energy bound for batch order**",
+      "line": 5369
+    },
+    {
+      "heading": "**THREE-15 | Fixed first width harmonic weights**",
+      "line": 5375
+    },
+    {
+      "heading": "**THREE-14 | Batch order reversal**",
+      "line": 5381
+    },
+    {
+      "heading": "**THREE-13 | Eventual affine periodicity**",
+      "line": 5387
+    },
+    {
+      "heading": "**THREE-12 | Exact arbitrary finite feedback**",
+      "line": 5393
+    },
+    {
+      "heading": "**THREE-07 | Shared lie capacity**",
+      "line": 5399
+    },
+    {
+      "heading": "**THREE-06 | Count sufficiency and two batches**",
+      "line": 5405
+    },
+    {
+      "heading": "**THREE-01 | Bundling dominates fixed thresholds**",
+      "line": 5411
+    },
+    {
+      "heading": "**THREE-02 | Robust partition equivalence**",
+      "line": 5417
+    },
+    {
+      "heading": "**THREE-54 | Switching orders at eleven trits**",
+      "line": 5423
+    },
+    {
+      "heading": "**THREE-56 | Compress policies by departures from balance**",
+      "line": 5429
+    },
+    {
+      "heading": "**THREE-57 | Optimal through fourteen**",
+      "line": 5435
+    },
+    {
+      "heading": "**THREE-59 | Polynomial signed inverse**",
+      "line": 5441
+    },
+    {
+      "heading": "**THREE-59a | Weighted rotated selection**",
+      "line": 5447
+    },
+    {
+      "heading": "**THREE-60 | Sharp deterministic width**",
+      "line": 5453
+    },
+    {
+      "heading": "**THREE-61 | Direct online decoding**",
+      "line": 5459
+    },
+    {
+      "heading": "**THREE-63b | Three channels with local visit caps**",
+      "line": 5465
+    },
+    {
+      "heading": "**THREE-64 | Fourteen-trit address file**",
+      "line": 5471
+    },
+    {
+      "heading": "**THREE-66 | Minimum transported cuts**",
+      "line": 5477
+    },
+    {
+      "heading": "**THREE-66a | Reflected open-arc histogram**",
+      "line": 5483
+    },
+    {
+      "heading": "**THREE-67 | Select by winding number**",
+      "line": 5489
+    },
+    {
+      "heading": "**THREE-67a | First, median and last**",
+      "line": 5495
+    },
+    {
+      "heading": "**THREE-68 | Product evidence and all error marginals**",
+      "line": 5501
+    },
+    {
+      "heading": "**THREE-68c | Entropy of 4096 trits with eight reports**",
+      "line": 5507
+    },
+    {
+      "heading": "**THREE-70 | Closest split across 4096 orders**",
+      "line": 5513
+    },
+    {
+      "heading": "**THREE-70a | Tiny information gaps**",
+      "line": 5519
+    },
+    {
+      "heading": "**THREE-71 | Two axes at eleven trits**",
+      "line": 5525
+    },
+    {
+      "heading": "**THREE-73 | Polarity trap**",
+      "line": 5531
+    },
+    {
+      "heading": "**THREE-75 | Posterior spectrum**",
+      "line": 5537
+    },
+    {
+      "heading": "**THREE-78 | Hidden-state online search**",
+      "line": 5543
+    },
+    {
+      "heading": "**THREE-78a | Recover 4096 trits with 7591 wrong answers**",
+      "line": 5549
+    },
+    {
+      "heading": "**THREE-79 | Certify mean error under the true law**",
+      "line": 5555
+    },
+    {
+      "heading": "**THREE-80 | Truncated square-root law**",
+      "line": 5561
+    },
+    {
+      "heading": "**THREE-80a | Tilting at 9:1 odds**",
+      "line": 5567
+    },
+    {
+      "heading": "**THREE-81 | Pascal subtraction**",
+      "line": 5573
+    },
+    {
+      "heading": "**THREE-82 | No flip probability needed**",
+      "line": 5579
+    },
+    {
+      "heading": "**THREE-83 | Third-order capacity of noisy comparisons**",
+      "line": 5585
+    },
+    {
+      "heading": "**THREE-84 | Linear shoulder**",
+      "line": 5591
+    },
+    {
+      "heading": "**THREE-84a | 502 changes and tiny mean error**",
+      "line": 5597
+    },
+    {
+      "heading": "**THREE-85 | Simultaneous third-order and worst-case guarantee**",
+      "line": 5603
+    },
+    {
+      "heading": "**THREE-87 | Depth 24**",
+      "line": 5609
+    },
+    {
+      "heading": "**THREE-91 | Prefix alarm and comparison with a second policy**",
+      "line": 5615
+    },
+    {
+      "heading": "**THREE-92 | Entropy region for simultaneous protection**",
+      "line": 5621
+    },
+    {
+      "heading": "**THREE-95 | Smaller policy reproduces THREE-71**",
+      "line": 5627
+    },
+    {
+      "heading": "**THREE-97 | Local change in ordered capacity**",
+      "line": 5633
+    },
+    {
+      "heading": "**THREE-98 | Nearly full exponential rate of convergence**",
+      "line": 5639
+    },
+    {
+      "heading": "**THREE-100 | Depth 25 limits the cost**",
+      "line": 5645
+    },
+    {
+      "heading": "**THREE-96d | Full protected-cap replay**",
+      "line": 5651
+    },
+    {
+      "heading": "**THREE-101 | Coupled capacity iteration**",
+      "line": 5657
+    },
+    {
+      "heading": "**THREE-102 | Explicit asymptotic correction**",
+      "line": 5663
+    },
+    {
+      "heading": "**THREE-103 | Two internal thresholds per allowed error**",
+      "line": 5669
+    },
+    {
+      "heading": "**THREE-104 | Optimal 26-trit strategy**",
+      "line": 5675
+    },
+    {
+      "heading": "**THREE-105 | Duplicate pivots have polynomial multiplicity**",
+      "line": 5681
+    },
+    {
+      "heading": "**THREE-107 | Same second term at all fixed budgets**",
+      "line": 5687
+    },
+    {
+      "heading": "**THREE-109 | Replace a long block in place**",
+      "line": 5693
+    },
+    {
+      "heading": "**THREE-110 | Central split is almost saturated**",
+      "line": 5699
+    },
+    {
+      "heading": "**THREE-111 | Continuity and first differences**",
+      "line": 5705
+    },
+    {
+      "heading": "**THREE-112 | Price test for irregular ordered lists**",
+      "line": 5711
+    },
+    {
+      "heading": "**THREE-113 | Arbitrary middle insertion**",
+      "line": 5717
+    },
+    {
+      "heading": "**THREE-115 | Endpoint effects in fixed groups**",
+      "line": 5723
+    },
+    {
+      "heading": "**THREE-116 | Freeze the arriving error counts**",
+      "line": 5729
+    },
+    {
+      "heading": "**THREE-117 | Extreme prefix effect**",
+      "line": 5735
+    },
+    {
+      "heading": "**THREE-118 | Grouping creates a squared logarithm**",
+      "line": 5741
+    },
+    {
+      "heading": "**THREE-119 | Limiting boundary curve**",
+      "line": 5747
+    },
+    {
+      "heading": "**THREE-121 | Natural log coefficient from two SLC evaluations**",
+      "line": 5753
+    },
+    {
+      "heading": "**THREE-123 | Scalar solver for two thresholds per round**",
+      "line": 5759
+    },
+    {
+      "heading": "**THREE-126 | Grouped exact solver with at most 121 states per layer**",
+      "line": 5765
+    },
+    {
+      "heading": "**THREE-127 | Ten repeating words for arbitrary suffixes**",
+      "line": 5771
+    },
+    {
+      "heading": "**THREE-128 | Sharp Lucas bound for freedom at maximum density**",
+      "line": 5777
+    },
+    {
+      "heading": "**THREE-130 | Exact period ≤5 after logarithmically many bins**",
+      "line": 5783
+    },
+    {
+      "heading": "**THREE-131 | Exact polynomial bit cost at fixed batch count**",
+      "line": 5789
+    },
+    {
+      "heading": "**THREE-132 | Exact separate prices at seven follow-ups**",
+      "line": 5795
+    },
+    {
+      "heading": "**THREE-135 | Compressed receiver for 4337 whole trits**",
+      "line": 5801
+    },
+    {
+      "heading": "**THREE-136 | √999 finds the exact optimal layout**",
+      "line": 5807
+    },
+    {
+      "heading": "**THREE-137 | Report-only signed 4337-trit receiver**",
+      "line": 5813
+    },
+    {
+      "heading": "**THREE-138 | Nearest residue fixes the globally optimal split**",
+      "line": 5819
+    },
+    {
+      "heading": "**THREE-138a | Uniform finite correction**",
+      "line": 5825
+    },
+    {
+      "heading": "**THREE-139 | Exact onset and last failure**",
+      "line": 5831
+    },
+    {
+      "heading": "**THREE-141 | Second period for any fixed binary-ended suffix**",
+      "line": 5837
+    },
+    {
+      "heading": "**THREE-142 | Bounded distance from half**",
+      "line": 5843
+    },
+    {
+      "heading": "**THREE-143 | Vector transfer through wide groups**",
+      "line": 5849
+    },
+    {
+      "heading": "**THREE-144 | Three preference reversals at three errors**",
+      "line": 5855
+    },
+    {
+      "heading": "**THREE-145 | Unique divisible optimum**",
+      "line": 5861
+    },
+    {
+      "heading": "**THREE-147 | Isolated finite group price**",
+      "line": 5867
+    },
+    {
+      "heading": "**THREE-150 | One binary test reverses the best order**",
+      "line": 5873
+    },
+    {
+      "heading": "**THREE-151 | Single crossing for isolated pairs**",
+      "line": 5879
+    },
+    {
+      "heading": "**THREE-154 | A turning point orders arbitrarily many pairs**",
+      "line": 5885
+    },
+    {
+      "heading": "**THREE-155 | Unimodal cost in the prefix size**",
+      "line": 5891
+    },
+    {
+      "heading": "**THREE-156 | Million-group schedule by integer intervals**",
+      "line": 5897
+    },
+    {
+      "heading": "**THREE-159 | Exact cutoff at eighteen**",
+      "line": 5903
+    },
+    {
+      "heading": "**THREE-160 | Weighted history locates the switch**",
+      "line": 5909
+    },
+    {
+      "heading": "**THREE-161 | A logarithmic displacement inside a floor**",
+      "line": 5915
+    },
+    {
+      "heading": "**THREE-165 | Hidden displacement adds exactly 2d fresh**",
+      "line": 5921
+    },
+    {
+      "heading": "**THREE-166 | Capacity and multiplicity under displacement**",
+      "line": 5927
+    },
+    {
+      "heading": "**THREE-168 | Two-file reader**",
+      "line": 5933
+    },
+    {
+      "heading": "**THREE-170 | Price of a mixture of useful tests**",
+      "line": 5939
+    },
+    {
+      "heading": "**THREE-172 | Price of losing test identities**",
+      "line": 5945
+    },
+    {
+      "heading": "**THREE-173 | One parity bit restores the full labeled optimum**",
+      "line": 5951
+    },
+    {
+      "heading": "**THREE-178 | Four requested subsets suffice**",
+      "line": 5957
+    },
+    {
+      "heading": "**THREE-179 | Eliminate the table**",
+      "line": 5963
+    },
+    {
+      "heading": "**THREE-50 | Perfect ordered finishes**",
+      "line": 5969
+    },
+    {
+      "heading": "**THREE-49 | Spaced residuals**",
+      "line": 5975
+    },
+    {
+      "heading": "**THREE-52 | Layout grammar**",
+      "line": 5981
+    },
+    {
+      "heading": "**THREE-47b | Wrong alternate demonstration**",
+      "line": 5987
+    },
+    {
+      "heading": "**THREE-45 | Public replay**",
+      "line": 5993
+    },
+    {
+      "heading": "**THREE-38 | Exact depth curve**",
+      "line": 5999
+    },
+    {
+      "heading": "**THREE-39a | Initial height-17 interval**",
+      "line": 6005
+    },
+    {
+      "heading": "**THREE-39b | Extending the upper levels**",
+      "line": 6011
+    },
+    {
+      "heading": "**THREE-40c | Constant value**",
+      "line": 6017
+    },
+    {
+      "heading": "**THREE-33 | Run-length branch balancing**",
+      "line": 6023
+    },
+    {
+      "heading": "**THREE-30 | Ordered cleanup**",
+      "line": 6029
+    },
+    {
+      "heading": "**THREE-29 | Static prefix failure**",
+      "line": 6035
+    },
+    {
+      "heading": "**THREE-27 | Gap replay and refinement**",
+      "line": 6041
+    },
+    {
+      "heading": "**THREE-24 | Sparse volume evaluation**",
+      "line": 6047
+    },
+    {
+      "heading": "**THREE-18 | Second width recurrence**",
+      "line": 6053
+    },
+    {
+      "heading": "**THREE-03 | Monotone optimization**",
+      "line": 6059
+    },
+    {
+      "heading": "**THREE-19 | Inverse bound**",
+      "line": 6065
+    },
+    {
+      "heading": "**THREE-21 | Integer range of circular loads**",
+      "line": 6071
+    },
+    {
+      "heading": "**THREE-22 | One-period sharp packing**",
+      "line": 6077
+    },
+    {
+      "heading": "**THREE-34 | Binary trailing capacity**",
+      "line": 6083
+    },
+    {
+      "heading": "**THREE-35c | Strategy replay**",
+      "line": 6089
+    },
+    {
+      "heading": "**THREE-36 | Arbitrary ordered allowances**",
+      "line": 6095
+    },
+    {
+      "heading": "**THREE-53 | Perfect-state rigidity**",
+      "line": 6101
+    },
+    {
+      "heading": "**THREE-53b | Grouped prefix optimality**",
+      "line": 6107
+    },
+    {
+      "heading": "**THREE-55 | Online terminal recovery**",
+      "line": 6113
+    },
+    {
+      "heading": "**THREE-58 | Addressable departures**",
+      "line": 6119
+    },
+    {
+      "heading": "**THREE-59b | Census at 128 trits**",
+      "line": 6125
+    },
+    {
+      "heading": "**THREE-62 | Nine consecutive axes suffice**",
+      "line": 6131
+    },
+    {
+      "heading": "**THREE-63 | Four spread channels**",
+      "line": 6137
+    },
+    {
+      "heading": "**THREE-65 | Padded native counts**",
+      "line": 6143
+    },
+    {
+      "heading": "**THREE-66b | Eight probes at 4096 trits**",
+      "line": 6149
+    },
+    {
+      "heading": "**THREE-68b | Native entropy agreement**",
+      "line": 6155
+    },
+    {
+      "heading": "**THREE-69 | Next noisy question**",
+      "line": 6161
+    },
+    {
+      "heading": "**THREE-72 | External staircase**",
+      "line": 6167
+    },
+    {
+      "heading": "**THREE-75a | List decoding**",
+      "line": 6173
+    },
+    {
+      "heading": "**THREE-77 | Exhaustive small posterior tables**",
+      "line": 6179
+    },
+    {
+      "heading": "**THREE-82a | Integer universal law**",
+      "line": 6185
+    },
+    {
+      "heading": "**THREE-86 | Combined recovery from actual report bits**",
+      "line": 6191
+    },
+    {
+      "heading": "**THREE-88 | Six channels suffice at width fourteen**",
+      "line": 6197
+    },
+    {
+      "heading": "**THREE-89 | Capping the background**",
+      "line": 6203
+    },
+    {
+      "heading": "**THREE-89b | Capped replays**",
+      "line": 6209
+    },
+    {
+      "heading": "**THREE-90 | Half-rate simultaneous protection**",
+      "line": 6215
+    },
+    {
+      "heading": "**THREE-93 | Four and five channels at fourteen trits**",
+      "line": 6221
+    },
+    {
+      "heading": "**THREE-94 | Nontrivial alarm witness**",
+      "line": 6227
+    },
+    {
+      "heading": "**THREE-99 | Sharp child slack**",
+      "line": 6233
+    },
+    {
+      "heading": "**THREE-94f | Full alarm replay**",
+      "line": 6239
+    },
+    {
+      "heading": "**THREE-95b | Cyclically equivalent pair directly solved**",
+      "line": 6245
+    },
+    {
+      "heading": "**THREE-106 | Mixed terminal cost**",
+      "line": 6251
+    },
+    {
+      "heading": "**THREE-114 | Lossless packed cache**",
+      "line": 6257
+    },
+    {
+      "heading": "**THREE-121c | Correcting the mean of the periodic term**",
+      "line": 6263
+    },
+    {
+      "heading": "**THREE-122 | Two-error search via separated runs**",
+      "line": 6269
+    },
+    {
+      "heading": "**THREE-122a | Work reduction by price initialization**",
+      "line": 6275
+    },
+    {
+      "heading": "**THREE-124 | Quantified periodic correction**",
+      "line": 6281
+    },
+    {
+      "heading": "**THREE-125a | Read a design number without reducing the search population**",
+      "line": 6287
+    },
+    {
+      "heading": "**THREE-126a | Independent delayed bin check**",
+      "line": 6293
+    },
+    {
+      "heading": "**THREE-127a | Realizations of the ten decision leaves**",
+      "line": 6299
+    },
+    {
+      "heading": "**THREE-128a | Exact recurrence of the maximizing schedules**",
+      "line": 6305
+    },
+    {
+      "heading": "**THREE-129 | Binary-only suffix restrictions**",
+      "line": 6311
+    },
+    {
+      "heading": "**THREE-131b | Two giant batches**",
+      "line": 6317
+    },
+    {
+      "heading": "**THREE-132a | When boundary prices collide**",
+      "line": 6323
+    },
+    {
+      "heading": "**THREE-133 | A second periodic law**",
+      "line": 6329
+    },
+    {
+      "heading": "**THREE-133a | Table shortcut for both workloads**",
+      "line": 6335
+    },
+    {
+      "heading": "**THREE-134 | Fraction of a trit missing**",
+      "line": 6341
+    },
+    {
+      "heading": "**THREE-135a | Every residual type**",
+      "line": 6347
+    },
+    {
+      "heading": "**THREE-135b | Indexed and bisection replay**",
+      "line": 6353
+    },
+    {
+      "heading": "**THREE-136a | Pure offline capacity checks**",
+      "line": 6359
+    },
+    {
+      "heading": "**THREE-139a | Whole finite split inventory**",
+      "line": 6365
+    },
+    {
+      "heading": "**THREE-141a | Nine exact correction tables**",
+      "line": 6371
+    },
+    {
+      "heading": "**THREE-144a | Equal test and reordered ending witnesses**",
+      "line": 6377
+    },
+    {
+      "heading": "**THREE-146 | Restoration of a linear price**",
+      "line": 6383
+    },
+    {
+      "heading": "**THREE-148 | Put a lone finite group first**",
+      "line": 6389
+    },
+    {
+      "heading": "**THREE-149 | Exact saturation threshold**",
+      "line": 6395
+    },
+    {
+      "heading": "**THREE-152 | Infinite size comparison by a short polynomial check**",
+      "line": 6401
+    },
+    {
+      "heading": "**THREE-153 | Exact switching intervals**",
+      "line": 6407
+    },
+    {
+      "heading": "**THREE-154a | Comparison against every permutation**",
+      "line": 6413
+    },
+    {
+      "heading": "**THREE-156a | Integer accuracy and overlap**",
+      "line": 6419
+    },
+    {
+      "heading": "**THREE-158 | A reciprocal cancels the large marginal**",
+      "line": 6425
+    },
+    {
+      "heading": "**THREE-159a | Three incorrect transition predictions**",
+      "line": 6431
+    },
+    {
+      "heading": "**THREE-162 | Predicted center versus a million pairs**",
+      "line": 6437
+    },
+    {
+      "heading": "**THREE-95d | Reusing complete branches**",
+      "line": 6443
+    },
+    {
+      "heading": "**THREE-163 | Slow growth creates a fourth-root term**",
+      "line": 6449
+    },
+    {
+      "heading": "**THREE-164 | Price summed to vanishing error**",
+      "line": 6455
+    },
+    {
+      "heading": "**THREE-167 | A single common displacement suffices**",
+      "line": 6461
+    },
+    {
+      "heading": "**THREE-171a | Zero-gain extrapolation fails**",
+      "line": 6467
+    },
+    {
+      "heading": "**THREE-171b | Missing bound for double payments**",
+      "line": 6473
+    },
+    {
+      "heading": "**THREE-180 | Exhaustive finite inventory checks**",
+      "line": 6479
+    },
+    {
+      "heading": "**THREE-183a | Implicit and explicit receiver checks**",
+      "line": 6485
+    },
+    {
+      "heading": "**THREE-181a | Worst inventories through fifteen tests**",
+      "line": 6491
+    },
+    {
+      "heading": "**THREE-184a | Mixed message and separation checks**",
+      "line": 6497
+    },
+    {
+      "heading": "**THREE-187 | Exhaustive minimal forbidden windows**",
+      "line": 6503
+    },
+    {
+      "heading": "**THREE-188a | Price controls and radius-seven rescue**",
+      "line": 6509
+    },
+    {
+      "heading": "**THREE-48b | Search limits**",
+      "line": 6515
+    },
+    {
+      "heading": "**THREE-42b | Encoding diagnostics**",
+      "line": 6521
+    },
+    {
+      "heading": "**THREE-40b | Two-sided replacement checks**",
+      "line": 6527
+    },
+    {
+      "heading": "**THREE-31a | Oversized bin item**",
+      "line": 6533
+    },
+    {
+      "heading": "**THREE-31b | Unprotected branch**",
+      "line": 6539
+    },
+    {
+      "heading": "**THREE-31c | Protected branch checks**",
+      "line": 6545
+    },
+    {
+      "heading": "**THREE-25 | Guard loss and finite parameter scan**",
+      "line": 6551
+    },
+    {
+      "heading": "**THREE-04 | Finite checks**",
+      "line": 6557
+    },
+    {
+      "heading": "**THREE-05 | Median shortcut**",
+      "line": 6563
+    },
+    {
+      "heading": "**THREE-08 | Batch checks**",
+      "line": 6569
+    },
+    {
+      "heading": "**THREE-09 | Rounding correction**",
+      "line": 6575
+    },
+    {
+      "heading": "**THREE-10 | Offset entropy**",
+      "line": 6581
+    },
+    {
+      "heading": "**THREE-11 | Finite widths**",
+      "line": 6587
+    },
+    {
+      "heading": "**THREE-35a | Cache and helper**",
+      "line": 6593
+    },
+    {
+      "heading": "**THREE-35b | Constant cut**",
+      "line": 6599
+    },
+    {
+      "heading": "**THREE-53a | Earlier run bound fails**",
+      "line": 6605
+    },
+    {
+      "heading": "**THREE-56a | Tie order matters**",
+      "line": 6611
+    },
+    {
+      "heading": "**THREE-52b | Layout enumeration through d=64**",
+      "line": 6617
+    },
+    {
+      "heading": "**THREE-63a | Limited spread search**",
+      "line": 6623
+    },
+    {
+      "heading": "**THREE-76 | Earlier smoothed entropy bounds**",
+      "line": 6629
+    },
+    {
+      "heading": "**THREE-94b | A second switch swaps the answer**",
+      "line": 6635
+    },
+    {
+      "heading": "**THREE-94c | Complete alarm counts**",
+      "line": 6641
+    },
+    {
+      "heading": "**THREE-94e | Prefix policy replay**",
+      "line": 6647
+    },
+    {
+      "heading": "**THREE-96c | Protected cap receiver**",
+      "line": 6653
+    },
+    {
+      "heading": "**THREE-122b | Two-error price residual**",
+      "line": 6659
+    },
+    {
+      "heading": "**THREE-123a | Missing lower odd trials in preliminary argument**",
+      "line": 6665
+    },
+    {
+      "heading": "**THREE-125b | Locally forbidden thresholds**",
+      "line": 6671
+    },
+    {
+      "heading": "**THREE-129a | Seven exceptional densities through 45**",
+      "line": 6677
+    },
+    {
+      "heading": "**THREE-129b | Is period four necessary?**",
+      "line": 6683
+    },
+    {
+      "heading": "**THREE-130a | Earlier window bounds**",
+      "line": 6689
+    },
+    {
+      "heading": "**THREE-131a | Trimmed and full paths agree**",
+      "line": 6695
+    },
+    {
+      "heading": "**THREE-132b | Independent finite comparisons of separated costs**",
+      "line": 6701
+    },
+    {
+      "heading": "**THREE-139b | Short group replay**",
+      "line": 6707
+    },
+    {
+      "heading": "**THREE-144b | Small suffix inventory**",
+      "line": 6713
+    },
+    {
+      "heading": "**THREE-152a | Rate test started too early**",
+      "line": 6719
+    },
+    {
+      "heading": "**THREE-162a | Small-size shifts missed**",
+      "line": 6725
+    },
+    {
+      "heading": "**THREE-93c | Memoized three-channel trials**",
+      "line": 6731
+    },
+    {
+      "heading": "**THREE-168a | Contiguity and spent count error**",
+      "line": 6737
+    },
+    {
+      "heading": "**THREE-173a | A symmetric padding estimate is too coarse**",
+      "line": 6743
+    },
+    {
+      "heading": "**THREE-189a | Branch list coverage**",
+      "line": 6749
+    },
+    {
+      "heading": "**THREE-190a | Unlimited error budget family**",
+      "line": 6755
+    },
+    {
+      "heading": "**THREE-00 | Source identity and offline routes**",
+      "line": 6761
+    },
+    {
+      "heading": "**THREE-93d | Fourteen-trit search with subtree reuse**",
+      "line": 6767
+    },
+    {
+      "heading": "**THREE-38b | Depth resource boundary**",
+      "line": 6773
+    },
+    {
+      "heading": "**THREE-54a | Stream name collision**",
+      "line": 6779
+    },
+    {
+      "heading": "**THREE-52c | Five extra steps**",
+      "line": 6785
+    },
+    {
+      "heading": "**THREE-62a | Consecutive axis search limit**",
+      "line": 6791
+    },
+    {
+      "heading": "**THREE-63c | Local budget diagnostics**",
+      "line": 6797
+    },
+    {
+      "heading": "**THREE-68a | Empty posterior**",
+      "line": 6803
+    },
+    {
+      "heading": "**THREE-71a | Low budget attempts**",
+      "line": 6809
+    },
+    {
+      "heading": "**THREE-71b | Other column distances**",
+      "line": 6815
+    },
+    {
+      "heading": "**THREE-77a | Empty cell representation**",
+      "line": 6821
+    },
+    {
+      "heading": "**THREE-80b | Pair indexing**",
+      "line": 6827
+    },
+    {
+      "heading": "**THREE-84b | Guard criterion fails to certify**",
+      "line": 6833
+    },
+    {
+      "heading": "**THREE-84c | Negative discarded probability**",
+      "line": 6839
+    },
+    {
+      "heading": "**THREE-88b | Initial five-axis search cutoff**",
+      "line": 6845
+    },
+    {
+      "heading": "**THREE-94d | Prefix guard does not fit**",
+      "line": 6851
+    },
+    {
+      "heading": "**THREE-96b | Earlier clipping still useful**",
+      "line": 6857
+    },
+    {
+      "heading": "**THREE-93b | Three-axis budget trials**",
+      "line": 6863
+    },
+    {
+      "heading": "**THREE-95c | Incomplete two-axis trials**",
+      "line": 6869
+    },
+    {
+      "heading": "**THREE-101b | Clamp the decreasing iteration**",
+      "line": 6875
+    },
+    {
+      "heading": "**THREE-113b | Omitted edge cutoff**",
+      "line": 6881
+    },
+    {
+      "heading": "**THREE-114b | Packed cache stop**",
+      "line": 6887
+    },
+    {
+      "heading": "**THREE-121b | Native display and mantissa diagnostics**",
+      "line": 6893
+    },
+    {
+      "heading": "**THREE-122c | Inner counter limits**",
+      "line": 6899
+    },
+    {
+      "heading": "**THREE-123b | Ternary solver budget**",
+      "line": 6905
+    },
+    {
+      "heading": "**THREE-127b | Obsolete tight edge**",
+      "line": 6911
+    },
+    {
+      "heading": "**THREE-128b | Reversed recurrence**",
+      "line": 6917
+    },
+    {
+      "heading": "**THREE-140a | Earlier multiple-choice search and table timing**",
+      "line": 6923
+    },
+    {
+      "heading": "**THREE-153a | Initial floating order survey**",
+      "line": 6929
+    },
+    {
+      "heading": "**THREE-153b | Slope survey derivative correction**",
+      "line": 6935
+    },
+    {
+      "heading": "**THREE-187a | Single added cut sometimes insufficient**",
+      "line": 6941
+    },
+    {
+      "heading": "**THREE-191a | Uniform gaps do not always saturate**",
+      "line": 6947
+    },
+    {
+      "heading": "**THREE-191b | Cost at zero leading spent**",
+      "line": 6953
+    },
+    {
+      "heading": "**THREE-191c | Retained envelope widths**",
+      "line": 6959
+    },
+    {
+      "heading": "**THREE-191d | Small reflected graph**",
+      "line": 6965
+    },
+    {
+      "heading": "**THREE-191e | Exploratory offsets of square schedules**",
+      "line": 6971
+    },
+    {
+      "heading": "**THREE-191f | Additional two-arm and symmetric profiles**",
+      "line": 6977
+    },
+    {
+      "heading": "**THREE-190b | Long capacity sweep**",
+      "line": 6983
+    },
+    {
+      "heading": "## TWO · RESULTS_INDEX",
+      "line": 6990
+    },
+    {
+      "heading": "**TWO-11 | Every schedule solved**",
+      "line": 6992
+    },
+    {
+      "heading": "**TWO-117 | A whole binary word from one forecast**",
+      "line": 6998
+    },
+    {
+      "heading": "**TWO-142 | One conditional probability identifies a permutation signature**",
+      "line": 7004
+    },
+    {
+      "heading": "**TWO-180 | Exact all-turn spacing transition**",
+      "line": 7010
+    },
+    {
+      "heading": "**TWO-356 | Unrestricted forecast shrinkage at five levels**",
+      "line": 7016
+    },
+    {
+      "heading": "**TWO-364 | Every finite leading list stabilizes**",
+      "line": 7022
+    },
+    {
+      "heading": "**TWO-366 | Derived sets count separated stretches**",
+      "line": 7028
+    },
+    {
+      "heading": "**TWO-367 | Translation law for the hierarchy**",
+      "line": 7034
+    },
+    {
+      "heading": "**TWO-245 | Uniform precision law through all relative growth rates**",
+      "line": 7040
+    },
+    {
+      "heading": "**TWO-256 | Universal multiplicative prefactor**",
+      "line": 7046
+    },
+    {
+      "heading": "**TWO-201 | Unrestricted large-width optimizer and sharp first correction**",
+      "line": 7052
+    },
+    {
+      "heading": "**TWO-166 | Sharp two bits of precision per turn letter**",
+      "line": 7058
+    },
+    {
+      "heading": "**TWO-6 | Almost sure information loss**",
+      "line": 7064
+    },
+    {
+      "heading": "**TWO-23 | Gaussian switching converges to rises and falls**",
+      "line": 7070
+    },
+    {
+      "heading": "**TWO-26 | Quantitative comparison law**",
+      "line": 7076
+    },
+    {
+      "heading": "**TWO-33 | Feedback beats every fixed plan asymptotically**",
+      "line": 7082
+    },
+    {
+      "heading": "**TWO-39 | Four disjoint feedback bands**",
+      "line": 7088
+    },
+    {
+      "heading": "**TWO-40 | Exact reachable posterior set**",
+      "line": 7094
+    },
+    {
+      "heading": "**TWO-48 | Support-independent efficient routes**",
+      "line": 7100
+    },
+    {
+      "heading": "**TWO-68 | Singular continuous law of surviving posteriors**",
+      "line": 7106
+    },
+    {
+      "heading": "**TWO-76 | Exact probability of any rational interval**",
+      "line": 7112
+    },
+    {
+      "heading": "**TWO-82 | Universal denominator phase**",
+      "line": 7118
+    },
+    {
+      "heading": "**TWO-91 | Exact-dimensional surviving distribution**",
+      "line": 7124
+    },
+    {
+      "heading": "**TWO-97 | Arithmetic criterion for extremal local dimension**",
+      "line": 7130
+    },
+    {
+      "heading": "**TWO-102 | Exact sampler of the limiting law**",
+      "line": 7136
+    },
+    {
+      "heading": "**TWO-158 | Decode huge alphabets by signed comparison cuts**",
+      "line": 7142
+    },
+    {
+      "heading": "**TWO-212 | Joint alphabet and history transition**",
+      "line": 7148
+    },
+    {
+      "heading": "**TWO-216 | Near-minimal spacing forces a single arch**",
+      "line": 7154
+    },
+    {
+      "heading": "**TWO-266 | Sharp maximum distortion coefficient**",
+      "line": 7160
+    },
+    {
+      "heading": "**TWO-279 | First corner of maximum distortion**",
+      "line": 7166
+    },
+    {
+      "heading": "**TWO-280 | Sharp long-history distortion including fixed ranks**",
+      "line": 7172
+    },
+    {
+      "heading": "**TWO-305 | Exactly two exceptions for repeated runs**",
+      "line": 7178
+    },
+    {
+      "heading": "**TWO-323 | Phase and excess from certified profiles**",
+      "line": 7184
+    },
+    {
+      "heading": "**TWO-336 | All-run sign switch displaced by two**",
+      "line": 7190
+    },
+    {
+      "heading": "**TWO-343 | Uniform end cost with no upper duration limit**",
+      "line": 7196
+    },
+    {
+      "heading": "**TWO-348 | Exact 100-trit winner**",
+      "line": 7202
+    },
+    {
+      "heading": "**TWO-349 | Mixed periods at 100 trits**",
+      "line": 7208
+    },
+    {
+      "heading": "**TWO-360 | Only one growing stretch**",
+      "line": 7214
+    },
+    {
+      "heading": "**TWO-53 | Pruning the unrestricted frontier**",
+      "line": 7220
+    },
+    {
+      "heading": "**TWO-54 | Denominator bound**",
+      "line": 7226
+    },
+    {
+      "heading": "**TWO-50 | Unbounded tradeoffs for repeated operations**",
+      "line": 7232
+    },
+    {
+      "heading": "**TWO-51 | First two unrestricted powers**",
+      "line": 7238
+    },
+    {
+      "heading": "**TWO-47 | Reset-inclusive route optimization**",
+      "line": 7244
+    },
+    {
+      "heading": "**TWO-49 | Five efficient stopping times**",
+      "line": 7250
+    },
+    {
+      "heading": "**TWO-45 | Equal posterior with exponential probability spread**",
+      "line": 7256
+    },
+    {
+      "heading": "**TWO-44 | Shortest versus most probable**",
+      "line": 7262
+    },
+    {
+      "heading": "**TWO-42 | Sharp memory lifetime**",
+      "line": 7268
+    },
+    {
+      "heading": "**TWO-41 | Program a posterior branch**",
+      "line": 7274
+    },
+    {
+      "heading": "**TWO-37 | Strict first and second delay costs**",
+      "line": 7280
+    },
+    {
+      "heading": "**TWO-36 | Exact posterior cover**",
+      "line": 7286
+    },
+    {
+      "heading": "**TWO-38 | Coarse mesh and reader demonstration**",
+      "line": 7292
+    },
+    {
+      "heading": "**TWO-34 | Uniform finite separation**",
+      "line": 7298
+    },
+    {
+      "heading": "**TWO-30 | First feedback gain**",
+      "line": 7304
+    },
+    {
+      "heading": "**TWO-31 | Other reader costs**",
+      "line": 7310
+    },
+    {
+      "heading": "**TWO-32 | Incompatible optima**",
+      "line": 7316
+    },
+    {
+      "heading": "**TWO-29 | Fixed command rate separation**",
+      "line": 7322
+    },
+    {
+      "heading": "**TWO-27 | Feedback invariance of the limit**",
+      "line": 7328
+    },
+    {
+      "heading": "**TWO-25 | Exact finite comparison coupling**",
+      "line": 7334
+    },
+    {
+      "heading": "**TWO-24 | Bernstein entropy enclosure**",
+      "line": 7340
+    },
+    {
+      "heading": "**TWO-22 | Integer label recursion**",
+      "line": 7346
+    },
+    {
+      "heading": "**TWO-20 | Uniform information ceiling**",
+      "line": 7352
+    },
+    {
+      "heading": "**TWO-19 | Nine-level typical uncertainty**",
+      "line": 7358
+    },
+    {
+      "heading": "**TWO-14 | Diamond walk theorem**",
+      "line": 7364
+    },
+    {
+      "heading": "**TWO-15 | Phase spectrum of ambiguity**",
+      "line": 7370
+    },
+    {
+      "heading": "**TWO-12 | Extremal schedules**",
+      "line": 7376
+    },
+    {
+      "heading": "**TWO-9 | Invisible local edit**",
+      "line": 7382
+    },
+    {
+      "heading": "**TWO-8 | Infinite predictive memory**",
+      "line": 7388
+    },
+    {
+      "heading": "**TWO-5 | Exponential tails and recurrences**",
+      "line": 7394
+    },
+    {
+      "heading": "**TWO-3 | Sharp switching law**",
+      "line": 7400
+    },
+    {
+      "heading": "**TWO-1 | Constant sensor**",
+      "line": 7406
+    },
+    {
+      "heading": "**TWO-2 | Unequal lists**",
+      "line": 7412
+    },
+    {
+      "heading": "**TWO-17 | Local inverse and minimal order**",
+      "line": 7418
+    },
+    {
+      "heading": "**TWO-21 | Periodic box kernel bridge**",
+      "line": 7424
+    },
+    {
+      "heading": "**TWO-55 | Live exact feedback identity**",
+      "line": 7430
+    },
+    {
+      "heading": "**TWO-56 | Fifth power without checkpoints**",
+      "line": 7436
+    },
+    {
+      "heading": "**TWO-57 | Seven efficient times without checkpoints**",
+      "line": 7442
+    },
+    {
+      "heading": "**TWO-58 | Unbounded efficient stopping times with only the final posterior specified**",
+      "line": 7448
+    },
+    {
+      "heading": "**TWO-59 | Six matrix classes for the separator**",
+      "line": 7454
+    },
+    {
+      "heading": "**TWO-61 | Constructive spacing for unbounded frontiers**",
+      "line": 7460
+    },
+    {
+      "heading": "**TWO-62 | Square-root growth in denominator bits**",
+      "line": 7466
+    },
+    {
+      "heading": "**TWO-63 | Thirteen efficient times replayed on one final target**",
+      "line": 7472
+    },
+    {
+      "heading": "**TWO-64 | Maximum limiting inverse A counts**",
+      "line": 7478
+    },
+    {
+      "heading": "**TWO-65 | Shorter initial separators**",
+      "line": 7484
+    },
+    {
+      "heading": "**TWO-69 | Two inverse steps exclude atoms**",
+      "line": 7490
+    },
+    {
+      "heading": "**TWO-70 | Thin full-measure cover and finite histograms**",
+      "line": 7496
+    },
+    {
+      "heading": "**TWO-66 | Hidden independent arithmetic**",
+      "line": 7502
+    },
+    {
+      "heading": "**TWO-67 | Four-mode survival law**",
+      "line": 7508
+    },
+    {
+      "heading": "**TWO-71 | Rationality via maximal concentration**",
+      "line": 7514
+    },
+    {
+      "heading": "**TWO-72 | Sharp uniform interval bound**",
+      "line": 7520
+    },
+    {
+      "heading": "**TWO-73 | Two-sided rational concentration**",
+      "line": 7526
+    },
+    {
+      "heading": "**TWO-74 | Irrational decay**",
+      "line": 7532
+    },
+    {
+      "heading": "**TWO-75 | Flat endpoints**",
+      "line": 7538
+    },
+    {
+      "heading": "**TWO-77 | Certified pivot**",
+      "line": 7544
+    },
+    {
+      "heading": "**TWO-78 | Singular continuous zoom profile**",
+      "line": 7550
+    },
+    {
+      "heading": "**TWO-81 | Exact fundamental zoom**",
+      "line": 7556
+    },
+    {
+      "heading": "**TWO-79 | Certified nonzero phase difference**",
+      "line": 7562
+    },
+    {
+      "heading": "**TWO-80 | Sharp endpoint asymptotics**",
+      "line": 7568
+    },
+    {
+      "heading": "**TWO-83 | Finite phase and amplitude examples**",
+      "line": 7574
+    },
+    {
+      "heading": "**TWO-84 | Complete classification of finite cutoff graphs**",
+      "line": 7580
+    },
+    {
+      "heading": "**TWO-85 | Exact CDF through a quadratic irrational**",
+      "line": 7586
+    },
+    {
+      "heading": "**TWO-87 | Common fractional exponent of finite-graph irrationals**",
+      "line": 7592
+    },
+    {
+      "heading": "**TWO-88 | Irrational log ratio and convergence**",
+      "line": 7598
+    },
+    {
+      "heading": "**TWO-89 | Two return generators and the earliest exact collision**",
+      "line": 7604
+    },
+    {
+      "heading": "**TWO-90 | Complete transfer classes from x to finite-graph irrational targets**",
+      "line": 7610
+    },
+    {
+      "heading": "**TWO-92 | Certified bounds by interval cuts and projective collisions**",
+      "line": 7616
+    },
+    {
+      "heading": "**TWO-94 | Uniform interior lower mass and inverse CDF regularity**",
+      "line": 7622
+    },
+    {
+      "heading": "**TWO-95 | Truncation obstruction from discriminant seventeen**",
+      "line": 7628
+    },
+    {
+      "heading": "**TWO-98 | Penalized inverse estimate**",
+      "line": 7634
+    },
+    {
+      "heading": "**TWO-99 | Zero-dimensional residual set**",
+      "line": 7640
+    },
+    {
+      "heading": "**TWO-100 | Sparse addresses give irrational extremizers**",
+      "line": 7646
+    },
+    {
+      "heading": "**TWO-103 | Independent containment checks**",
+      "line": 7652
+    },
+    {
+      "heading": "**TWO-104 | Streaming by integer residuals**",
+      "line": 7658
+    },
+    {
+      "heading": "**TWO-105 | Near-entropy source consumption**",
+      "line": 7664
+    },
+    {
+      "heading": "**TWO-106 | Quadratic expected bit complexity**",
+      "line": 7670
+    },
+    {
+      "heading": "**TWO-107 | Three implementation timings**",
+      "line": 7676
+    },
+    {
+      "heading": "**TWO-108 | Self-delimiting binary register inside a Gaussian carry**",
+      "line": 7682
+    },
+    {
+      "heading": "**TWO-109 | Zero-start command compiler**",
+      "line": 7688
+    },
+    {
+      "heading": "**TWO-110 | Grouped physical replay**",
+      "line": 7694
+    },
+    {
+      "heading": "**TWO-111 | Odd register with universal two-thirds threshold**",
+      "line": 7700
+    },
+    {
+      "heading": "**TWO-112 | Odd physical replay**",
+      "line": 7706
+    },
+    {
+      "heading": "**TWO-113 | Continued fractions on odd five-level register**",
+      "line": 7712
+    },
+    {
+      "heading": "**TWO-114 | Dyadic forecast determinants and complete prediction readout**",
+      "line": 7718
+    },
+    {
+      "heading": "**TWO-115 | Two predictions read even top**",
+      "line": 7724
+    },
+    {
+      "heading": "**TWO-116 | One-prediction tie**",
+      "line": 7730
+    },
+    {
+      "heading": "**TWO-118 | Two forecasts decode the even register**",
+      "line": 7736
+    },
+    {
+      "heading": "**TWO-119 | Sharp most-recent-bit accuracy**",
+      "line": 7742
+    },
+    {
+      "heading": "**TWO-121 | Sharp full forecast spacing**",
+      "line": 7748
+    },
+    {
+      "heading": "**TWO-122 | Block removal certificate**",
+      "line": 7754
+    },
+    {
+      "heading": "**TWO-124 | Reversal contracts on a programmed pair**",
+      "line": 7760
+    },
+    {
+      "heading": "**TWO-125 | One forecast identifies even an infinite past profile**",
+      "line": 7766
+    },
+    {
+      "heading": "**TWO-126 | Sharp memory diameter**",
+      "line": 7772
+    },
+    {
+      "heading": "**TWO-127 | Rational points of the profile arc**",
+      "line": 7778
+    },
+    {
+      "heading": "**TWO-128 | Dense corners at finite programs**",
+      "line": 7784
+    },
+    {
+      "heading": "**TWO-129 | Strict differentiability elsewhere**",
+      "line": 7790
+    },
+    {
+      "heading": "**TWO-131 | Every interior rational forecast at D=7 is programmable**",
+      "line": 7796
+    },
+    {
+      "heading": "**TWO-132 | Sharp linear bound in integer energy**",
+      "line": 7802
+    },
+    {
+      "heading": "**TWO-133 | Cutoff and rational scalar question for wider profiles**",
+      "line": 7808
+    },
+    {
+      "heading": "**TWO-134 | Every eventually A forecast at D=9 is cubic**",
+      "line": 7814
+    },
+    {
+      "heading": "**TWO-135 | Mixed periods require a unit root**",
+      "line": 7820
+    },
+    {
+      "heading": "**TWO-136 | AAB backward closure**",
+      "line": 7826
+    },
+    {
+      "heading": "**TWO-137 | Short mixed periods cannot yield rational forecasts**",
+      "line": 7832
+    },
+    {
+      "heading": "**TWO-138 | Unbounded runs certified by binomial coefficients**",
+      "line": 7838
+    },
+    {
+      "heading": "**TWO-139 | Cubic bracket resolves the four-A exception**",
+      "line": 7844
+    },
+    {
+      "heading": "**TWO-143 | Width expansion in Bernstein coefficients**",
+      "line": 7850
+    },
+    {
+      "heading": "**TWO-144 | Nonmonotone width response**",
+      "line": 7856
+    },
+    {
+      "heading": "**TWO-144a | Sign of first width correction**",
+      "line": 7862
+    },
+    {
+      "heading": "**TWO-145 | Last continuation fixes the side of the permutation limit**",
+      "line": 7868
+    },
+    {
+      "heading": "**TWO-146 | Endpoint inequality for mixtures of truncated powers**",
+      "line": 7874
+    },
+    {
+      "heading": "**TWO-148 | Weak zigzag generating series**",
+      "line": 7880
+    },
+    {
+      "heading": "**TWO-149 | The all-turn correction tends to π/12**",
+      "line": 7886
+    },
+    {
+      "heading": "**TWO-150 | All-turn monotonicity at every odd width**",
+      "line": 7892
+    },
+    {
+      "heading": "**TWO-151 | Minimizing trit width equals word length**",
+      "line": 7898
+    },
+    {
+      "heading": "**TWO-152 | Rational curvature certificates**",
+      "line": 7904
+    },
+    {
+      "heading": "**TWO-153 | Uniform spectral curvature**",
+      "line": 7910
+    },
+    {
+      "heading": "**TWO-154 | Unrestricted minimizing width asymptotic**",
+      "line": 7916
+    },
+    {
+      "heading": "**TWO-155 | Compute arbitrary forecasts without width-sized storage**",
+      "line": 7922
+    },
+    {
+      "heading": "**TWO-156 | Prefix law of the minimizing width**",
+      "line": 7928
+    },
+    {
+      "heading": "**TWO-157 | Arbitrarily large alphabet offsets**",
+      "line": 7934
+    },
+    {
+      "heading": "**TWO-159 | Adaptive minority comparison cuts**",
+      "line": 7940
+    },
+    {
+      "heading": "**TWO-160 | Uniform linear forecast precision**",
+      "line": 7946
+    },
+    {
+      "heading": "**TWO-161 | Continuous rectangle propagation**",
+      "line": 7952
+    },
+    {
+      "heading": "**TWO-162 | Discrete rectangle propagation**",
+      "line": 7958
+    },
+    {
+      "heading": "**TWO-163 | Continuous closest pair through sixteen letters**",
+      "line": 7964
+    },
+    {
+      "heading": "**TWO-164 | Two independent histories give base-four precision**",
+      "line": 7970
+    },
+    {
+      "heading": "**TWO-165 | Finite precision and adjacent-rank averaging**",
+      "line": 7976
+    },
+    {
+      "heading": "**TWO-167 | Equal chains beat alternating comparisons**",
+      "line": 7982
+    },
+    {
+      "heading": "**TWO-168 | Five grouped trits defeat the all-turn spectral extrapolation**",
+      "line": 7988
+    },
+    {
+      "heading": "**TWO-169 | Joint width and memory precision limit**",
+      "line": 7994
+    },
+    {
+      "heading": "**TWO-171 | All odd D≥123 beat the all-turn law by counting**",
+      "line": 8000
+    },
+    {
+      "heading": "**TWO-172 | D=121 by iterated positive comparison**",
+      "line": 8006
+    },
+    {
+      "heading": "**TWO-174 | Grouped spacing law changes at five trits**",
+      "line": 8012
+    },
+    {
+      "heading": "**TWO-175 | Finite-state comparison beyond word suffixes**",
+      "line": 8018
+    },
+    {
+      "heading": "**TWO-176 | D=81 certificate replay**",
+      "line": 8024
+    },
+    {
+      "heading": "**TWO-177 | Linear storage by adjacent slopes**",
+      "line": 8030
+    },
+    {
+      "heading": "**TWO-179 | Last small-width certificate**",
+      "line": 8036
+    },
+    {
+      "heading": "**TWO-181 | Every fixed width has one computable precision rate**",
+      "line": 8042
+    },
+    {
+      "heading": "**TWO-182 | Bounded continuation runs in column maximizers**",
+      "line": 8048
+    },
+    {
+      "heading": "**TWO-183 | Periodic approximation and direct brackets**",
+      "line": 8054
+    },
+    {
+      "heading": "**TWO-184 | Comparison certificates complete at strict upper trials**",
+      "line": 8060
+    },
+    {
+      "heading": "**TWO-185 | Exact optimizer at the first odd width above transition**",
+      "line": 8066
+    },
+    {
+      "heading": "**TWO-186 | Rigorous initial row without floating eigenvector subtraction**",
+      "line": 8072
+    },
+    {
+      "heading": "**TWO-187 | Nine-letter cycle replay**",
+      "line": 8078
+    },
+    {
+      "heading": "**TWO-188 | Exact five-trit optimizer**",
+      "line": 8084
+    },
+    {
+      "heading": "**TWO-189 | Stability and periodic uniqueness**",
+      "line": 8090
+    },
+    {
+      "heading": "**TWO-190 | Binomial characteristic polynomial for repeated chains**",
+      "line": 8096
+    },
+    {
+      "heading": "**TWO-191 | Two-coefficient rate bounds**",
+      "line": 8102
+    },
+    {
+      "heading": "**TWO-192 | Period-length asymptotic for constant chains**",
+      "line": 8108
+    },
+    {
+      "heading": "**TWO-192a | Unrestricted large-width optimizer**",
+      "line": 8114
+    },
+    {
+      "heading": "**TWO-193 | Long-chain mixing strictly loses**",
+      "line": 8120
+    },
+    {
+      "heading": "**TWO-194 | Local cyclic representation**",
+      "line": 8126
+    },
+    {
+      "heading": "**TWO-195 | Unequal join gain**",
+      "line": 8132
+    },
+    {
+      "heading": "**TWO-196 | Uniform switch cost and length truncation**",
+      "line": 8138
+    },
+    {
+      "heading": "**TWO-197 | Exact finite switching comparisons**",
+      "line": 8144
+    },
+    {
+      "heading": "**TWO-198 | Bounded monotone runs give uniform precision slack**",
+      "line": 8150
+    },
+    {
+      "heading": "**TWO-199 | Attachment cost to a peak or valley**",
+      "line": 8156
+    },
+    {
+      "heading": "**TWO-200 | Open long-cluster allowance**",
+      "line": 8162
+    },
+    {
+      "heading": "**TWO-201a | Onset and ties remain open**",
+      "line": 8168
+    },
+    {
+      "heading": "**TWO-202 | No skipped periods asymptotically**",
+      "line": 8174
+    },
+    {
+      "heading": "**TWO-203 | Best constant period through half-width 1000**",
+      "line": 8180
+    },
+    {
+      "heading": "**TWO-205 | Sharp finite-history correction to two-bit precision**",
+      "line": 8186
+    },
+    {
+      "heading": "**TWO-206 | Sine-square chain design**",
+      "line": 8192
+    },
+    {
+      "heading": "**TWO-207 | Open-path gain accounting**",
+      "line": 8198
+    },
+    {
+      "heading": "**TWO-208 | Dirichlet energy lower bound**",
+      "line": 8204
+    },
+    {
+      "heading": "**TWO-209 | Tapered 4096-letter design**",
+      "line": 8210
+    },
+    {
+      "heading": "**TWO-210 | Native formal log of the 4096-letter bound**",
+      "line": 8216
+    },
+    {
+      "heading": "**TWO-213 | Unique arch by completing the square**",
+      "line": 8222
+    },
+    {
+      "heading": "**TWO-214 | Finite rank correction and attainable bound**",
+      "line": 8228
+    },
+    {
+      "heading": "**TWO-215 | Interpolation lower bound**",
+      "line": 8234
+    },
+    {
+      "heading": "**TWO-217 | Enclosing the transition curve**",
+      "line": 8240
+    },
+    {
+      "heading": "**TWO-218 | Sharp end correction for arbitrarily long histories**",
+      "line": 8246
+    },
+    {
+      "heading": "**TWO-219 | Exact subtraction on an open path**",
+      "line": 8252
+    },
+    {
+      "heading": "**TWO-220 | Unavoidable transitions**",
+      "line": 8258
+    },
+    {
+      "heading": "**TWO-221 | A taper to an exact optimal period**",
+      "line": 8264
+    },
+    {
+      "heading": "**TWO-222 | Logarithmic complement and Landen evaluation**",
+      "line": 8270
+    },
+    {
+      "heading": "**TWO-223 | Invert the curve at a specified width**",
+      "line": 8276
+    },
+    {
+      "heading": "**TWO-224 | The end correction is already in the critical curve**",
+      "line": 8282
+    },
+    {
+      "heading": "**TWO-225 | Sample a model arch into integer chains**",
+      "line": 8288
+    },
+    {
+      "heading": "**TWO-226 | Simultaneous optimal ordering for a spacing bound**",
+      "line": 8294
+    },
+    {
+      "heading": "**TWO-227 | Finite designs reduce actual log gap**",
+      "line": 8300
+    },
+    {
+      "heading": "**TWO-228 | Sorting the bound need not optimize the gap**",
+      "line": 8306
+    },
+    {
+      "heading": "**TWO-230 | Two lower-order terms in minimum spacing**",
+      "line": 8312
+    },
+    {
+      "heading": "**TWO-232 | Rounded arch to order L**",
+      "line": 8318
+    },
+    {
+      "heading": "**TWO-233 | Retaining the entire prefactor**",
+      "line": 8324
+    },
+    {
+      "heading": "**TWO-234 | Uniform control of small heights**",
+      "line": 8330
+    },
+    {
+      "heading": "**TWO-235 | Closed logarithmic integral**",
+      "line": 8336
+    },
+    {
+      "heading": "**TWO-236 | Correction changes sign**",
+      "line": 8342
+    },
+    {
+      "heading": "**TWO-237 | Minimum spacing to a bounded number of bits**",
+      "line": 8348
+    },
+    {
+      "heading": "**TWO-238 | Physical scale stationary arch**",
+      "line": 8354
+    },
+    {
+      "heading": "**TWO-239 | Bounded cost integer rounding**",
+      "line": 8360
+    },
+    {
+      "heading": "**TWO-240 | Local height discount**",
+      "line": 8366
+    },
+    {
+      "heading": "**TWO-241 | Summable error on two passages**",
+      "line": 8372
+    },
+    {
+      "heading": "**TWO-242 | Global one-dimensional inversion**",
+      "line": 8378
+    },
+    {
+      "heading": "**TWO-243 | Certified quadrature for the physical action**",
+      "line": 8384
+    },
+    {
+      "heading": "**TWO-244 | Minimum action at four 4096-letter designs**",
+      "line": 8390
+    },
+    {
+      "heading": "**TWO-246 | Saturation of the end cost**",
+      "line": 8396
+    },
+    {
+      "heading": "**TWO-247 | No accumulation of diagonal errors**",
+      "line": 8402
+    },
+    {
+      "heading": "**TWO-248 | Integer sampling at long durations**",
+      "line": 8408
+    },
+    {
+      "heading": "**TWO-249 | Uniform-cost insertion of a pure period**",
+      "line": 8414
+    },
+    {
+      "heading": "**TWO-251 | All but boundedly many samples form one cluster**",
+      "line": 8420
+    },
+    {
+      "heading": "**TWO-252 | Cutting the normalized gap**",
+      "line": 8426
+    },
+    {
+      "heading": "**TWO-253 | Restoring the tests at the cut**",
+      "line": 8432
+    },
+    {
+      "heading": "**TWO-254 | Lower action at prescribed cuts**",
+      "line": 8438
+    },
+    {
+      "heading": "**TWO-255 | Transporting fixed ends to arbitrary alphabets**",
+      "line": 8444
+    },
+    {
+      "heading": "**TWO-256a | Evaluate C_***",
+      "line": 8450
+    },
+    {
+      "heading": "**TWO-257 | End energies as covariances**",
+      "line": 8456
+    },
+    {
+      "heading": "**TWO-259 | Asymmetric physical profile design**",
+      "line": 8462
+    },
+    {
+      "heading": "**TWO-260 | Fine alphabet threshold for relative spacing**",
+      "line": 8468
+    },
+    {
+      "heading": "**TWO-261 | Fixed-pair width response**",
+      "line": 8474
+    },
+    {
+      "heading": "**TWO-262 | Uniform relative precision for every gap**",
+      "line": 8480
+    },
+    {
+      "heading": "**TWO-263 | Positive rank comparison sandwich**",
+      "line": 8486
+    },
+    {
+      "heading": "**TWO-264 | Macroscopic chain response**",
+      "line": 8492
+    },
+    {
+      "heading": "**TWO-264a | Sharp distortion coefficient for general histories**",
+      "line": 8498
+    },
+    {
+      "heading": "**TWO-265 | Four and six long lists**",
+      "line": 8504
+    },
+    {
+      "heading": "**TWO-267 | Concentration by auxiliary alphabet size**",
+      "line": 8510
+    },
+    {
+      "heading": "**TWO-268 | Run statistic at a positive split**",
+      "line": 8516
+    },
+    {
+      "heading": "**TWO-269 | Low-cost restoration of omitted comparisons**",
+      "line": 8522
+    },
+    {
+      "heading": "**TWO-270 | Square cancellation and bipartite bound**",
+      "line": 8528
+    },
+    {
+      "heading": "**TWO-271 | Exact two-turn witness**",
+      "line": 8534
+    },
+    {
+      "heading": "**TWO-272 | Sharp law for n=o(m)**",
+      "line": 8540
+    },
+    {
+      "heading": "**TWO-273 | Nonlinear width regime**",
+      "line": 8546
+    },
+    {
+      "heading": "**TWO-274 | Discrete restoration at linear width**",
+      "line": 8552
+    },
+    {
+      "heading": "**TWO-275 | Paths realize the supremum**",
+      "line": 8558
+    },
+    {
+      "heading": "**TWO-276 | Finite support and optimal ordering**",
+      "line": 8564
+    },
+    {
+      "heading": "**TWO-277 | Only short supports at the first switch**",
+      "line": 8570
+    },
+    {
+      "heading": "**TWO-278 | Stationary branches and an unstable alternative**",
+      "line": 8576
+    },
+    {
+      "heading": "**TWO-281 | A sine design for maximal distortion**",
+      "line": 8582
+    },
+    {
+      "heading": "**TWO-282 | Segment attenuation by determinant over permanent**",
+      "line": 8588
+    },
+    {
+      "heading": "**TWO-283 | Removing short lists uniformly in rank count**",
+      "line": 8594
+    },
+    {
+      "heading": "**TWO-284 | Price per active join**",
+      "line": 8600
+    },
+    {
+      "heading": "**TWO-285 | Finite distortion across regimes**",
+      "line": 8606
+    },
+    {
+      "heading": "**TWO-286 | Additive shift of a finite switch**",
+      "line": 8612
+    },
+    {
+      "heading": "**TWO-287 | Use the initial branch as a full list**",
+      "line": 8618
+    },
+    {
+      "heading": "**TWO-288 | Eventual exact search near the first corner**",
+      "line": 8624
+    },
+    {
+      "heading": "**TWO-289 | A single path of macroscopic runs**",
+      "line": 8630
+    },
+    {
+      "heading": "**TWO-290 | Tail price from geometric gaps**",
+      "line": 8636
+    },
+    {
+      "heading": "**TWO-291 | Bounded integer radius**",
+      "line": 8642
+    },
+    {
+      "heading": "**TWO-292 | Exact all-pairs distortion control**",
+      "line": 8648
+    },
+    {
+      "heading": "**TWO-293 | Alternating long runs shrink finite gaps**",
+      "line": 8654
+    },
+    {
+      "heading": "**TWO-294 | Separable corner factors**",
+      "line": 8660
+    },
+    {
+      "heading": "**TWO-295 | Variance and endpoint factors**",
+      "line": 8666
+    },
+    {
+      "heading": "**TWO-296 | Most contracting lengths in the alternating family**",
+      "line": 8672
+    },
+    {
+      "heading": "**TWO-296a | Opposite extreme for arbitrary words**",
+      "line": 8678
+    },
+    {
+      "heading": "**TWO-298 | Exterior trace parity in alphabet width**",
+      "line": 8684
+    },
+    {
+      "heading": "**TWO-299 | Narrow recurrences yield wide characteristic data**",
+      "line": 8690
+    },
+    {
+      "heading": "**TWO-300 | Analytic even expansions of the run spectrum**",
+      "line": 8696
+    },
+    {
+      "heading": "**TWO-301 | Second correction by endpoint and derivative**",
+      "line": 8702
+    },
+    {
+      "heading": "**TWO-302 | Opposite signs for two and three**",
+      "line": 8708
+    },
+    {
+      "heading": "**TWO-303 | Large run limit of the coefficient**",
+      "line": 8714
+    },
+    {
+      "heading": "**TWO-304 | Uniform two-mode certificate**",
+      "line": 8720
+    },
+    {
+      "heading": "**TWO-306 | Geometric tail beats the bulk loss rate**",
+      "line": 8726
+    },
+    {
+      "heading": "**TWO-308 | No last run at a fixed loss optimum**",
+      "line": 8732
+    },
+    {
+      "heading": "**TWO-309 | Analytic small-budget optimum**",
+      "line": 8738
+    },
+    {
+      "heading": "**TWO-310 | Best affine upper bound for fixed-budget loss**",
+      "line": 8744
+    },
+    {
+      "heading": "**TWO-311 | Initial boundary and trial paths**",
+      "line": 8750
+    },
+    {
+      "heading": "**TWO-312 | Multiplicative envelope solver**",
+      "line": 8756
+    },
+    {
+      "heading": "**TWO-314 | Rounding cost for unbounded path lengths**",
+      "line": 8762
+    },
+    {
+      "heading": "**TWO-315 | Two-end excess enclosure**",
+      "line": 8768
+    },
+    {
+      "heading": "**TWO-316 | Infinite ends and unique left profile**",
+      "line": 8774
+    },
+    {
+      "heading": "**TWO-317 | Forbidden nodes in a continuous model**",
+      "line": 8780
+    },
+    {
+      "heading": "**TWO-318 | A finite number of optimal shapes**",
+      "line": 8786
+    },
+    {
+      "heading": "**TWO-319 | Nonconstant periodic correction in a continuous loss model**",
+      "line": 8792
+    },
+    {
+      "heading": "**TWO-320 | Analytic entry band**",
+      "line": 8798
+    },
+    {
+      "heading": "**TWO-321 | Half-radius Taylor verification**",
+      "line": 8804
+    },
+    {
+      "heading": "**TWO-322 | Exactly one right end and a single phase**",
+      "line": 8810
+    },
+    {
+      "heading": "**TWO-324 | Positive dimension reduction for two-row kernels**",
+      "line": 8816
+    },
+    {
+      "heading": "**TWO-325 | Long runs without a balance restriction**",
+      "line": 8822
+    },
+    {
+      "heading": "**TWO-326 | Finite bulk correction flips at k=m**",
+      "line": 8828
+    },
+    {
+      "heading": "**TWO-327 | Simultaneous phase and finite-width correction**",
+      "line": 8834
+    },
+    {
+      "heading": "**TWO-328 | Coupling removes the small-run singularity**",
+      "line": 8840
+    },
+    {
+      "heading": "**TWO-329 | A fixed minimum run length suffices**",
+      "line": 8846
+    },
+    {
+      "heading": "**TWO-330 | Charged difference of remainders**",
+      "line": 8852
+    },
+    {
+      "heading": "**TWO-331 | Telescoping short-run law**",
+      "line": 8858
+    },
+    {
+      "heading": "**TWO-332 | Phase persists for all S=o(m) in the long-run family**",
+      "line": 8864
+    },
+    {
+      "heading": "**TWO-333 | Repeated-run spectral loss**",
+      "line": 8870
+    },
+    {
+      "heading": "**TWO-334 | Rational second coefficient**",
+      "line": 8876
+    },
+    {
+      "heading": "**TWO-335 | Reflected traces transfer high accuracy to arbitrarily large widths**",
+      "line": 8882
+    },
+    {
+      "heading": "**TWO-337 | Three-term fixed-run coefficient**",
+      "line": 8888
+    },
+    {
+      "heading": "**TWO-338 | Isolate bulk coefficients with two finite lists**",
+      "line": 8894
+    },
+    {
+      "heading": "**TWO-340 | Simultaneous monotonicity of spectral loss**",
+      "line": 8900
+    },
+    {
+      "heading": "**TWO-341 | Best repeating length beats every mixed period**",
+      "line": 8906
+    },
+    {
+      "heading": "**TWO-342 | Rounding phase of the best rate**",
+      "line": 8912
+    },
+    {
+      "heading": "**TWO-344 | Exponential stabilization in fixed-width residue classes**",
+      "line": 8918
+    },
+    {
+      "heading": "**TWO-345 | Short candidate exclusion at 100 trits**",
+      "line": 8924
+    },
+    {
+      "heading": "**TWO-346 | Explicit intermediate comparison**",
+      "line": 8930
+    },
+    {
+      "heading": "**TWO-347 | Explicit large-run remainder**",
+      "line": 8936
+    },
+    {
+      "heading": "**TWO-350 | Nine among constant lengths**",
+      "line": 8942
+    },
+    {
+      "heading": "**TWO-351 | Two-sided projection and angle test**",
+      "line": 8948
+    },
+    {
+      "heading": "**TWO-352 | All joins except length one**",
+      "line": 8954
+    },
+    {
+      "heading": "**TWO-353 | Signed transfer between two neighbors**",
+      "line": 8960
+    },
+    {
+      "heading": "**TWO-354 | Complete singleton bridge certificate**",
+      "line": 8966
+    },
+    {
+      "heading": "**TWO-357 | Nine residue limits**",
+      "line": 8972
+    },
+    {
+      "heading": "**TWO-358 | One repeat reverses the long-run effect**",
+      "line": 8978
+    },
+    {
+      "heading": "**TWO-359 | Three signed modes for nine comparisons**",
+      "line": 8984
+    },
+    {
+      "heading": "**TWO-361 | Fixed winning templates modulo eighteen**",
+      "line": 8990
+    },
+    {
+      "heading": "**TWO-362 | A fixed near-optimal margin**",
+      "line": 8996
+    },
+    {
+      "heading": "**TWO-363 | Two decay scales**",
+      "line": 9002
+    },
+    {
+      "heading": "**TWO-365 | Highest accumulation value**",
+      "line": 9008
+    },
+    {
+      "heading": "**TWO-51D | Third power resource ceiling**",
+      "line": 9014
+    },
+    {
+      "heading": "**TWO-52 | Quotient search and shortcuts**",
+      "line": 9020
+    },
+    {
+      "heading": "**TWO-46 | Inverted scale and incompatible starts**",
+      "line": 9026
+    },
+    {
+      "heading": "**TWO-43 | Survival control**",
+      "line": 9032
+    },
+    {
+      "heading": "**TWO-38P | Longer history predictors**",
+      "line": 9038
+    },
+    {
+      "heading": "**TWO-35 | Loose predictors and shorter lag**",
+      "line": 9044
+    },
+    {
+      "heading": "**TWO-18 | Independent hidden digits fail**",
+      "line": 9050
+    },
+    {
+      "heading": "**TWO-13 | Interleaving fails**",
+      "line": 9056
+    },
+    {
+      "heading": "**TWO-10 | Negative witness fails for mixed runs**",
+      "line": 9062
+    },
+    {
+      "heading": "**TWO-4 | Size-label entropy**",
+      "line": 9068
+    },
+    {
+      "heading": "**TWO-67D | Single quadratic misses modes**",
+      "line": 9074
+    },
+    {
+      "heading": "**TWO-86 | Rational-only guess and scan parity error**",
+      "line": 9080
+    },
+    {
+      "heading": "**TWO-86C | Corrected elimination census**",
+      "line": 9086
+    },
+    {
+      "heading": "**TWO-86D | Incoming constant congruence repaired**",
+      "line": 9092
+    },
+    {
+      "heading": "**TWO-93D | Preliminary entropy diagnostics**",
+      "line": 9098
+    },
+    {
+      "heading": "**TWO-96 | Iteration and finite grid diagnostics**",
+      "line": 9104
+    },
+    {
+      "heading": "**TWO-101 | Schedule sweep filename collision repaired**",
+      "line": 9110
+    },
+    {
+      "heading": "**TWO-120 | Nearby word census and corrected asymptotic**",
+      "line": 9116
+    },
+    {
+      "heading": "**TWO-123 | One-letter exploration and block diagnostics**",
+      "line": 9122
+    },
+    {
+      "heading": "**TWO-130 | Triple orientation fails**",
+      "line": 9128
+    },
+    {
+      "heading": "**TWO-131a | Single-step energy monotonicity fails**",
+      "line": 9134
+    },
+    {
+      "heading": "**TWO-138a | Mixed signs in two families**",
+      "line": 9140
+    },
+    {
+      "heading": "**TWO-140 | Five-block sign reversal**",
+      "line": 9146
+    },
+    {
+      "heading": "**TWO-141 | Necessary size for the five-block exception**",
+      "line": 9152
+    },
+    {
+      "heading": "**TWO-145a | Missing endpoint in first sign argument**",
+      "line": 9158
+    },
+    {
+      "heading": "**TWO-147 | Bernstein adjacent minors**",
+      "line": 9164
+    },
+    {
+      "heading": "**TWO-164a | Endpoint Jacobian correction**",
+      "line": 9170
+    },
+    {
+      "heading": "**TWO-173 | Run-length screening and unresolved smaller widths**",
+      "line": 9176
+    },
+    {
+      "heading": "**TWO-178 | Full table screen and its cutoff**",
+      "line": 9182
+    },
+    {
+      "heading": "**TWO-183a | Periodic attainment above threshold**",
+      "line": 9188
+    },
+    {
+      "heading": "**TWO-204 | Root isolation stopped at 167**",
+      "line": 9194
+    },
+    {
+      "heading": "**TWO-211 | Expanded submission and display recovery**",
+      "line": 9200
+    },
+    {
+      "heading": "**TWO-229 | Search for a strict permutation reversal**",
+      "line": 9206
+    },
+    {
+      "heading": "**TWO-231 | Modified duration cost**",
+      "line": 9212
+    },
+    {
+      "heading": "**TWO-250 | Optional local time adjustment**",
+      "line": 9218
+    },
+    {
+      "heading": "**TWO-258 | Short endpoint selection**",
+      "line": 9224
+    },
+    {
+      "heading": "**TWO-297 | First width slope scan in short periods**",
+      "line": 9230
+    },
+    {
+      "heading": "**TWO-307 | Certified geometric-tail example**",
+      "line": 9236
+    },
+    {
+      "heading": "**TWO-313 | Free motion in cells**",
+      "line": 9242
+    },
+    {
+      "heading": "**TWO-339 | Implicit trailing zeros in exact rows**",
+      "line": 9248
+    },
+    {
+      "heading": "**TWO-358b | Short exact optima**",
+      "line": 9254
+    },
+    {
+      "heading": "**TWO-363D | Remaining boundary choices**",
+      "line": 9260
+    },
+    {
+      "heading": "**TWO-368 | Finite end lists and higher widths**",
+      "line": 9266
+    },
+    {
+      "heading": "**TWO-53C | Preliminary pruning rule superseded**",
+      "line": 9272
+    },
+    {
+      "heading": "**TWO-52C | Inverse recursion depth**",
+      "line": 9278
+    },
+    {
+      "heading": "**TWO-35C | Import collision**",
+      "line": 9284
+    },
+    {
+      "heading": "**TWO-29C | Padding normalization fault**",
+      "line": 9290
+    },
+    {
+      "heading": "**TWO-28 | Preliminary finite control search**",
+      "line": 9296
+    },
+    {
+      "heading": "**TWO-22C | Frame mismatch**",
+      "line": 9302
+    },
+    {
+      "heading": "**TWO-16 | Cosine sign and left constants**",
+      "line": 9308
+    },
+    {
+      "heading": "**TWO-7 | Posterior compression diagnostic**",
+      "line": 9314
+    },
+    {
+      "heading": "**TWO-0 | Installation**",
+      "line": 9320
+    },
+    {
+      "heading": "**TWO-55D | Display truncation corrected**",
+      "line": 9326
+    },
+    {
+      "heading": "**TWO-60 | Eigenvector arithmetic correction**",
+      "line": 9332
+    },
+    {
+      "heading": "**TWO-60C | Continued fractions of the first powers**",
+      "line": 9338
+    },
+    {
+      "heading": "**TWO-61D | Initial spacing comparison**",
+      "line": 9344
+    },
+    {
+      "heading": "**TWO-66D | Preliminary support partitions**",
+      "line": 9350
+    },
+    {
+      "heading": "**TWO-93 | Bin endpoint exception**",
+      "line": 9356
+    },
+    {
+      "heading": "**TWO-100D | Unrestricted cylinders overlap**",
+      "line": 9362
+    },
+    {
+      "heading": "**TWO-112D | Missing import**",
+      "line": 9368
+    },
+    {
+      "heading": "**TWO-123D | Vacuous cubic test fixed**",
+      "line": 9374
+    },
+    {
+      "heading": "**TWO-137a | Signed trace diagnostic corrected**",
+      "line": 9380
+    },
+    {
+      "heading": "**TWO-141a | Simple shifted positivity runs out**",
+      "line": 9386
+    },
+    {
+      "heading": "**TWO-152a | Integer-zero float contamination**",
+      "line": 9392
+    },
+    {
+      "heading": "**TWO-170 | Overlap approach and short links**",
+      "line": 9398
+    },
+    {
+      "heading": "**TWO-304a | Insufficient rank**",
+      "line": 9404
+    },
+    {
+      "heading": "**TWO-317a | Wide backward intervals**",
+      "line": 9410
+    },
+    {
+      "heading": "**TWO-320a | Loose square-root derivative bound**",
+      "line": 9416
+    },
+    {
+      "heading": "**TWO-321a | Direct disk overestimation**",
+      "line": 9422
+    },
+    {
+      "heading": "**TWO-323a | Reciprocal error in left trial**",
+      "line": 9428
+    },
+    {
+      "heading": "**TWO-334a | Empty sum produced floating zero**",
+      "line": 9434
+    },
+    {
+      "heading": "**TWO-355a | Isolation and directed bound**",
+      "line": 9440
+    },
+    {
+      "heading": "**TWO-355b | Truncated half-products**",
+      "line": 9446
+    },
+    {
+      "heading": "**TWO-355c | Moment relaxations**",
+      "line": 9452
+    },
+    {
+      "heading": "**TWO-355d | Crude bridge bounds**",
+      "line": 9458
+    },
+    {
+      "heading": "**TWO-355e | Loose side cap**",
+      "line": 9464
+    },
+    {
+      "heading": "**TWO-355f | Wrong integrated power**",
+      "line": 9470
+    }
+  ],
+  "id": "DRX-000116",
+  "source": "RESULTS_INDEX.md"
+}

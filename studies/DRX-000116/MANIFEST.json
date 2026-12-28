@@ -1,0 +1,26 @@
+{
+  "creator": "Sean Brady",
+  "field": "Mathematics and computation",
+  "files": {
+    "RESULTS_INDEX.json": "956d43d4380fde968654b24198fa5cceaa8ecb173545d655995b4460ac6b0b73",
+    "RESULTS_INDEX.md": "b269cab7279a3e83e33ca98ba370f4d5b1b4ddcf19cb6b6f32ca2228b4a1e6ea",
+    "SUMMARY.md": "1e1ea490c8cd532876b7fba5858cb344f3de11fb917529628aada9eab8d7f561",
+    "briefing.md": "d4c6e5b86d1a3e8103cadd68d0197029fc9755e476d2f7324b6fcc4f87368ae8",
+    "method.md": "8ccdca74abbccf5b183f89c992d91535185cc231a94987938f11e454b7057153",
+    "peers/FOUR/REPORT.md": "26614f842fbec29ce7d3d5b135a0ad53e3e3c6dc3dfe16adab2fec6b5c3c0fef",
+    "peers/FOUR/RESULTS_INDEX.md": "8a98b8225aed0648afc00e1fc04234378a60dde8781325f10249c0b856724cca",
+    "peers/ONE/REPORT.md": "fd1ed8de6f59f1fca0855d37fc0a3f077ebdcc83b3531caa6a52907a5e42ecba",
+    "peers/ONE/RESULTS_INDEX.md": "ddc92bdb22c307a5ed1239e4d1c9cdf2f869d9db29f22124db6954e73e5a182c",
+    "peers/THREE/REPORT.md": "92cb4a44f1e30f1d6f59f9fd6d2d4de6f70ca5535274af8c684f3cf7e073f5ca",
+    "peers/THREE/RESULTS_INDEX.md": "aac43d0bdfde058b913072c36419f2a02c589c62e9f2276da885891a421b25e1",
+    "peers/TWO/REPORT.md": "1e78194fe35081a65aae70fd39675af1435067f2adbf42184d42855d79cb0861",
+    "peers/TWO/RESULTS_INDEX.md": "0738645e81c9819915edc57f39ebcec31359b6fa579fd297f02d19344f37144c",
+    "readings.txt": "25b1e888c9bf42b33b4e101690689e35578895cf525bff2693d471d65f82b0a5",
+    "target.md": "5154a5c486fc6b07c42493edf7c8cfc207ba050a0beaf5fd4a9315a179f3df89"
+  },
+  "format": 1,
+  "id": "DRX-000116",
+  "license": "CC-BY-4.0",
+  "parents": [],
+  "title": "What Else Can Arithmetic Do?"
+}
