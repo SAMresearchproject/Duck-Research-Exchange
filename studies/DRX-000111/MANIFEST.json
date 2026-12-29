@@ -1,0 +1,23 @@
+{
+  "creator": "Sean Brady",
+  "field": "Computation",
+  "files": {
+    "RESULTS_INDEX.json": "17f2f422328f0c608acf27ebb857807d5da5d1891b63e40bc6be52b263b0da99",
+    "RESULTS_INDEX.md": "7500fc407a4841f0562ac8cae330eb536750433b1f08fe19b16db8deb37f9b2a",
+    "SUMMARY.md": "b806c562d7bb1b5b9f448e5fa2c4b8c742658474e61398853b36dac285bd7d5f",
+    "peers/FOUR/REPORT.md": "fb1ccdaeaa8b5c7eb331f17a5e0d3ebc159a49990eff6e32af11fc5ea03d4c6f",
+    "peers/FOUR/RESULTS_INDEX.md": "423f1a4f52025c4d4c252838bada9029c604f8403cabc1a62a4cafd071e0decb",
+    "peers/ONE/REPORT.md": "73864efad047cf1aa942401b893f218b8bb83b5eb364185fd7977304df35438b",
+    "peers/ONE/RESULTS_INDEX.md": "760014347b686d3d687aa625b1c2182f335705362126cb5aef7dc14d21b98742",
+    "peers/THREE/REPORT.md": "5658cb349bfb9dad516f09774c4480d9c60b401253ccc8e74d29e2dc4e0ce55f",
+    "peers/THREE/RESULTS_INDEX.md": "78b81b7016cd7310c3a57f1edab80391623cb3bfbbd0b0e0b519bbdb9fd04d9f",
+    "peers/TWO/REPORT.md": "d8922dd11eb3530ed087439e830e49ee4ff094d87737ee37a8213bb6d10105b6",
+    "peers/TWO/RESULTS_INDEX.md": "03ede5a742785691e3a7759fdcba7059f9f98574050b1dc807350ab87e0b8803",
+    "target.md": "7058af52adb2d6fd6cf4409554eff9fc2ea68f767673da93f83161afe45b680f"
+  },
+  "format": 1,
+  "id": "DRX-000111",
+  "license": "CC-BY-4.0",
+  "parents": [],
+  "title": "Can Duck build a local research peer?"
+}

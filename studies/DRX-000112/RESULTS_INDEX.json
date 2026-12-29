@@ -1,0 +1,1058 @@
+{
+  "entries": [
+    {
+      "heading": "# DRX-000112 · What can a language model become through SAM?",
+      "line": 1
+    },
+    {
+      "heading": "## ONE",
+      "line": 3
+    },
+    {
+      "heading": "**ONE-76 | Two local roles and a changing one-bit measurement**",
+      "line": 5
+    },
+    {
+      "heading": "**ONE-60 | Sharp factor-two communication penalty**",
+      "line": 11
+    },
+    {
+      "heading": "**ONE-15 | Full phase attains the universal maximum fixed cost**",
+      "line": 17
+    },
+    {
+      "heading": "**ONE-64 | Exact minimum branch-message compiler**",
+      "line": 23
+    },
+    {
+      "heading": "**ONE-77 | Recorded log odds and short-context comparison**",
+      "line": 29
+    },
+    {
+      "heading": "**ONE-74 | Reversed numeric choice separates score maximization from first-positive behavior**",
+      "line": 35
+    },
+    {
+      "heading": "**ONE-33 | Two different information ceilings reached**",
+      "line": 41
+    },
+    {
+      "heading": "**ONE-52 | Entropy tie changes communication cost exponentially**",
+      "line": 47
+    },
+    {
+      "heading": "**ONE-04 | Exact adaptive cost, memory and greedy failure**",
+      "line": 53
+    },
+    {
+      "heading": "**ONE-03 | Unique two-reading recovery beats greedy entropy**",
+      "line": 59
+    },
+    {
+      "heading": "**ONE-58 | Portable end-to-end evidence replay**",
+      "line": 65
+    },
+    {
+      "heading": "**ONE-54 | Native custody trial 00**",
+      "line": 71
+    },
+    {
+      "heading": "**ONE-55 | Native custody trial 01**",
+      "line": 77
+    },
+    {
+      "heading": "**ONE-56 | Native custody trial 10**",
+      "line": 83
+    },
+    {
+      "heading": "**ONE-57 | Native custody trial 11**",
+      "line": 89
+    },
+    {
+      "heading": "**ONE-12 | One-bit native axis custody**",
+      "line": 95
+    },
+    {
+      "heading": "**ONE-16 | Universal quaternary observation compiler**",
+      "line": 101
+    },
+    {
+      "heading": "**ONE-18 | Long context hides measurement response**",
+      "line": 107
+    },
+    {
+      "heading": "**ONE-19 | Short prompt releases correct decisions**",
+      "line": 113
+    },
+    {
+      "heading": "**ONE-66 | AXIS instrument and receiver**",
+      "line": 119
+    },
+    {
+      "heading": "**ONE-68 | YFULL instrument and receiver**",
+      "line": 125
+    },
+    {
+      "heading": "**ONE-11 | ba receiver replay**",
+      "line": 131
+    },
+    {
+      "heading": "**ONE-20 | R000 crossed log odds**",
+      "line": 137
+    },
+    {
+      "heading": "**ONE-21 | R001 crossed log odds**",
+      "line": 143
+    },
+    {
+      "heading": "**ONE-22 | R200 crossed log odds**",
+      "line": 149
+    },
+    {
+      "heading": "**ONE-23 | R201 crossed log odds**",
+      "line": 155
+    },
+    {
+      "heading": "**ONE-24 | R010 crossed log odds**",
+      "line": 161
+    },
+    {
+      "heading": "**ONE-25 | R011 crossed log odds**",
+      "line": 167
+    },
+    {
+      "heading": "**ONE-26 | R210 crossed log odds**",
+      "line": 173
+    },
+    {
+      "heading": "**ONE-27 | R211 crossed log odds**",
+      "line": 179
+    },
+    {
+      "heading": "**ONE-78 | Numerical action distinct from instrument selection**",
+      "line": 185
+    },
+    {
+      "heading": "**ONE-75 | Peer comparison limits the first-positive explanation**",
+      "line": 191
+    },
+    {
+      "heading": "**ONE-81 | Which interface features control positive-score selection?**",
+      "line": 197
+    },
+    {
+      "heading": "**ONE-79 | Full local inference and receipt inventory**",
+      "line": 203
+    },
+    {
+      "heading": "**ONE-13 | Wrong prefix control**",
+      "line": 209
+    },
+    {
+      "heading": "**ONE-62 | Native action and reading identify eight words**",
+      "line": 215
+    },
+    {
+      "heading": "**ONE-63 | Native collision despite perfect branch information**",
+      "line": 221
+    },
+    {
+      "heading": "**ONE-01 | Live histogram interface**",
+      "line": 227
+    },
+    {
+      "heading": "**ONE-05 | live decision trial**",
+      "line": 233
+    },
+    {
+      "heading": "**ONE-06 | clear decision trial**",
+      "line": 239
+    },
+    {
+      "heading": "**ONE-07 | swap decision trial**",
+      "line": 245
+    },
+    {
+      "heading": "**ONE-08 | reverse receiver replay**",
+      "line": 251
+    },
+    {
+      "heading": "**ONE-09 | semantic receiver replay**",
+      "line": 257
+    },
+    {
+      "heading": "**ONE-10 | labels receiver replay**",
+      "line": 263
+    },
+    {
+      "heading": "**ONE-17 | Prefix witness enumeration**",
+      "line": 269
+    },
+    {
+      "heading": "**ONE-28 | Horizon choice did not reverse**",
+      "line": 275
+    },
+    {
+      "heading": "**ONE-31 | Perfect-policy root obstruction**",
+      "line": 281
+    },
+    {
+      "heading": "**ONE-32 | Eight-word source discovery**",
+      "line": 287
+    },
+    {
+      "heading": "**ONE-51 | Portable reconstruction**",
+      "line": 293
+    },
+    {
+      "heading": "**ONE-53 | Compulsory second reading removes tie gap**",
+      "line": 299
+    },
+    {
+      "heading": "**ONE-61 | Shortest four-branch realization and seeded hits**",
+      "line": 305
+    },
+    {
+      "heading": "**ONE-65 | Decoder simulation on 32 cases**",
+      "line": 311
+    },
+    {
+      "heading": "**ONE-67 | FULL instrument and receiver**",
+      "line": 317
+    },
+    {
+      "heading": "**ONE-69 | YAXIS instrument and receiver**",
+      "line": 323
+    },
+    {
+      "heading": "**ONE-70 | Scoring order correction**",
+      "line": 329
+    },
+    {
+      "heading": "**ONE-72 | Host instrument binding simulation**",
+      "line": 335
+    },
+    {
+      "heading": "**ONE-73 | A simpler rule fits all four numeric menus**",
+      "line": 341
+    },
+    {
+      "heading": "**ONE-82 | Precision of the recorded response versus transfer**",
+      "line": 347
+    },
+    {
+      "heading": "**ONE-100 | ONE_C000 actual measurement**",
+      "line": 353
+    },
+    {
+      "heading": "**ONE-101 | ONE_C001 actual measurement**",
+      "line": 359
+    },
+    {
+      "heading": "**ONE-102 | ONE_C002 actual measurement**",
+      "line": 365
+    },
+    {
+      "heading": "**ONE-103 | ONE_C003 actual measurement**",
+      "line": 371
+    },
+    {
+      "heading": "**ONE-104 | ONE_C010 actual measurement**",
+      "line": 377
+    },
+    {
+      "heading": "**ONE-105 | ONE_C011 actual measurement**",
+      "line": 383
+    },
+    {
+      "heading": "**ONE-106 | ONE_C012 actual measurement**",
+      "line": 389
+    },
+    {
+      "heading": "**ONE-107 | ONE_C013 actual measurement**",
+      "line": 395
+    },
+    {
+      "heading": "**ONE-02 | Display parsing repair**",
+      "line": 401
+    },
+    {
+      "heading": "**ONE-14 | Direct fiber failure and dictionary workaround**",
+      "line": 407
+    },
+    {
+      "heading": "**ONE-29 | Local socket and probability repairs**",
+      "line": 413
+    },
+    {
+      "heading": "**ONE-30 | Formal log pilot**",
+      "line": 419
+    },
+    {
+      "heading": "**ONE-34 | ONEPLAN_H0 measured histogram**",
+      "line": 425
+    },
+    {
+      "heading": "**ONE-35 | ONEPLAN_H1 measured histogram**",
+      "line": 431
+    },
+    {
+      "heading": "**ONE-36 | ONEPLAN_H2 measured histogram**",
+      "line": 437
+    },
+    {
+      "heading": "**ONE-37 | ONEPLAN_H3 measured histogram**",
+      "line": 443
+    },
+    {
+      "heading": "**ONE-38 | ONEPLAN_H4 measured histogram**",
+      "line": 449
+    },
+    {
+      "heading": "**ONE-39 | ONEPLAN_H5 measured histogram**",
+      "line": 455
+    },
+    {
+      "heading": "**ONE-40 | ONEPLAN_H6 measured histogram**",
+      "line": 461
+    },
+    {
+      "heading": "**ONE-41 | ONEPLAN_H7 measured histogram**",
+      "line": 467
+    },
+    {
+      "heading": "**ONE-42 | ONEPLAN_H8 measured histogram**",
+      "line": 473
+    },
+    {
+      "heading": "**ONE-43 | ONEPLAN_H9 measured histogram**",
+      "line": 479
+    },
+    {
+      "heading": "**ONE-44 | ONEPLAN_H10 measured histogram**",
+      "line": 485
+    },
+    {
+      "heading": "**ONE-45 | ONEPLAN_H11 measured histogram**",
+      "line": 491
+    },
+    {
+      "heading": "**ONE-46 | ONEPLAN_H12 measured histogram**",
+      "line": 497
+    },
+    {
+      "heading": "**ONE-47 | ONEPLAN_H13 measured histogram**",
+      "line": 503
+    },
+    {
+      "heading": "**ONE-48 | ONEPLAN_H14 measured histogram**",
+      "line": 509
+    },
+    {
+      "heading": "**ONE-49 | ONEPLAN_H15 measured histogram**",
+      "line": 515
+    },
+    {
+      "heading": "**ONE-50 | ONEPLAN_H16 measured histogram**",
+      "line": 521
+    },
+    {
+      "heading": "**ONE-59 | Dependency metadata lost in return**",
+      "line": 527
+    },
+    {
+      "heading": "**ONE-71 | Unavailable summary skipped extra comparison**",
+      "line": 533
+    },
+    {
+      "heading": "**ONE-83 | Practical host and role integration**",
+      "line": 539
+    },
+    {
+      "heading": "**ONE-80 | Reading-time capability launcher diagnostic**",
+      "line": 545
+    },
+    {
+      "heading": "## TWO",
+      "line": 552
+    },
+    {
+      "heading": "**TWO-31 | Eight live two-role investigations**",
+      "line": 554
+    },
+    {
+      "heading": "**TWO-48 | Local transfer from examples**",
+      "line": 560
+    },
+    {
+      "heading": "**TWO-32 | Withheld observer gains**",
+      "line": 566
+    },
+    {
+      "heading": "**TWO-36 | Recovering the decision before the law**",
+      "line": 572
+    },
+    {
+      "heading": "**TWO-35 | Classification of six uniform-triple signs**",
+      "line": 578
+    },
+    {
+      "heading": "**TWO-44 | Sharp gap before a change of behavior**",
+      "line": 584
+    },
+    {
+      "heading": "**TWO-40 | Sharp sample costs with corruptions**",
+      "line": 590
+    },
+    {
+      "heading": "**TWO-47 | Removing the ordering assumption**",
+      "line": 596
+    },
+    {
+      "heading": "**TWO-23 | Sharp linear dimension of a strict binary decision**",
+      "line": 602
+    },
+    {
+      "heading": "**TWO-26 | Arbitrary decisions hidden from all triples**",
+      "line": 608
+    },
+    {
+      "heading": "**TWO-27 | Sharp scale of information per address**",
+      "line": 614
+    },
+    {
+      "heading": "**TWO-09 | Exact size of retargetable memory**",
+      "line": 620
+    },
+    {
+      "heading": "**TWO-18 | Retargeting without polarity**",
+      "line": 626
+    },
+    {
+      "heading": "**TWO-07 | Sharp cost of acting and answering**",
+      "line": 632
+    },
+    {
+      "heading": "**TWO-02 | Exact phase recovery on graphs**",
+      "line": 638
+    },
+    {
+      "heading": "**TWO-13 | Identical triples require opposite decisions**",
+      "line": 644
+    },
+    {
+      "heading": "**TWO-11 | Sharp linear memory for weighted histories**",
+      "line": 650
+    },
+    {
+      "heading": "**TWO-51 | Calibration across both source sizes**",
+      "line": 656
+    },
+    {
+      "heading": "**TWO-05 | Two local roles with numeric uncertainty**",
+      "line": 662
+    },
+    {
+      "heading": "**TWO-46 | Exact count for updating decision memory**",
+      "line": 668
+    },
+    {
+      "heading": "**TWO-49 | Qwen calibration decision comparison**",
+      "line": 674
+    },
+    {
+      "heading": "**TWO-33 | Orientation flip**",
+      "line": 680
+    },
+    {
+      "heading": "**TWO-50 | Support mismatch and repair**",
+      "line": 686
+    },
+    {
+      "heading": "**TWO-34 | Fresh instruction in extracted package**",
+      "line": 692
+    },
+    {
+      "heading": "**TWO-21 | Standalone archive**",
+      "line": 698
+    },
+    {
+      "heading": "**TWO-43 | Transfer archive**",
+      "line": 704
+    },
+    {
+      "heading": "**TWO-20 | Native packet under every source**",
+      "line": 710
+    },
+    {
+      "heading": "**TWO-15 | Native signed correlation memory**",
+      "line": 716
+    },
+    {
+      "heading": "**TWO-25 | Strict reversal with all histories present**",
+      "line": 722
+    },
+    {
+      "heading": "**TWO-41 | Ambiguous reports and optimal set census**",
+      "line": 728
+    },
+    {
+      "heading": "**TWO-45 | Twenty-two-row family census**",
+      "line": 734
+    },
+    {
+      "heading": "**TWO-42 | Independent support enumeration**",
+      "line": 740
+    },
+    {
+      "heading": "**TWO-22 | Eight-wheel exhaustive retargeting**",
+      "line": 746
+    },
+    {
+      "heading": "**TWO-06 | Describing candidate separation**",
+      "line": 752
+    },
+    {
+      "heading": "**TWO-37 | All calibration subsets**",
+      "line": 758
+    },
+    {
+      "heading": "**TWO-39 | Calibration boundaries**",
+      "line": 764
+    },
+    {
+      "heading": "**TWO-24 | Native dimensions for fixed and free roles**",
+      "line": 770
+    },
+    {
+      "heading": "**TWO-38 | Scripted sample transfer**",
+      "line": 776
+    },
+    {
+      "heading": "**TWO-08 | Exhaustive recovery and unreachable sensors**",
+      "line": 782
+    },
+    {
+      "heading": "**TWO-10 | Closed memory updates**",
+      "line": 788
+    },
+    {
+      "heading": "**TWO-12 | Native transcript ranks**",
+      "line": 794
+    },
+    {
+      "heading": "**TWO-14 | Phase sensor gain**",
+      "line": 800
+    },
+    {
+      "heading": "**TWO-52 | Equal information at 22**",
+      "line": 806
+    },
+    {
+      "heading": "**TWO-19 | Action count signatures**",
+      "line": 812
+    },
+    {
+      "heading": "**TWO-28 | Every four-background signed policy**",
+      "line": 818
+    },
+    {
+      "heading": "**TWO-53 | Complete model and service accounting**",
+      "line": 824
+    },
+    {
+      "heading": "**TWO-17 | Six-sign source simulation**",
+      "line": 830
+    },
+    {
+      "heading": "**TWO-03 | Entropy lookup**",
+      "line": 836
+    },
+    {
+      "heading": "**TWO-56 | What the observed switches distinguish**",
+      "line": 842
+    },
+    {
+      "heading": "**TWO-57 | Evidence snapshot**",
+      "line": 848
+    },
+    {
+      "heading": "**TWO-54 | Open generalization of stopping decisions**",
+      "line": 854
+    },
+    {
+      "heading": "**TWO-16 | Wrong target**",
+      "line": 860
+    },
+    {
+      "heading": "**TWO-04 | Wheel inverse**",
+      "line": 866
+    },
+    {
+      "heading": "**TWO-29 | Scripted live custody path**",
+      "line": 872
+    },
+    {
+      "heading": "**TWO-55 | Action-memory stride pilot**",
+      "line": 878
+    },
+    {
+      "heading": "**TWO-01 | Capability lookup**",
+      "line": 884
+    },
+    {
+      "heading": "**TWO-30 | Slot coordination**",
+      "line": 890
+    },
+    {
+      "heading": "## THREE",
+      "line": 897
+    },
+    {
+      "heading": "# THREE | Results and evidence",
+      "line": 899
+    },
+    {
+      "heading": "**THREE-27 | Source identification repairs the live investigation**  ",
+      "line": 903
+    },
+    {
+      "heading": "**THREE-09 | Identical forecasts, reversed optimal action**  ",
+      "line": 909
+    },
+    {
+      "heading": "**THREE-42 | Exact nonlinear streaming lower bound for choosing alone**  ",
+      "line": 915
+    },
+    {
+      "heading": "**THREE-48 | Transfer to new instructions and sizes**  ",
+      "line": 921
+    },
+    {
+      "heading": "**THREE-50 | Forecast repairs both counts without new probes**  ",
+      "line": 927
+    },
+    {
+      "heading": "**THREE-05 | Sharp observation-dependent memory dimension**  ",
+      "line": 933
+    },
+    {
+      "heading": "**THREE-31 | Sharp six-policy bound**  ",
+      "line": 939
+    },
+    {
+      "heading": "**THREE-29 | Sharp linear cost of action alone**  ",
+      "line": 945
+    },
+    {
+      "heading": "**THREE-19 | Exact memory census**  ",
+      "line": 951
+    },
+    {
+      "heading": "**THREE-18 | One-bit upgrade at six**  ",
+      "line": 957
+    },
+    {
+      "heading": "**THREE-34 | Minimal-width forecast codec**  ",
+      "line": 963
+    },
+    {
+      "heading": "**THREE-21 | Sharp direct refinement**  ",
+      "line": 969
+    },
+    {
+      "heading": "**THREE-23 | Two-bit action-only patch**  ",
+      "line": 975
+    },
+    {
+      "heading": "**THREE-25 | Live entropy reversal on one extension bit**  ",
+      "line": 981
+    },
+    {
+      "heading": "**THREE-46 | Live threshold decision**  ",
+      "line": 987
+    },
+    {
+      "heading": "**THREE-36 | Noisy parity action threshold**  ",
+      "line": 993
+    },
+    {
+      "heading": "**THREE-13 | Live crossed handoff**  ",
+      "line": 999
+    },
+    {
+      "heading": "**THREE-15 | Context changes a correct decision**  ",
+      "line": 1005
+    },
+    {
+      "heading": "**THREE-03 | Exact phase attention**  ",
+      "line": 1011
+    },
+    {
+      "heading": "**THREE-04 | Crossed addresses reverse the useful probe**  ",
+      "line": 1017
+    },
+    {
+      "heading": "**THREE-06 | Native rank certificates**  ",
+      "line": 1023
+    },
+    {
+      "heading": "**THREE-08 | Parity repair and counterexamples**  ",
+      "line": 1029
+    },
+    {
+      "heading": "**THREE-32 | Native six-policy witness**  ",
+      "line": 1035
+    },
+    {
+      "heading": "**THREE-52 | Portable investigation and offline replay**  ",
+      "line": 1041
+    },
+    {
+      "heading": "**THREE-10 | Six is sharp**  ",
+      "line": 1047
+    },
+    {
+      "heading": "**THREE-26 | First relay and source failure**  ",
+      "line": 1053
+    },
+    {
+      "heading": "**THREE-49 | Wrong origin exposed by two impossible readings**  ",
+      "line": 1059
+    },
+    {
+      "heading": "**THREE-51 | First-positive rule across recorded menus**  ",
+      "line": 1065
+    },
+    {
+      "heading": "**THREE-43 | One arrival separates equal current choices**  ",
+      "line": 1071
+    },
+    {
+      "heading": "**THREE-53 | Complete execution accounting**  ",
+      "line": 1077
+    },
+    {
+      "heading": "**THREE-39 | Extended fixture library**  ",
+      "line": 1083
+    },
+    {
+      "heading": "**THREE-40 | Standalone wire recovery**  ",
+      "line": 1089
+    },
+    {
+      "heading": "**THREE-35 | Logarithmic operation count decoder**  ",
+      "line": 1095
+    },
+    {
+      "heading": "**THREE-20 | Sharp parity-to-full refinement**  ",
+      "line": 1101
+    },
+    {
+      "heading": "**THREE-30 | Action feature rank**  ",
+      "line": 1107
+    },
+    {
+      "heading": "**THREE-33 | Three-bit policy execution**  ",
+      "line": 1113
+    },
+    {
+      "heading": "**THREE-07 | Signed permutation recurrence**  ",
+      "line": 1119
+    },
+    {
+      "heading": "**THREE-12 | Distinct-state obstruction**  ",
+      "line": 1125
+    },
+    {
+      "heading": "**THREE-14 | Incorrect follow-up kept ambiguity**  ",
+      "line": 1131
+    },
+    {
+      "heading": "**THREE-16 | Words versus withheld**  ",
+      "line": 1137
+    },
+    {
+      "heading": "**THREE-22 | Conditional patch fixture**  ",
+      "line": 1143
+    },
+    {
+      "heading": "**THREE-28 | Offline replay**  ",
+      "line": 1149
+    },
+    {
+      "heading": "**THREE-37 | Noisy linear memory cost**  ",
+      "line": 1155
+    },
+    {
+      "heading": "**THREE-38 | Six decimals erase the decision**  ",
+      "line": 1161
+    },
+    {
+      "heading": "**THREE-47 | Live collision under rounding**  ",
+      "line": 1167
+    },
+    {
+      "heading": "**THREE-01 | Binary entropy calibrations**  ",
+      "line": 1173
+    },
+    {
+      "heading": "**THREE-11 | Reflected probes tie**  ",
+      "line": 1179
+    },
+    {
+      "heading": "**THREE-17 | Direct decimal comparison**  ",
+      "line": 1185
+    },
+    {
+      "heading": "**THREE-24 | First family and equal entropy**  ",
+      "line": 1191
+    },
+    {
+      "heading": "**THREE-02 | Display recovery**  ",
+      "line": 1197
+    },
+    {
+      "heading": "**THREE-41 | Portable preflight**  ",
+      "line": 1203
+    },
+    {
+      "heading": "**THREE-44 | Recovery paths and unused pilot**  ",
+      "line": 1209
+    },
+    {
+      "heading": "**THREE-45 | Return inventory correction**  ",
+      "line": 1215
+    },
+    {
+      "heading": "**THREE-54 | Index reconciliation**  ",
+      "line": 1221
+    },
+    {
+      "heading": "## FOUR",
+      "line": 1228
+    },
+    {
+      "heading": "**FOUR-42 | Same words, double reversal after yes/no repair**  ",
+      "line": 1230
+    },
+    {
+      "heading": "**FOUR-39 | Full adaptive recovery on eight ordinal cases**  ",
+      "line": 1236
+    },
+    {
+      "heading": "**FOUR-47 | Corrected second difference is a ternary isometry**  ",
+      "line": 1242
+    },
+    {
+      "heading": "**FOUR-49 | Modulus 108 is sharp for both weighted questions**  ",
+      "line": 1248
+    },
+    {
+      "heading": "**FOUR-50 | Live 108-position recovery of earlier answers**  ",
+      "line": 1254
+    },
+    {
+      "heading": "**FOUR-46 | Second difference retains a complete word under drift**  ",
+      "line": 1260
+    },
+    {
+      "heading": "**FOUR-45 | One-step exact erasure**  ",
+      "line": 1266
+    },
+    {
+      "heading": "**FOUR-48 | Live gain stream replay**  ",
+      "line": 1272
+    },
+    {
+      "heading": "**FOUR-36 | Lossless four-bit receiver input**  ",
+      "line": 1278
+    },
+    {
+      "heading": "**FOUR-44 | Compact receiver acting on packets 11 and 13**  ",
+      "line": 1284
+    },
+    {
+      "heading": "**FOUR-51 | Portable replay and live example**  ",
+      "line": 1290
+    },
+    {
+      "heading": "**FOUR-25 | Minimal memory depends on the question**  ",
+      "line": 1296
+    },
+    {
+      "heading": "**FOUR-26 | Five hidden linear decision classes**  ",
+      "line": 1302
+    },
+    {
+      "heading": "**FOUR-19 | Exact ambiguity census and crossed questions**  ",
+      "line": 1308
+    },
+    {
+      "heading": "**FOUR-37 | Unique first six-way ambiguity**  ",
+      "line": 1314
+    },
+    {
+      "heading": "**FOUR-32 | One-call sparse rational memory**  ",
+      "line": 1320
+    },
+    {
+      "heading": "**FOUR-31 | Five live histories, two-position optimal repair**  ",
+      "line": 1326
+    },
+    {
+      "heading": "**FOUR-30 | Six-step spacing fails, first fivefold at 26**  ",
+      "line": 1332
+    },
+    {
+      "heading": "**FOUR-18 | All-length parity repair**  ",
+      "line": 1338
+    },
+    {
+      "heading": "**FOUR-16 | Balanced memory without occupancy metadata**  ",
+      "line": 1344
+    },
+    {
+      "heading": "**FOUR-11 | One scalar and optimal order of probe length**  ",
+      "line": 1350
+    },
+    {
+      "heading": "**FOUR-15 | Live broadcast without individual radius**  ",
+      "line": 1356
+    },
+    {
+      "heading": "**FOUR-08 | Sharp Gaussian recovery radius**  ",
+      "line": 1362
+    },
+    {
+      "heading": "**FOUR-09 | Live recovery past the prior modular collision**  ",
+      "line": 1368
+    },
+    {
+      "heading": "**FOUR-05 | Full scalar collision and directional correction**  ",
+      "line": 1374
+    },
+    {
+      "heading": "**FOUR-40 | Digit 3 despite changing weighted request**  ",
+      "line": 1380
+    },
+    {
+      "heading": "**FOUR-21 | First live crossed language trial**  ",
+      "line": 1386
+    },
+    {
+      "heading": "**FOUR-43 | Fresh offline phrasing and negative answers**  ",
+      "line": 1392
+    },
+    {
+      "heading": "**FOUR-22 | Direct response pilot**  ",
+      "line": 1398
+    },
+    {
+      "heading": "**FOUR-35 | Retargeting two weighted questions**  ",
+      "line": 1404
+    },
+    {
+      "heading": "**FOUR-27 | Ideal action census**  ",
+      "line": 1410
+    },
+    {
+      "heading": "**FOUR-29 | Full ambiguity census**  ",
+      "line": 1416
+    },
+    {
+      "heading": "**FOUR-33 | Sharp scalar error boundary**  ",
+      "line": 1422
+    },
+    {
+      "heading": "**FOUR-17 | Work gain collision**  ",
+      "line": 1428
+    },
+    {
+      "heading": "**FOUR-23 | Directional live paired decisions**  ",
+      "line": 1434
+    },
+    {
+      "heading": "**FOUR-24 | Reversed actions and erasure**  ",
+      "line": 1440
+    },
+    {
+      "heading": "**FOUR-03 | Handoff cost**  ",
+      "line": 1446
+    },
+    {
+      "heading": "**FOUR-01 | Equal-energy directional gain**  ",
+      "line": 1452
+    },
+    {
+      "heading": "**FOUR-02 | Perpendicular tie**  ",
+      "line": 1458
+    },
+    {
+      "heading": "**FOUR-04 | Gain polarity loses orientation**  ",
+      "line": 1464
+    },
+    {
+      "heading": "**FOUR-06 | Four-turn measurement law**  ",
+      "line": 1470
+    },
+    {
+      "heading": "**FOUR-14 | Exact finite probe minima**  ",
+      "line": 1476
+    },
+    {
+      "heading": "**FOUR-53 | Calls, runtime and native returns**  ",
+      "line": 1482
+    },
+    {
+      "heading": "**FOUR-07 | Tie order assertion and recovery**  ",
+      "line": 1488
+    },
+    {
+      "heading": "**FOUR-10 | Radius residue repair**  ",
+      "line": 1494
+    },
+    {
+      "heading": "**FOUR-13 | Probe search pruning fault**  ",
+      "line": 1500
+    },
+    {
+      "heading": "**FOUR-20 | Pre-inference case confound removed**  ",
+      "line": 1506
+    },
+    {
+      "heading": "**FOUR-28 | Follow-up edge omitted from native return field**  ",
+      "line": 1512
+    },
+    {
+      "heading": "**FOUR-41 | Scoring correction**  ",
+      "line": 1518
+    },
+    {
+      "heading": "**FOUR-55 | Scope remaining after retests**  ",
+      "line": 1524
+    },
+    {
+      "heading": "**FOUR-12 | Centering validation repair**  ",
+      "line": 1530
+    },
+    {
+      "heading": "**FOUR-34 | Batch orchestration simulation**  ",
+      "line": 1536
+    },
+    {
+      "heading": "**FOUR-38 | Installation menu and invocation recovery**  ",
+      "line": 1542
+    },
+    {
+      "heading": "**FOUR-52 | Earlier packaging stages**  ",
+      "line": 1548
+    },
+    {
+      "heading": "**FOUR-54 | Evidence pointers and handoff reconciliation**  ",
+      "line": 1554
+    }
+  ],
+  "id": "DRX-000112",
+  "source": "RESULTS_INDEX.md"
+}

@@ -12,5 +12,11 @@
 | [DRX-000108](studies/DRX-000108/SUMMARY.md) | Number theory | [Continuing the arithmetic investigation](studies/DRX-000108/RESULTS_INDEX.md) | [DRX-000107](studies/DRX-000107/SUMMARY.md) |
 | [DRX-000109](studies/DRX-000109/SUMMARY.md) | Manuscripts | [40 manuscripts from four investigations](studies/DRX-000109/RESULTS_INDEX.md) | [DRX-000104](studies/DRX-000104/SUMMARY.md), [DRX-000105](studies/DRX-000105/SUMMARY.md), [DRX-000107](studies/DRX-000107/SUMMARY.md), [DRX-000108](studies/DRX-000108/SUMMARY.md) |
 | [DRX-000110](studies/DRX-000110/SUMMARY.md) | Computation | [What else can a computation do?](studies/DRX-000110/RESULTS_INDEX.md) | — |
+| [DRX-000111](studies/DRX-000111/SUMMARY.md) | Computation | [Can Duck build a local research peer?](studies/DRX-000111/RESULTS_INDEX.md) | — |
+| [DRX-000112](studies/DRX-000112/SUMMARY.md) | Computation | [What can a language model become through SAM?](studies/DRX-000112/RESULTS_INDEX.md) | [DRX-000111](studies/DRX-000111/SUMMARY.md) |
+| [DRX-000113](studies/DRX-000113/SUMMARY.md) | Computation | [Duck Intelligence and commercial reasoning efficiency](studies/DRX-000113/RESULTS_INDEX.md) | [DRX-000112](studies/DRX-000112/SUMMARY.md) |
 | [DRX-000114](studies/DRX-000114/SUMMARY.md) | Music mathematics | [The Mathematics of Music](studies/DRX-000114/RESULTS_INDEX.md) | [DRX-000106](studies/DRX-000106/SUMMARY.md) |
+| [DRX-000115](studies/DRX-000115/SUMMARY.md) | Mathematics | [What else can arithmetic do? Exploring SAMcalc](studies/DRX-000115/RESULTS_INDEX.md) | — |
 | [DRX-000116](studies/DRX-000116/SUMMARY.md) | Mathematics and computation | [What Else Can Arithmetic Do?](studies/DRX-000116/RESULTS_INDEX.md) | — |
+| [DRX-000117](studies/DRX-000117/SUMMARY.md) | Mathematics | [You Don’t Know What You Don’t Know](studies/DRX-000117/RESULTS_INDEX.md) | — |
+| [DRX-000118](studies/DRX-000118/SUMMARY.md) | Mathematics | [The Riemann hypothesis and the discovery of new mathematics](studies/DRX-000118/RESULTS_INDEX.md) | — |

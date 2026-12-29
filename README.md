@@ -6,7 +6,18 @@ Find a question, read the evidence and pick up where another investigation left 
 
 [Browse all studies](CATALOG.md) · [Contribute a study](CONTRIBUTING.md) · [Download Duck and SAMcalc](https://github.com/iwtbotiwtwot/samcalc_v3) · [Machine catalog](INDEX.json)
 
-## New study · What Else Can Arithmetic Do?
+## Latest studies and reviews
+
+Browse 16 studies from DRX-000103 through DRX-000118. Start with a question or follow a review back to the original evidence.
+
+- How much can a single bit tell us about zeta zeros? [Read the RH investigation](studies/DRX-000118/SUMMARY.md).
+- Can six flashes locate a clock? [Explore adaptive observation](studies/DRX-000117/SUMMARY.md) and [check the 282 review decisions](features/DRX-000117R/README.md).
+- Can another measurement reveal five hidden trits? [Explore SAMcalc](studies/DRX-000115/SUMMARY.md).
+- How much research can run locally? Follow [the first local peer](studies/DRX-000111/SUMMARY.md), [measurement selection](studies/DRX-000112/SUMMARY.md) and [reasoning efficiency](studies/DRX-000113/SUMMARY.md).
+
+## What Else Can Arithmetic Do?
+
+[Review of DRX-000116](features/DRX-000116R/README.md) · 1,577 ledger entries and six corrections.
 
 Can a single probability reveal the history that produced it? [Explore DRX-000116](studies/DRX-000116/SUMMARY.md), [try seven calculator experiments](features/DRX-000116/README.md) or [browse all 1,577 entries](studies/DRX-000116/RESULTS_INDEX.md).
 

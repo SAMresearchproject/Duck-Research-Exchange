@@ -1,0 +1,1158 @@
+{
+  "entries": [
+    {
+      "heading": "# DRX-000117 · You Don’t Know What You Don’t Know",
+      "line": 1
+    },
+    {
+      "heading": "## ONE",
+      "line": 3
+    },
+    {
+      "heading": "**ONE-38 | Unbounded adaptive saving at a fixed error budget**",
+      "line": 5
+    },
+    {
+      "heading": "**ONE-37 | A shortcut invisible to fixed cost**",
+      "line": 11
+    },
+    {
+      "heading": "**ONE-31 | Binary calculation of the group law**",
+      "line": 17
+    },
+    {
+      "heading": "**ONE-28 | Relative recovery slope on every graph**",
+      "line": 23
+    },
+    {
+      "heading": "**ONE-29 | Long inconsistency retracts**",
+      "line": 29
+    },
+    {
+      "heading": "**ONE-30 | Constructive packet bound**",
+      "line": 35
+    },
+    {
+      "heading": "**ONE-43 | Two substitutions at every size**",
+      "line": 41
+    },
+    {
+      "heading": "**ONE-48 | Three substitutions at every size**",
+      "line": 47
+    },
+    {
+      "heading": "**ONE-41 | Last-edge lower bound and local-cut designs**",
+      "line": 53
+    },
+    {
+      "heading": "**ONE-42 | Three low sites settle odd parity**",
+      "line": 59
+    },
+    {
+      "heading": "**ONE-49 | Dense designs**",
+      "line": 65
+    },
+    {
+      "heading": "**ONE-47 | Linear thresholds for the exact depth**",
+      "line": 71
+    },
+    {
+      "heading": "**ONE-24 | One-fault group universality**",
+      "line": 77
+    },
+    {
+      "heading": "**ONE-19 | Exact one-error law for any size**",
+      "line": 83
+    },
+    {
+      "heading": "**ONE-18 | Sharp all-budget four-site law**",
+      "line": 89
+    },
+    {
+      "heading": "**ONE-35 | Missing-edge parity effect**",
+      "line": 95
+    },
+    {
+      "heading": "**ONE-34 | All four-site prices**",
+      "line": 101
+    },
+    {
+      "heading": "**ONE-07 | Cube hierarchy**",
+      "line": 107
+    },
+    {
+      "heading": "**ONE-10 | Two binary spaces determine D4 information**",
+      "line": 113
+    },
+    {
+      "heading": "**ONE-11 | Minimal array rigidity**",
+      "line": 119
+    },
+    {
+      "heading": "**ONE-08 | Hidden half-turn**",
+      "line": 125
+    },
+    {
+      "heading": "**ONE-04 | Relative transformations**",
+      "line": 131
+    },
+    {
+      "heading": "**ONE-01 | Shared cycle theorem**",
+      "line": 137
+    },
+    {
+      "heading": "**ONE-15 | Optimal adaptive cube reader**",
+      "line": 143
+    },
+    {
+      "heading": "**ONE-46 | Exact residual policies**",
+      "line": 149
+    },
+    {
+      "heading": "**ONE-14 | Executable independent readers**",
+      "line": 155
+    },
+    {
+      "heading": "**ONE-32 | Exact graph prices through seven sites**",
+      "line": 161
+    },
+    {
+      "heading": "**ONE-40 | Spoke reader replay**",
+      "line": 167
+    },
+    {
+      "heading": "**ONE-38a | Earlier three-error packet bound**",
+      "line": 173
+    },
+    {
+      "heading": "**ONE-25 | Comparison with built-in adaptive**",
+      "line": 179
+    },
+    {
+      "heading": "**ONE-27 | Cactus many-error construction**",
+      "line": 185
+    },
+    {
+      "heading": "**ONE-26 | Cactus overhead**",
+      "line": 191
+    },
+    {
+      "heading": "**ONE-36 | Triangles with at least one bridge**",
+      "line": 197
+    },
+    {
+      "heading": "**ONE-45 | Gauge reduction and initial cut census**",
+      "line": 203
+    },
+    {
+      "heading": "**ONE-05 | Third matching**",
+      "line": 209
+    },
+    {
+      "heading": "**ONE-13 | Fault cost and missing edges**",
+      "line": 215
+    },
+    {
+      "heading": "**ONE-23a | Five-error face census**",
+      "line": 221
+    },
+    {
+      "heading": "**ONE-23 | Exhaustive transcripts**",
+      "line": 227
+    },
+    {
+      "heading": "**ONE-35a | Punctured cube decoder**",
+      "line": 233
+    },
+    {
+      "heading": "**ONE-21 | Reserve decoder trials**",
+      "line": 239
+    },
+    {
+      "heading": "**ONE-33 | D4 packet replay**",
+      "line": 245
+    },
+    {
+      "heading": "**ONE-39 | Fixed spokes in SAMcalc**",
+      "line": 251
+    },
+    {
+      "heading": "**ONE-25a | Seven sites and the joining-order question**",
+      "line": 257
+    },
+    {
+      "heading": "**ONE-16a | Symmetry reduction**",
+      "line": 263
+    },
+    {
+      "heading": "**ONE-12 | Additional reader census**",
+      "line": 269
+    },
+    {
+      "heading": "**ONE-02 | Square threshold**",
+      "line": 275
+    },
+    {
+      "heading": "**ONE-20 | Noncommutative path decoder**",
+      "line": 281
+    },
+    {
+      "heading": "**ONE-36a | Alphabet checks**",
+      "line": 287
+    },
+    {
+      "heading": "**ONE-44 | Alphabet correction and ten-site obstruction**",
+      "line": 293
+    },
+    {
+      "heading": "**ONE-28a | Consistency-forcing loop families**",
+      "line": 299
+    },
+    {
+      "heading": "**ONE-09 | Four axes**",
+      "line": 305
+    },
+    {
+      "heading": "**ONE-03 | Uniform square information**",
+      "line": 311
+    },
+    {
+      "heading": "**ONE-06 | Permutation noise**",
+      "line": 317
+    },
+    {
+      "heading": "**ONE-16 | Binary policy search and limit**",
+      "line": 323
+    },
+    {
+      "heading": "**ONE-16b | Consistent graph strategies**",
+      "line": 329
+    },
+    {
+      "heading": "**ONE-17 | Reuse accounting and matching failure**",
+      "line": 335
+    },
+    {
+      "heading": "**ONE-22 | Incomplete trace enumeration**",
+      "line": 341
+    },
+    {
+      "heading": "**ONE-36c | Five-site finite depths**",
+      "line": 347
+    },
+    {
+      "heading": "**ONE-36b | Incorrect budget loop**",
+      "line": 353
+    },
+    {
+      "heading": "**ONE-33a | Reader syntax correction**",
+      "line": 359
+    },
+    {
+      "heading": "## TWO",
+      "line": 366
+    },
+    {
+      "heading": "**TWO-53 | Bounded error for every property**",
+      "line": 368
+    },
+    {
+      "heading": "**TWO-59 | Arbitrary alphabets, one-unit correction**",
+      "line": 374
+    },
+    {
+      "heading": "**TWO-82 | Seven-site integer formula**",
+      "line": 380
+    },
+    {
+      "heading": "**TWO-84 | All-budget period**",
+      "line": 386
+    },
+    {
+      "heading": "**TWO-85 | Matching integer policies**",
+      "line": 392
+    },
+    {
+      "heading": "**TWO-70 | Exact seven-site leading price**",
+      "line": 398
+    },
+    {
+      "heading": "**TWO-71 | General rank theorem**",
+      "line": 404
+    },
+    {
+      "heading": "**TWO-50 | Full identification slope**",
+      "line": 410
+    },
+    {
+      "heading": "**TWO-51 | Lamp slope**",
+      "line": 416
+    },
+    {
+      "heading": "**TWO-57 | Missing words govern all W8 orbit slopes**",
+      "line": 422
+    },
+    {
+      "heading": "**TWO-31 | Optimal adaptive continuation**",
+      "line": 428
+    },
+    {
+      "heading": "**TWO-40 | Exact address law**",
+      "line": 434
+    },
+    {
+      "heading": "**TWO-17 | Unbounded dependence without a common bit**",
+      "line": 440
+    },
+    {
+      "heading": "**TWO-2 | Face and diagonal**",
+      "line": 446
+    },
+    {
+      "heading": "**TWO-76 | Twenty-nine-site minimum**",
+      "line": 452
+    },
+    {
+      "heading": "**TWO-78 | Two limits**",
+      "line": 458
+    },
+    {
+      "heading": "**TWO-90 | Exact worst cases**",
+      "line": 464
+    },
+    {
+      "heading": "**TWO-5 | Fixed cost for every fault budget**",
+      "line": 470
+    },
+    {
+      "heading": "**TWO-10 | Adaptive depth through nine substitutions**",
+      "line": 476
+    },
+    {
+      "heading": "**TWO-12 | Four possible third corners**",
+      "line": 482
+    },
+    {
+      "heading": "**TWO-13 | Arbitrary repetition collapses to one mask orbit**",
+      "line": 488
+    },
+    {
+      "heading": "**TWO-14 | Comparable or independent**",
+      "line": 494
+    },
+    {
+      "heading": "**TWO-16 | All six balanced questions**",
+      "line": 500
+    },
+    {
+      "heading": "**TWO-23 | Regular exchange theorem**",
+      "line": 506
+    },
+    {
+      "heading": "**TWO-24 | Complete W8 price atlas**",
+      "line": 512
+    },
+    {
+      "heading": "**TWO-26 | Alternating price of a fault**",
+      "line": 518
+    },
+    {
+      "heading": "**TWO-29 | Adaptive regions**",
+      "line": 524
+    },
+    {
+      "heading": "**TWO-35 | Sharp additive gap bound**",
+      "line": 530
+    },
+    {
+      "heading": "**TWO-38 | Faulty exception bound**",
+      "line": 536
+    },
+    {
+      "heading": "**TWO-39 | Sharp ratio suprema**",
+      "line": 542
+    },
+    {
+      "heading": "**TWO-45 | Exact address-first separation**",
+      "line": 548
+    },
+    {
+      "heading": "**TWO-47 | Exact parity saving**",
+      "line": 554
+    },
+    {
+      "heading": "**TWO-52 | True and impossible baselines**",
+      "line": 560
+    },
+    {
+      "heading": "**TWO-58 | Binary net-gap translation**",
+      "line": 566
+    },
+    {
+      "heading": "**TWO-61 | W8 routed atlas**",
+      "line": 572
+    },
+    {
+      "heading": "**TWO-72 | Unique seven-site peak**",
+      "line": 578
+    },
+    {
+      "heading": "**TWO-79 | Exact integer step**",
+      "line": 584
+    },
+    {
+      "heading": "**TWO-86 | Eight direct layers suffice**",
+      "line": 590
+    },
+    {
+      "heading": "**TWO-93 | Single baseline fails for arbitrary properties**",
+      "line": 596
+    },
+    {
+      "heading": "**TWO-88 | Executable observer**",
+      "line": 602
+    },
+    {
+      "heading": "**TWO-89 | Policy comparisons**",
+      "line": 608
+    },
+    {
+      "heading": "**TWO-3 | Exhaustive split census**",
+      "line": 614
+    },
+    {
+      "heading": "**TWO-7 | Adaptive measurements**",
+      "line": 620
+    },
+    {
+      "heading": "**TWO-9 | Symmetry reduction**",
+      "line": 626
+    },
+    {
+      "heading": "**TWO-18 | Native information gap**",
+      "line": 632
+    },
+    {
+      "heading": "**TWO-20 | Subgroup calculation**",
+      "line": 638
+    },
+    {
+      "heading": "**TWO-21 | Full cube census**",
+      "line": 644
+    },
+    {
+      "heading": "**TWO-22 | Irreducible mixture**",
+      "line": 650
+    },
+    {
+      "heading": "**TWO-25 | Complement obstruction**",
+      "line": 656
+    },
+    {
+      "heading": "**TWO-27 | Checkerboard allocation**",
+      "line": 662
+    },
+    {
+      "heading": "**TWO-28 | Single lit property**",
+      "line": 668
+    },
+    {
+      "heading": "**TWO-30 | Uniform subset cover and checkerboard**",
+      "line": 674
+    },
+    {
+      "heading": "**TWO-32 | Independent cover checks**",
+      "line": 680
+    },
+    {
+      "heading": "**TWO-33 | Fixed regional cover formula**",
+      "line": 686
+    },
+    {
+      "heading": "**TWO-34 | Equality criterion**",
+      "line": 692
+    },
+    {
+      "heading": "**TWO-37 | Truthful exception bound**",
+      "line": 698
+    },
+    {
+      "heading": "**TWO-42 | Adaptive W8 atlas**",
+      "line": 704
+    },
+    {
+      "heading": "**TWO-44 | Three-of-four staircase**",
+      "line": 710
+    },
+    {
+      "heading": "**TWO-46 | One-hot panel address**",
+      "line": 716
+    },
+    {
+      "heading": "**TWO-48 | Compressed even recursion**",
+      "line": 722
+    },
+    {
+      "heading": "**TWO-54 | Finite alphabet extension**",
+      "line": 728
+    },
+    {
+      "heading": "**TWO-55 | Policy translation replay**",
+      "line": 734
+    },
+    {
+      "heading": "**TWO-56 | Throwing away unused replies**",
+      "line": 740
+    },
+    {
+      "heading": "**TWO-60 | Net policy replay**",
+      "line": 746
+    },
+    {
+      "heading": "**TWO-63 | Seven-site solver and direct overlap**",
+      "line": 752
+    },
+    {
+      "heading": "**TWO-66 | Extended exact depth**",
+      "line": 758
+    },
+    {
+      "heading": "**TWO-67 | First ranked upper**",
+      "line": 764
+    },
+    {
+      "heading": "**TWO-69 | Sharpened rank check**",
+      "line": 770
+    },
+    {
+      "heading": "**TWO-75 | All fixed prices in the family**",
+      "line": 776
+    },
+    {
+      "heading": "**TWO-77 | Fixed rank inequality**",
+      "line": 782
+    },
+    {
+      "heading": "**TWO-80 | Bounded-offset limits**",
+      "line": 788
+    },
+    {
+      "heading": "**TWO-1 | Clock staircase**",
+      "line": 794
+    },
+    {
+      "heading": "**TWO-4 | Information comparison**",
+      "line": 800
+    },
+    {
+      "heading": "**TWO-6 | Remove one occurrence**",
+      "line": 806
+    },
+    {
+      "heading": "**TWO-15 | Drop rotational closure**",
+      "line": 812
+    },
+    {
+      "heading": "**TWO-36 | Fixed versus adaptive sample**",
+      "line": 818
+    },
+    {
+      "heading": "**TWO-41 | Address checks and limits**",
+      "line": 824
+    },
+    {
+      "heading": "**TWO-49 | Irregular address comparison**",
+      "line": 830
+    },
+    {
+      "heading": "**TWO-68 | Equal thresholds comparison**",
+      "line": 836
+    },
+    {
+      "heading": "**TWO-74 | Finite rank controls**",
+      "line": 842
+    },
+    {
+      "heading": "**TWO-81 | Offset gap**",
+      "line": 848
+    },
+    {
+      "heading": "**TWO-83 | Ceiling control**",
+      "line": 854
+    },
+    {
+      "heading": "**TWO-87 | Large budget example**",
+      "line": 860
+    },
+    {
+      "heading": "**TWO-92 | Further questions**",
+      "line": 866
+    },
+    {
+      "heading": "**TWO-94 | Native display truncation and recovery**",
+      "line": 872
+    },
+    {
+      "heading": "**TWO-8 | Enumeration limits**",
+      "line": 878
+    },
+    {
+      "heading": "**TWO-11 | State cap**",
+      "line": 884
+    },
+    {
+      "heading": "**TWO-19 | Small sample missed dependence**",
+      "line": 890
+    },
+    {
+      "heading": "**TWO-43 | Adaptive atlas limits**",
+      "line": 896
+    },
+    {
+      "heading": "**TWO-62 | Routed search limits**",
+      "line": 902
+    },
+    {
+      "heading": "**TWO-64 | Seven-site direct limits**",
+      "line": 908
+    },
+    {
+      "heading": "**TWO-65 | Empty strata mapping fault**",
+      "line": 914
+    },
+    {
+      "heading": "**TWO-73 | Empty rational suffix**",
+      "line": 920
+    },
+    {
+      "heading": "**TWO-91 | Instrument diagnostics**",
+      "line": 926
+    },
+    {
+      "heading": "## THREE",
+      "line": 933
+    },
+    {
+      "heading": "**THREE-52 | Exact every-budget seven-site price**  ",
+      "line": 935
+    },
+    {
+      "heading": "**THREE-51 | Scalar price and eventual periodicity**  ",
+      "line": 941
+    },
+    {
+      "heading": "**THREE-47 | Product formula and expanded domain**  ",
+      "line": 947
+    },
+    {
+      "heading": "**THREE-44 | Matching many switches with ranks**  ",
+      "line": 953
+    },
+    {
+      "heading": "**THREE-50 | One versus three**  ",
+      "line": 959
+    },
+    {
+      "heading": "**THREE-30 | Largest entire common alphabet**  ",
+      "line": 965
+    },
+    {
+      "heading": "**THREE-21 | Free identification**  ",
+      "line": 971
+    },
+    {
+      "heading": "**THREE-22 | Sharp square-root order**  ",
+      "line": 977
+    },
+    {
+      "heading": "**THREE-20 | All group counts**  ",
+      "line": 983
+    },
+    {
+      "heading": "**THREE-35 | Switching beats a constant baseline**  ",
+      "line": 989
+    },
+    {
+      "heading": "**THREE-06 | Arbitrary total weight**  ",
+      "line": 995
+    },
+    {
+      "heading": "**THREE-02 | Full recovery from either half**  ",
+      "line": 1001
+    },
+    {
+      "heading": "**THREE-03 | Block slide connectivity**  ",
+      "line": 1007
+    },
+    {
+      "heading": "**THREE-04 | One substitution collapses the common record**  ",
+      "line": 1013
+    },
+    {
+      "heading": "**THREE-10 | Price of fault protection**  ",
+      "line": 1019
+    },
+    {
+      "heading": "**THREE-14 | Three-box adaptive theorem**  ",
+      "line": 1025
+    },
+    {
+      "heading": "**THREE-16 | Adaptive sweep across boxes**  ",
+      "line": 1031
+    },
+    {
+      "heading": "**THREE-24 | Boxes realized by disjoint circular views**  ",
+      "line": 1037
+    },
+    {
+      "heading": "**THREE-26 | Maximum separately identifiable records**  ",
+      "line": 1043
+    },
+    {
+      "heading": "**THREE-31 | Singleton loss**  ",
+      "line": 1049
+    },
+    {
+      "heading": "**THREE-32 | Amplification**  ",
+      "line": 1055
+    },
+    {
+      "heading": "**THREE-36 | Singleton prefix improvement and correction**  ",
+      "line": 1061
+    },
+    {
+      "heading": "**THREE-01 | Alternating views**  ",
+      "line": 1067
+    },
+    {
+      "heading": "**THREE-05 | Complete balanced enumeration**  ",
+      "line": 1073
+    },
+    {
+      "heading": "**THREE-07 | Unequal weight checks**  ",
+      "line": 1079
+    },
+    {
+      "heading": "**THREE-08 | Shared entropy beyond the count**  ",
+      "line": 1085
+    },
+    {
+      "heading": "**THREE-12 | Schedule replay**  ",
+      "line": 1091
+    },
+    {
+      "heading": "**THREE-13 | Adaptive exploration**  ",
+      "line": 1097
+    },
+    {
+      "heading": "**THREE-15 | Six-site sweep**  ",
+      "line": 1103
+    },
+    {
+      "heading": "**THREE-17 | Two boxes**  ",
+      "line": 1109
+    },
+    {
+      "heading": "**THREE-18 | Policy replay**  ",
+      "line": 1115
+    },
+    {
+      "heading": "**THREE-19 | Independent symmetry minimax**  ",
+      "line": 1121
+    },
+    {
+      "heading": "**THREE-23 | Wide sweep and binary checks**  ",
+      "line": 1127
+    },
+    {
+      "heading": "**THREE-25 | Offset census**  ",
+      "line": 1133
+    },
+    {
+      "heading": "**THREE-27 | Complete labels at equality**  ",
+      "line": 1139
+    },
+    {
+      "heading": "**THREE-28 | Full radix convolution**  ",
+      "line": 1145
+    },
+    {
+      "heading": "**THREE-33 | Packing inequality closure**  ",
+      "line": 1151
+    },
+    {
+      "heading": "**THREE-34 | Degree-two components**  ",
+      "line": 1157
+    },
+    {
+      "heading": "**THREE-37 | Sorted seven-site minimax**  ",
+      "line": 1163
+    },
+    {
+      "heading": "**THREE-40 | Switching family**  ",
+      "line": 1169
+    },
+    {
+      "heading": "**THREE-41 | Rank policy for five**  ",
+      "line": 1175
+    },
+    {
+      "heading": "**THREE-42 | Exact cost on five sites**  ",
+      "line": 1181
+    },
+    {
+      "heading": "**THREE-46 | Choose orientation during play**  ",
+      "line": 1187
+    },
+    {
+      "heading": "**THREE-48 | Persistent switching advantage**  ",
+      "line": 1193
+    },
+    {
+      "heading": "**THREE-49 | One versus two**  ",
+      "line": 1199
+    },
+    {
+      "heading": "**THREE-54 | Scalar calculator prototype**  ",
+      "line": 1205
+    },
+    {
+      "heading": "**THREE-56 | Stage deadlines repair the integer argument**  ",
+      "line": 1211
+    },
+    {
+      "heading": "**THREE-09 | Omitted probability**  ",
+      "line": 1217
+    },
+    {
+      "heading": "**THREE-11 | Distances of missing swaps**  ",
+      "line": 1223
+    },
+    {
+      "heading": "**THREE-29 | False agreement under radix truncation**  ",
+      "line": 1229
+    },
+    {
+      "heading": "**THREE-38 | Misweighted first check**  ",
+      "line": 1235
+    },
+    {
+      "heading": "**THREE-43 | Excess terminal charge**  ",
+      "line": 1241
+    },
+    {
+      "heading": "**THREE-45 | Short symmetric tables**  ",
+      "line": 1247
+    },
+    {
+      "heading": "**THREE-53 | Rounded policy versus literal source tables**  ",
+      "line": 1253
+    },
+    {
+      "heading": "**THREE-55 | Extended certificate and unresolved small cases**  ",
+      "line": 1259
+    },
+    {
+      "heading": "**THREE-57 | Single-pattern conjecture and early slope estimates**  ",
+      "line": 1265
+    },
+    {
+      "heading": "**THREE-58 | Short-table extension boundary**  ",
+      "line": 1271
+    },
+    {
+      "heading": "**THREE-61 | Boundary of the cycle formula**  ",
+      "line": 1277
+    },
+    {
+      "heading": "**THREE-62 | Finite guard census**  ",
+      "line": 1283
+    },
+    {
+      "heading": "**THREE-39 | Seven-site slope**  ",
+      "line": 1289
+    },
+    {
+      "heading": "**THREE-59 | Preliminary component packing**  ",
+      "line": 1295
+    },
+    {
+      "heading": "**THREE-60 | Interface and evidence custody**  ",
+      "line": 1301
+    },
+    {
+      "heading": "## FOUR",
+      "line": 1308
+    },
+    {
+      "heading": "# FOUR · Run 117 results",
+      "line": 1310
+    },
+    {
+      "heading": "**FOUR-15 | Carry decoder**",
+      "line": 1314
+    },
+    {
+      "heading": "**FOUR-55 | Exact adaptive sensing through five faults**",
+      "line": 1320
+    },
+    {
+      "heading": "**FOUR-48 | All fixed costs through 128**",
+      "line": 1326
+    },
+    {
+      "heading": "**FOUR-42 | Thirty-two-site optimum**",
+      "line": 1332
+    },
+    {
+      "heading": "**FOUR-27 | Optimal order of redundancy**",
+      "line": 1338
+    },
+    {
+      "heading": "**FOUR-23 | Constant gap to one-error bound**",
+      "line": 1344
+    },
+    {
+      "heading": "**FOUR-26 | Fibonacci ambiguity**",
+      "line": 1350
+    },
+    {
+      "heading": "**FOUR-1 | Phase threshold**",
+      "line": 1356
+    },
+    {
+      "heading": "**FOUR-59 | Limits do not commute**",
+      "line": 1362
+    },
+    {
+      "heading": "**FOUR-61 | Markov cover**",
+      "line": 1368
+    },
+    {
+      "heading": "**FOUR-57 | Checking one phase**",
+      "line": 1374
+    },
+    {
+      "heading": "**FOUR-58 | Repeated bit signatures**",
+      "line": 1380
+    },
+    {
+      "heading": "**FOUR-36 | Constructive full identification law**",
+      "line": 1386
+    },
+    {
+      "heading": "**FOUR-45 | Entropy bound**",
+      "line": 1392
+    },
+    {
+      "heading": "**FOUR-29 | Price four on dyadic rings**",
+      "line": 1398
+    },
+    {
+      "heading": "**FOUR-53 | Ten billion optimal time sets**",
+      "line": 1404
+    },
+    {
+      "heading": "**FOUR-41 | Sixteen-site optimum**",
+      "line": 1410
+    },
+    {
+      "heading": "**FOUR-37 | Four and eight sites**",
+      "line": 1416
+    },
+    {
+      "heading": "**FOUR-22 | Local damage**",
+      "line": 1422
+    },
+    {
+      "heading": "**FOUR-31 | Exact 128-phase fixed cost**",
+      "line": 1428
+    },
+    {
+      "heading": "**FOUR-17 | Exact truthful costs**",
+      "line": 1434
+    },
+    {
+      "heading": "**FOUR-18 | Adaptive one-error costs**",
+      "line": 1440
+    },
+    {
+      "heading": "**FOUR-66 | Corrected perfect-tree exclusion**",
+      "line": 1446
+    },
+    {
+      "heading": "**FOUR-19 | Perfect transcript obstruction**",
+      "line": 1452
+    },
+    {
+      "heading": "**FOUR-12 | A single logarithmic schedule family**",
+      "line": 1458
+    },
+    {
+      "heading": "**FOUR-11 | Two paired projections reconstruct the schedule**",
+      "line": 1464
+    },
+    {
+      "heading": "**FOUR-9 | Descent and exclusion**",
+      "line": 1470
+    },
+    {
+      "heading": "**FOUR-10 | Unique schedule and failed lifts**",
+      "line": 1476
+    },
+    {
+      "heading": "**FOUR-6 | Sharp spaced schedule**",
+      "line": 1482
+    },
+    {
+      "heading": "**FOUR-35 | Bounded answer inventory**",
+      "line": 1488
+    },
+    {
+      "heading": "**FOUR-51 | Lifting near the floor**",
+      "line": 1494
+    },
+    {
+      "heading": "**FOUR-60 | Exact fractional center prices**",
+      "line": 1500
+    },
+    {
+      "heading": "**FOUR-64 | Offline tour**",
+      "line": 1506
+    },
+    {
+      "heading": "**FOUR-54 | Interactive replay**",
+      "line": 1512
+    },
+    {
+      "heading": "**FOUR-56 | 128-site adaptive frontier**",
+      "line": 1518
+    },
+    {
+      "heading": "**FOUR-46 | Million-fault enclosure**",
+      "line": 1524
+    },
+    {
+      "heading": "**FOUR-2 | Shared phase**",
+      "line": 1530
+    },
+    {
+      "heading": "**FOUR-3 | Ring scans**",
+      "line": 1536
+    },
+    {
+      "heading": "**FOUR-8 | Repeats and eventual saturation**",
+      "line": 1542
+    },
+    {
+      "heading": "**FOUR-13 | Extended schedule census**",
+      "line": 1548
+    },
+    {
+      "heading": "**FOUR-14 | Greedy schedules**",
+      "line": 1554
+    },
+    {
+      "heading": "**FOUR-16 | Pair obstruction**",
+      "line": 1560
+    },
+    {
+      "heading": "**FOUR-20 | Superseded fifth-level score**",
+      "line": 1566
+    },
+    {
+      "heading": "**FOUR-24 | Repair replay**",
+      "line": 1572
+    },
+    {
+      "heading": "**FOUR-28 | All-budget policy replay**",
+      "line": 1578
+    },
+    {
+      "heading": "**FOUR-30 | Quadratic regularization**",
+      "line": 1584
+    },
+    {
+      "heading": "**FOUR-32 | Six-bit extension**",
+      "line": 1590
+    },
+    {
+      "heading": "**FOUR-39 | Queue overhead and replay**",
+      "line": 1596
+    },
+    {
+      "heading": "**FOUR-40 | Switching word game**",
+      "line": 1602
+    },
+    {
+      "heading": "**FOUR-44 | Quartet prefix limits**",
+      "line": 1608
+    },
+    {
+      "heading": "**FOUR-49 | Gap enumeration**",
+      "line": 1614
+    },
+    {
+      "heading": "**FOUR-52 | Constructive 128-site schedules**",
+      "line": 1620
+    },
+    {
+      "heading": "**FOUR-4 | Uniform phase entropy**",
+      "line": 1626
+    },
+    {
+      "heading": "**FOUR-5 | Linear extrapolation fails**",
+      "line": 1632
+    },
+    {
+      "heading": "**FOUR-7 | Distinct residues**",
+      "line": 1638
+    },
+    {
+      "heading": "**FOUR-21 | Offset reversal bug**",
+      "line": 1644
+    },
+    {
+      "heading": "**FOUR-25 | Stale reference**",
+      "line": 1650
+    },
+    {
+      "heading": "**FOUR-33 | Boundary polarity**",
+      "line": 1656
+    },
+    {
+      "heading": "**FOUR-38 | Policy compilation failures**",
+      "line": 1662
+    },
+    {
+      "heading": "**FOUR-43 | Stock graph development**",
+      "line": 1668
+    },
+    {
+      "heading": "**FOUR-47 | Cost of a center certificate**",
+      "line": 1674
+    },
+    {
+      "heading": "**FOUR-50 | Wrapped repeated offsets**",
+      "line": 1680
+    },
+    {
+      "heading": "**FOUR-62 | Candidate distributions and correction**",
+      "line": 1686
+    },
+    {
+      "heading": "**FOUR-63 | Depth-search limits**",
+      "line": 1692
+    },
+    {
+      "heading": "**FOUR-65 | Seven-site margin suggestion**",
+      "line": 1698
+    },
+    {
+      "heading": "**FOUR-34 | Double carry**",
+      "line": 1704
+    }
+  ],
+  "id": "DRX-000117",
+  "source": "RESULTS_INDEX.md"
+}

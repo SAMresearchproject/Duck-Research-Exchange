@@ -249,6 +249,79 @@
     },
     {
       "creator": "Sean Brady",
+      "field": "Computation",
+      "files": {
+        "RESULTS_INDEX.json": "17f2f422328f0c608acf27ebb857807d5da5d1891b63e40bc6be52b263b0da99",
+        "RESULTS_INDEX.md": "7500fc407a4841f0562ac8cae330eb536750433b1f08fe19b16db8deb37f9b2a",
+        "SUMMARY.md": "b806c562d7bb1b5b9f448e5fa2c4b8c742658474e61398853b36dac285bd7d5f",
+        "peers/FOUR/REPORT.md": "fb1ccdaeaa8b5c7eb331f17a5e0d3ebc159a49990eff6e32af11fc5ea03d4c6f",
+        "peers/FOUR/RESULTS_INDEX.md": "423f1a4f52025c4d4c252838bada9029c604f8403cabc1a62a4cafd071e0decb",
+        "peers/ONE/REPORT.md": "73864efad047cf1aa942401b893f218b8bb83b5eb364185fd7977304df35438b",
+        "peers/ONE/RESULTS_INDEX.md": "760014347b686d3d687aa625b1c2182f335705362126cb5aef7dc14d21b98742",
+        "peers/THREE/REPORT.md": "5658cb349bfb9dad516f09774c4480d9c60b401253ccc8e74d29e2dc4e0ce55f",
+        "peers/THREE/RESULTS_INDEX.md": "78b81b7016cd7310c3a57f1edab80391623cb3bfbbd0b0e0b519bbdb9fd04d9f",
+        "peers/TWO/REPORT.md": "d8922dd11eb3530ed087439e830e49ee4ff094d87737ee37a8213bb6d10105b6",
+        "peers/TWO/RESULTS_INDEX.md": "03ede5a742785691e3a7759fdcba7059f9f98574050b1dc807350ab87e0b8803",
+        "target.md": "7058af52adb2d6fd6cf4409554eff9fc2ea68f767673da93f83161afe45b680f"
+      },
+      "format": 1,
+      "id": "DRX-000111",
+      "license": "CC-BY-4.0",
+      "parents": [],
+      "title": "Can Duck build a local research peer?"
+    },
+    {
+      "creator": "Sean Brady",
+      "field": "Computation",
+      "files": {
+        "RESULTS_INDEX.json": "3c904eb280ce56fd6abe3dde30ec0f292bc8a2df014e09674e3d6f28fc37fd08",
+        "RESULTS_INDEX.md": "2f3afe145dfdd10b6f01ffe7ef305c0d14b364bf208482160414a027eeb277f9",
+        "SUMMARY.md": "bcf6d5d2d9f3fbc3a7d543c9ba85afe2d3568a0c62d7ea7f22d4f1ab93850c2e",
+        "peers/FOUR/REPORT.md": "a1ef2d0e636ac49334c7534ce7ad558975fbe4b8fe4f68815253e4c6596b5644",
+        "peers/FOUR/RESULTS_INDEX.md": "050fb077c80f38c9b2786b0766016ed55a625ebcdb8c723593269c1d9893452b",
+        "peers/ONE/REPORT.md": "0ed5eaad58d370149c18fb798f9ba299b5155231b9c34e9ed272b1dafba3356c",
+        "peers/ONE/RESULTS_INDEX.md": "51d9be7ddae47c5f63c10f65718b3616340094c36b683eee0fb7e866104b88d6",
+        "peers/THREE/REPORT.md": "467c62e4fb3626e96f527ca93996fc418f898eb88d09e8535a3c16d50f8f417d",
+        "peers/THREE/RESULTS_INDEX.md": "d9bbd18ae72816eaba143e5e567be397f30b6d3235864799d47ed91a28622b65",
+        "peers/TWO/REPORT.md": "8ba71e6b9fd9256d9a1005666d1d5342766d76781d3ae4393f54bc95f2be84c6",
+        "peers/TWO/RESULTS_INDEX.md": "15d060d3f45417808860d82aebd0ad3a22c66663e07d492049aa26e67c5c2313",
+        "target.md": "7024d09a142302fba30d869f935ac034309828ca4cd79d00418997a73a897f88"
+      },
+      "format": 1,
+      "id": "DRX-000112",
+      "license": "CC-BY-4.0",
+      "parents": [
+        "DRX-000111"
+      ],
+      "title": "What can a language model become through SAM?"
+    },
+    {
+      "creator": "Sean Brady",
+      "field": "Computation",
+      "files": {
+        "RESULTS_INDEX.json": "c81b83da7972cdaededfae52c8e31412bcb54e1e14225bd8f6c2db61193c4a4c",
+        "RESULTS_INDEX.md": "a2a1000a97dfe52bbe0b136c532687c908ee4a80b8db5c6c216e28ff33fc3be9",
+        "SUMMARY.md": "f81241c505ffe0ed291c8742557b92c59a4d4d775b65a7656f79bbcaae9fd0c2",
+        "peers/FOUR/REPORT.md": "8971fda792391bc9bbb32d1c40fbcbe49bdca9532105fa572365594b015a1771",
+        "peers/FOUR/RESULTS_INDEX.md": "809c6f232115c530b46154e468b3e10858bb690f1a65cc5ced3a87fbbc8f1c9a",
+        "peers/ONE/REPORT.md": "92af58d2a31f521a6e20b18ef813b3d168debe4e50e34dc2257813942245a3a5",
+        "peers/ONE/RESULTS_INDEX.md": "0a01095015d30483a476c4174b9f200e87b0a603475fd5a6e37683f14ffa40cd",
+        "peers/THREE/REPORT.md": "ad0cdd325d83bd62bc3c2c01a0a2f594a2e918ce66fd0e609e67ac02fe23a19c",
+        "peers/THREE/RESULTS_INDEX.md": "db574319529316cca6e7a29a3af6b07785eacc4c0371e4e727a82818898b1f8a",
+        "peers/TWO/REPORT.md": "31481c6d34df6fcc0cd14f958ecdf5e4a907c58ecf4ad8f0956274e9698c1007",
+        "peers/TWO/RESULTS_INDEX.md": "292e9b04df0892ee224e553c0e7eda60e60cfd0b4d6236d475bfec973a4fa92f",
+        "target.md": "c39b3faaabefcedbb570e1746b5c7542ff8ff6bfe377bc3115b7f90be94da6f7"
+      },
+      "format": 1,
+      "id": "DRX-000113",
+      "license": "CC-BY-4.0",
+      "parents": [
+        "DRX-000112"
+      ],
+      "title": "Duck Intelligence and commercial reasoning efficiency"
+    },
+    {
+      "creator": "Sean Brady",
       "field": "Music mathematics",
       "files": {
         "RESULTS_INDEX.json": "3a01ab16056e183680ee3d5b7e088f10c7c35807ad5cdb80df726394363229bc",
@@ -277,6 +350,29 @@
     },
     {
       "creator": "Sean Brady",
+      "field": "Mathematics",
+      "files": {
+        "RESULTS_INDEX.json": "f6c4a874a8a83cc344127dad85d38ade98dc40458dab1e74af72aa545cc6ea21",
+        "RESULTS_INDEX.md": "3ad0a3f2933cd4c2a86050ced83e00e5faead9561f81b8a3c0cebee063bab3fc",
+        "SUMMARY.md": "b7b635ffadb1b7d109b00c94b7ff9760290348f6120cff9db13ac5cd8314b30e",
+        "peers/FOUR/REPORT.md": "c56212d4b9ca8c16de71dc68a88fd451688e70cefd848f7c26ea41db2200f70f",
+        "peers/FOUR/RESULTS_INDEX.md": "332170b1ff9e60c1f0c3a9571e872ba2f122cbd2af6be12059d58f7528abcd4a",
+        "peers/ONE/REPORT.md": "0ae2fc2b93c408ee1dd3d62abc79fa3d9b98e73c6317a4d78558e50e45a34ccd",
+        "peers/ONE/RESULTS_INDEX.md": "c92805ac1c7d2c05762ddd747ed8718c4345ee22f160dfc0d9ae74fdb45e5eee",
+        "peers/THREE/REPORT.md": "6b757bb61f043ab485c235ec0d29e35d99be63b28809e601fb9cc5d20889b8b9",
+        "peers/THREE/RESULTS_INDEX.md": "60efa0eb41087500dafd9fed4195b408e4da9ad9e0d5432dbcbd45abde9cff02",
+        "peers/TWO/REPORT.md": "7d22814df78b5fe0b5647b5b333937afb39606c33ededeb10db586fdf779eccd",
+        "peers/TWO/RESULTS_INDEX.md": "4a45718171a947ed2994c9154f8158649ef247e13dd75260914a7a7abd881b47",
+        "target.md": "77eb89ad4a1ff7fa89a7773a05d674b5d3ef571ba418e3abc92fe2dfb4c7f4cd"
+      },
+      "format": 1,
+      "id": "DRX-000115",
+      "license": "CC-BY-4.0",
+      "parents": [],
+      "title": "What else can arithmetic do? Exploring SAMcalc"
+    },
+    {
+      "creator": "Sean Brady",
       "field": "Mathematics and computation",
       "files": {
         "RESULTS_INDEX.json": "956d43d4380fde968654b24198fa5cceaa8ecb173545d655995b4460ac6b0b73",
@@ -300,6 +396,52 @@
       "license": "CC-BY-4.0",
       "parents": [],
       "title": "What Else Can Arithmetic Do?"
+    },
+    {
+      "creator": "Sean Brady",
+      "field": "Mathematics",
+      "files": {
+        "RESULTS_INDEX.json": "28133d3243496b3d76385dd16f872ffb09f34b393b20d34b0aecae0cdff65cd9",
+        "RESULTS_INDEX.md": "15c8f56b8391f6e7d43e76235fee069bdbbf9d106465a8f5e221ddec12366987",
+        "SUMMARY.md": "995c4c98aa8b860fe1ed8b1042ba53453091f4e9e39a255c33d0a6b1ea6678fd",
+        "peers/FOUR/REPORT.md": "094e8244f2c516640b4b7ee8b69ffe1b49265d8534dd909de64546443998abf7",
+        "peers/FOUR/RESULTS_INDEX.md": "38f61a2cea645a5ff4fda408477b08391f2b1b894bbfe2d554eebe6d2ee6e649",
+        "peers/ONE/REPORT.md": "90ba4d68596d05e42bc7809f0328fd89154f57aa35acf09298273d50b9c7141e",
+        "peers/ONE/RESULTS_INDEX.md": "6a77fe12d8f09ece85ecbcba1b7c83b77e9dc61523dd881203763054d099a67f",
+        "peers/THREE/REPORT.md": "75e0ac78eabb92cacf6778d010c7d0b9ce32a33151e179f833a6ffc4253d2467",
+        "peers/THREE/RESULTS_INDEX.md": "4922c0ed1d8dcafdb858d9f61470adf43f899116d29abda7e0f0940a4b32d34b",
+        "peers/TWO/REPORT.md": "b4eaab8e4685b2388a2aa7414822e349f3afe21a5ed8e1ec883e8fa2be7a6851",
+        "peers/TWO/RESULTS_INDEX.md": "81b44f78d2c2d454e2cca0962abbd4982d536e90c83f4c507639a574ef6cf9eb",
+        "target.md": "ee026dd49a197827029c83d5546863d9130c9a0b1a0f4ddd8b4ab0974f67de84"
+      },
+      "format": 1,
+      "id": "DRX-000117",
+      "license": "CC-BY-4.0",
+      "parents": [],
+      "title": "You Don’t Know What You Don’t Know"
+    },
+    {
+      "creator": "Sean Brady",
+      "field": "Mathematics",
+      "files": {
+        "RESULTS_INDEX.json": "30564bb250a4b56270608bdd4e7b0f4ff2526e5c64b2f333f2b2d88636579adb",
+        "RESULTS_INDEX.md": "8336c0caafb005659e94dd20f1f1b76a90ea723f609d62437ab8d5828e26ffd3",
+        "SUMMARY.md": "7f1c04943b8ba9bbb7a3aa0ba16b30698411d2406d94405ec103901072cb46e1",
+        "peers/FOUR/REPORT.md": "09b2fca92660a0ac403839b905044193a93f9f4a1c3c27c05a4809228dc5c6b4",
+        "peers/FOUR/RESULTS_INDEX.md": "fb9d49f052e19cd73240cf98f8363e641c4a1f26ab9d2b7990ed24fa60f9533f",
+        "peers/ONE/REPORT.md": "729401313126953fb554f9e5dd736da9a171d4f6c86ff0f3b4638e117fbf72f0",
+        "peers/ONE/RESULTS_INDEX.md": "f057fa85f41144c6998156c1c1e82df86521f617f397a352a4bed7ece5bf4ce5",
+        "peers/THREE/REPORT.md": "e89bb62fb67d5da6ae1079c1c8f83f498da434274c262608781ab41fa58a9633",
+        "peers/THREE/RESULTS_INDEX.md": "dd81521cc2c3342171aa260ada0a21948ea7b44900c5b22c863eb4af134a457d",
+        "peers/TWO/REPORT.md": "a56f0729d034e1052a1773c6a25798a1637910a7c1baebb81ce915daf319304b",
+        "peers/TWO/RESULTS_INDEX.md": "7e1673b1225c89af935909fc5b41b01807b271df21d32005816a52a1c4231f23",
+        "target.md": "3369dada94e1eecb5c088efb17e2fa8a42a9378eec4196a88bfd7080237ef45e"
+      },
+      "format": 1,
+      "id": "DRX-000118",
+      "license": "CC-BY-4.0",
+      "parents": [],
+      "title": "The Riemann hypothesis and the discovery of new mathematics"
     }
   ]
 }

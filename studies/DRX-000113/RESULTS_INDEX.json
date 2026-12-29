@@ -1,0 +1,838 @@
+{
+  "entries": [
+    {
+      "heading": "# DRX-000113 · Duck Intelligence and commercial reasoning efficiency",
+      "line": 1
+    },
+    {
+      "heading": "## ONE",
+      "line": 3
+    },
+    {
+      "heading": "**ONE-03 | Adaptive capacity for fixed width of transcript alphabet**",
+      "line": 5
+    },
+    {
+      "heading": "**ONE-04 | All horizons**",
+      "line": 11
+    },
+    {
+      "heading": "**ONE-06 | Silent adaptive advantages**",
+      "line": 17
+    },
+    {
+      "heading": "**ONE-07 | Strict and tied mistakes**",
+      "line": 23
+    },
+    {
+      "heading": "**ONE-08 | Offline integration**",
+      "line": 29
+    },
+    {
+      "heading": "**ONE-09 | Cross-implementation witnesses**",
+      "line": 35
+    },
+    {
+      "heading": "**ONE-12 | Minimum witness archive for uncertain objectives**",
+      "line": 41
+    },
+    {
+      "heading": "**ONE-17 | Mixed timing retrospective**",
+      "line": 47
+    },
+    {
+      "heading": "**ONE-18 | Joint sharp minimum for conditional instrument timing**",
+      "line": 53
+    },
+    {
+      "heading": "**ONE-21 | Complete minimum timing census**",
+      "line": 59
+    },
+    {
+      "heading": "**ONE-22 | Runnable private laboratory**",
+      "line": 65
+    },
+    {
+      "heading": "**ONE-23 | Live changed-question alert**",
+      "line": 71
+    },
+    {
+      "heading": "**ONE-24 | Portable subscription extension**",
+      "line": 77
+    },
+    {
+      "heading": "**ONE-25 | Exact seeded replay**",
+      "line": 83
+    },
+    {
+      "heading": "**ONE-27 | Three cold peers returned the same decision**",
+      "line": 89
+    },
+    {
+      "heading": "**ONE-28 | Weekly allowance and launch boundary**",
+      "line": 95
+    },
+    {
+      "heading": "**ONE-30 | Fifty minutes live**",
+      "line": 101
+    },
+    {
+      "heading": "**ONE-32 | Independent cold sample**",
+      "line": 107
+    },
+    {
+      "heading": "**ONE-33 | Full envelope costs and missed questions**",
+      "line": 113
+    },
+    {
+      "heading": "**ONE-34 | Twenty-one hidden timing improvements**",
+      "line": 119
+    },
+    {
+      "heading": "**ONE-01 | Four session ledgers**",
+      "line": 125
+    },
+    {
+      "heading": "**ONE-02 | Polling in compound work**",
+      "line": 131
+    },
+    {
+      "heading": "**ONE-11 | Matched live entropy replay**",
+      "line": 137
+    },
+    {
+      "heading": "**ONE-13 | Missed discoveries under changed priorities**",
+      "line": 143
+    },
+    {
+      "heading": "**ONE-14 | Explicit park simulation**",
+      "line": 149
+    },
+    {
+      "heading": "**ONE-15 | Retry and timing controls**",
+      "line": 155
+    },
+    {
+      "heading": "**ONE-16 | Crash and receipt checks**",
+      "line": 161
+    },
+    {
+      "heading": "**ONE-19 | Reduction of a silent source**",
+      "line": 167
+    },
+    {
+      "heading": "**ONE-20 | Intermediate axis leaked a full distinction**",
+      "line": 173
+    },
+    {
+      "heading": "**ONE-31 | Local receipt and waiting**",
+      "line": 179
+    },
+    {
+      "heading": "**ONE-05 | Superseded f=3 candidate**",
+      "line": 185
+    },
+    {
+      "heading": "**ONE-10 | Malformed worker input**",
+      "line": 191
+    },
+    {
+      "heading": "**ONE-26 | Altered notice controls**",
+      "line": 197
+    },
+    {
+      "heading": "**ONE-29 | Engine and source discovery**",
+      "line": 203
+    },
+    {
+      "heading": "**ONE-35 | Evidence custody**",
+      "line": 209
+    },
+    {
+      "heading": "## TWO",
+      "line": 216
+    },
+    {
+      "heading": "**TWO-01 | First entropy loses a guess**",
+      "line": 218
+    },
+    {
+      "heading": "**TWO-05 | Objective disagreement at a quiet root**",
+      "line": 224
+    },
+    {
+      "heading": "**TWO-06 | Sharp deficit boundary**",
+      "line": 230
+    },
+    {
+      "heading": "**TWO-12 | Binary depth-two sharp minimum**",
+      "line": 236
+    },
+    {
+      "heading": "**TWO-13 | Four-trit realization**",
+      "line": 242
+    },
+    {
+      "heading": "**TWO-17 | All depths with distinct binary signatures**",
+      "line": 248
+    },
+    {
+      "heading": "**TWO-18 | Star versus private square**",
+      "line": 254
+    },
+    {
+      "heading": "**TWO-22 | Changed question replay**",
+      "line": 260
+    },
+    {
+      "heading": "**TWO-26 | No constant fraction survives**",
+      "line": 266
+    },
+    {
+      "heading": "**TWO-27 | Symmetry recurrence and direct check**",
+      "line": 272
+    },
+    {
+      "heading": "**TWO-28 | Minimal witness set for monotone maxima**",
+      "line": 278
+    },
+    {
+      "heading": "**TWO-32 | Common solution bypass**",
+      "line": 284
+    },
+    {
+      "heading": "**TWO-33 | Native worker goal trials**",
+      "line": 290
+    },
+    {
+      "heading": "**TWO-34 | Two-guess loss at sharp deficit five**",
+      "line": 296
+    },
+    {
+      "heading": "**TWO-35 | Exact finite loss envelope**",
+      "line": 302
+    },
+    {
+      "heading": "**TWO-37 | Five-million-draw worker**",
+      "line": 308
+    },
+    {
+      "heading": "**TWO-38 | Misses and overlaps**",
+      "line": 314
+    },
+    {
+      "heading": "**TWO-40 | Silence hides an extremum**",
+      "line": 320
+    },
+    {
+      "heading": "**TWO-72 | Batching trades reliability for time**",
+      "line": 326
+    },
+    {
+      "heading": "**TWO-02 | Live entropy separation**",
+      "line": 332
+    },
+    {
+      "heading": "**TWO-03 | Matched deadline replay**",
+      "line": 338
+    },
+    {
+      "heading": "**TWO-07 | Objective survey**",
+      "line": 344
+    },
+    {
+      "heading": "**TWO-09 | Menu routing failure**",
+      "line": 350
+    },
+    {
+      "heading": "**TWO-10 | Separate field routing**",
+      "line": 356
+    },
+    {
+      "heading": "**TWO-14 | Eight-trit predecessor**",
+      "line": 362
+    },
+    {
+      "heading": "**TWO-15 | Complete three-trit census**",
+      "line": 368
+    },
+    {
+      "heading": "**TWO-19 | Unattended axis switch**",
+      "line": 374
+    },
+    {
+      "heading": "**TWO-21 | Equal entropy can lose two guesses**",
+      "line": 380
+    },
+    {
+      "heading": "**TWO-23 | Missed width and recovery cost**",
+      "line": 386
+    },
+    {
+      "heading": "**TWO-24 | Four-peer integration**",
+      "line": 392
+    },
+    {
+      "heading": "**TWO-29 | Independent cold package**",
+      "line": 398
+    },
+    {
+      "heading": "**TWO-31 | Language routing under reversal**",
+      "line": 404
+    },
+    {
+      "heading": "**TWO-36 | Cross-question negative control**",
+      "line": 410
+    },
+    {
+      "heading": "**TWO-39 | Event recovery**",
+      "line": 416
+    },
+    {
+      "heading": "**TWO-69 | Service and wrapper times**",
+      "line": 422
+    },
+    {
+      "heading": "**TWO-73 | Four sources crossed with objective detector**",
+      "line": 428
+    },
+    {
+      "heading": "**TWO-74 | Local totals after batching**",
+      "line": 434
+    },
+    {
+      "heading": "**TWO-04 | Incomplete probability mass**",
+      "line": 440
+    },
+    {
+      "heading": "**TWO-08 | Cross-peer checks**",
+      "line": 446
+    },
+    {
+      "heading": "**TWO-20 | Structured null before private construction**",
+      "line": 452
+    },
+    {
+      "heading": "**TWO-25 | Validation controls**",
+      "line": 458
+    },
+    {
+      "heading": "**TWO-41 | Horizon projection**",
+      "line": 464
+    },
+    {
+      "heading": "**TWO-42 | Commercial accounting boundary**",
+      "line": 470
+    },
+    {
+      "heading": "**TWO-43 | ONE cold regeneration**",
+      "line": 476
+    },
+    {
+      "heading": "**TWO-44 | Overall operation ledger**",
+      "line": 482
+    },
+    {
+      "heading": "**TWO-45 | Record 1 · F2_switch_0**",
+      "line": 488
+    },
+    {
+      "heading": "**TWO-46 | Record 2 · F2_branch_0**",
+      "line": 494
+    },
+    {
+      "heading": "**TWO-47 | Record 3 · F2_tie_0**",
+      "line": 500
+    },
+    {
+      "heading": "**TWO-48 | Record 4 · F2_tie_1**",
+      "line": 506
+    },
+    {
+      "heading": "**TWO-49 | Record 5 · F2_branch_1**",
+      "line": 512
+    },
+    {
+      "heading": "**TWO-50 | Record 6 · F3_tie_0**",
+      "line": 518
+    },
+    {
+      "heading": "**TWO-51 | Record 7 · F2_switch_1**",
+      "line": 524
+    },
+    {
+      "heading": "**TWO-52 | Record 8 · F2_switch_1**",
+      "line": 530
+    },
+    {
+      "heading": "**TWO-53 | Record 9 · F2_tie_1**",
+      "line": 536
+    },
+    {
+      "heading": "**TWO-54 | Record 10 · F2_switch_0**",
+      "line": 542
+    },
+    {
+      "heading": "**TWO-55 | Record 11 · F2_tie_0**",
+      "line": 548
+    },
+    {
+      "heading": "**TWO-56 | Record 12 · F3_tie_1**",
+      "line": 554
+    },
+    {
+      "heading": "**TWO-57 | Record 13 · F2_branch_0**",
+      "line": 560
+    },
+    {
+      "heading": "**TWO-58 | Record 14 · A3_switch_0**",
+      "line": 566
+    },
+    {
+      "heading": "**TWO-59 | Record 15 · A3_tie_0**",
+      "line": 572
+    },
+    {
+      "heading": "**TWO-60 | Record 16 · F2_branch_0**",
+      "line": 578
+    },
+    {
+      "heading": "**TWO-61 | Record 17 · F2_branch_1**",
+      "line": 584
+    },
+    {
+      "heading": "**TWO-62 | Record 18 · F2_tie_1**",
+      "line": 590
+    },
+    {
+      "heading": "**TWO-63 | Record 19 · F2_switch_1**",
+      "line": 596
+    },
+    {
+      "heading": "**TWO-64 | Record 20 · F2_switch_0**",
+      "line": 602
+    },
+    {
+      "heading": "**TWO-65 | Record 21 · F2_switch_0**",
+      "line": 608
+    },
+    {
+      "heading": "**TWO-66 | Record 22 · A3_tie_0**",
+      "line": 614
+    },
+    {
+      "heading": "**TWO-67 | Record 23 · A3_tie_1**",
+      "line": 620
+    },
+    {
+      "heading": "**TWO-68 | Record 24 · F2_tie_1**",
+      "line": 626
+    },
+    {
+      "heading": "**TWO-71 | Resident runtime unavailable**",
+      "line": 632
+    },
+    {
+      "heading": "**TWO-11 | Menu path**",
+      "line": 638
+    },
+    {
+      "heading": "**TWO-16 | Early incomplete F read**",
+      "line": 644
+    },
+    {
+      "heading": "**TWO-30 | Coefficient metadata check**",
+      "line": 650
+    },
+    {
+      "heading": "**TWO-70 | Control display parser correction**",
+      "line": 656
+    },
+    {
+      "heading": "## THREE",
+      "line": 663
+    },
+    {
+      "heading": "**THREE-02 | Two reversals across deadlines**",
+      "line": 665
+    },
+    {
+      "heading": "**THREE-04 | Distinct binary margins suffice one order earlier**",
+      "line": 671
+    },
+    {
+      "heading": "**THREE-05 | Identical raw pair laws demand different actions**",
+      "line": 677
+    },
+    {
+      "heading": "**THREE-09 | Hidden quarter for every horizon**",
+      "line": 683
+    },
+    {
+      "heading": "**THREE-10 | Arbitrary switches optimize two objectives**",
+      "line": 689
+    },
+    {
+      "heading": "**THREE-11 | One exceptional fiber**",
+      "line": 695
+    },
+    {
+      "heading": "**THREE-16 | Exact axis-to-phase cost**",
+      "line": 701
+    },
+    {
+      "heading": "**THREE-21 | Feedback on timing**",
+      "line": 707
+    },
+    {
+      "heading": "**THREE-22 | Asymptotic timing loss**",
+      "line": 713
+    },
+    {
+      "heading": "**THREE-23 | Live intervention**",
+      "line": 719
+    },
+    {
+      "heading": "**THREE-25 | Exact conditional transcript alphabet**",
+      "line": 725
+    },
+    {
+      "heading": "**THREE-27 | Optimal cold planning without orientation**",
+      "line": 731
+    },
+    {
+      "heading": "**THREE-29 | Minimum strict adaptive disclosure**",
+      "line": 737
+    },
+    {
+      "heading": "**THREE-32 | Sharp maximum gain and minimum size**",
+      "line": 743
+    },
+    {
+      "heading": "**THREE-36 | Cold playback**",
+      "line": 749
+    },
+    {
+      "heading": "**THREE-38 | Offline package and cold runs**",
+      "line": 755
+    },
+    {
+      "heading": "**THREE-39 | Sharp minimum width**",
+      "line": 761
+    },
+    {
+      "heading": "**THREE-41 | Self-contained notices**",
+      "line": 767
+    },
+    {
+      "heading": "**THREE-43 | Persistent disclosure penalty**",
+      "line": 773
+    },
+    {
+      "heading": "**THREE-45 | Constant half-guess correction explained**",
+      "line": 779
+    },
+    {
+      "heading": "**THREE-46 | Conditioning differs from rebuilding**",
+      "line": 785
+    },
+    {
+      "heading": "**THREE-47 | General b-bit bound**",
+      "line": 791
+    },
+    {
+      "heading": "**THREE-48 | Exact calibration patch**",
+      "line": 797
+    },
+    {
+      "heading": "**THREE-51 | 924-source live timing listener**",
+      "line": 803
+    },
+    {
+      "heading": "**THREE-52 | Autonomous future-only disclosure subscription**",
+      "line": 809
+    },
+    {
+      "heading": "**THREE-53 | Fresh minimum at depth three**",
+      "line": 815
+    },
+    {
+      "heading": "**THREE-54 | Commercial accounting**",
+      "line": 821
+    },
+    {
+      "heading": "**THREE-56 | Four distinct subscriptions**",
+      "line": 827
+    },
+    {
+      "heading": "**THREE-57 | Unexpected paired hit**",
+      "line": 833
+    },
+    {
+      "heading": "**THREE-58 | Relative information dominates a single instrument upgrade with one disclosure**",
+      "line": 839
+    },
+    {
+      "heading": "**THREE-01 | Retargeting phase measurements**",
+      "line": 845
+    },
+    {
+      "heading": "**THREE-03 | Cache expansion**",
+      "line": 851
+    },
+    {
+      "heading": "**THREE-06 | Cold recovery controls**",
+      "line": 857
+    },
+    {
+      "heading": "**THREE-07 | Binary census**",
+      "line": 863
+    },
+    {
+      "heading": "**THREE-12 | Live entropy separation**",
+      "line": 869
+    },
+    {
+      "heading": "**THREE-15 | Historical paired replay**",
+      "line": 875
+    },
+    {
+      "heading": "**THREE-17 | Independent staged recovery**",
+      "line": 881
+    },
+    {
+      "heading": "**THREE-18 | Instrument collision and damage controls**",
+      "line": 887
+    },
+    {
+      "heading": "**THREE-19 | Orbit enumeration**",
+      "line": 893
+    },
+    {
+      "heading": "**THREE-24 | Direct transport benchmark**",
+      "line": 899
+    },
+    {
+      "heading": "**THREE-26 | Online versus deferred**",
+      "line": 905
+    },
+    {
+      "heading": "**THREE-30 | Complete short-source survey**",
+      "line": 911
+    },
+    {
+      "heading": "**THREE-31 | Live orientation transfer**",
+      "line": 917
+    },
+    {
+      "heading": "**THREE-33 | First event reaching bound**",
+      "line": 923
+    },
+    {
+      "heading": "**THREE-35 | Independent phase constructions**",
+      "line": 929
+    },
+    {
+      "heading": "**THREE-40 | Recovery expansion at 1,024 jobs**",
+      "line": 935
+    },
+    {
+      "heading": "**THREE-50 | Independent seed recovery**",
+      "line": 941
+    },
+    {
+      "heading": "**THREE-55 | Final portable handoff**",
+      "line": 947
+    },
+    {
+      "heading": "**THREE-13 | Single loss family**",
+      "line": 953
+    },
+    {
+      "heading": "**THREE-20 | Independent FOUR bulletin**",
+      "line": 959
+    },
+    {
+      "heading": "**THREE-34 | Failed reductions and width question**",
+      "line": 965
+    },
+    {
+      "heading": "**THREE-42 | Damaged notice**",
+      "line": 971
+    },
+    {
+      "heading": "**THREE-44 | Joint effect recovered from FOUR**",
+      "line": 977
+    },
+    {
+      "heading": "**THREE-59 | Integration and chronology**",
+      "line": 983
+    },
+    {
+      "heading": "**THREE-08 | Search limits**",
+      "line": 989
+    },
+    {
+      "heading": "**THREE-14 | Isolated extras**",
+      "line": 995
+    },
+    {
+      "heading": "**THREE-28 | Capacity implementation limit**",
+      "line": 1001
+    },
+    {
+      "heading": "**THREE-37 | Playback corrections**",
+      "line": 1007
+    },
+    {
+      "heading": "**THREE-49 | Alignment code correction**",
+      "line": 1013
+    },
+    {
+      "heading": "## FOUR",
+      "line": 1020
+    },
+    {
+      "heading": "**FOUR-32 | One question per witness**",
+      "line": 1022
+    },
+    {
+      "heading": "**FOUR-31 | Live unattended sidecar**",
+      "line": 1028
+    },
+    {
+      "heading": "**FOUR-26 | Wake after 519 seconds**",
+      "line": 1034
+    },
+    {
+      "heading": "**FOUR-27 | Minimal hidden discovery**",
+      "line": 1040
+    },
+    {
+      "heading": "**FOUR-15 | Growth law for adaptive observation**",
+      "line": 1046
+    },
+    {
+      "heading": "**FOUR-16 | Sharp joint-only gain**",
+      "line": 1052
+    },
+    {
+      "heading": "**FOUR-29 | Exact regeneration notices**",
+      "line": 1058
+    },
+    {
+      "heading": "**FOUR-28 | Portable EventLab**",
+      "line": 1064
+    },
+    {
+      "heading": "**FOUR-24 | Sharp instrument reversal**",
+      "line": 1070
+    },
+    {
+      "heading": "**FOUR-21 | Sharp entropy envelope**",
+      "line": 1076
+    },
+    {
+      "heading": "**FOUR-22 | Excess information**",
+      "line": 1082
+    },
+    {
+      "heading": "**FOUR-04 | Sharp three-reading loss**",
+      "line": 1088
+    },
+    {
+      "heading": "**FOUR-05 | Width minimality and tie exposure**",
+      "line": 1094
+    },
+    {
+      "heading": "**FOUR-09 | Full five-column census**",
+      "line": 1100
+    },
+    {
+      "heading": "**FOUR-10 | Population spectrum**",
+      "line": 1106
+    },
+    {
+      "heading": "**FOUR-11 | Four-peer independent batch**",
+      "line": 1112
+    },
+    {
+      "heading": "**FOUR-12 | Evidence cover**",
+      "line": 1118
+    },
+    {
+      "heading": "**FOUR-17 | Matched instrument surprises**",
+      "line": 1124
+    },
+    {
+      "heading": "**FOUR-01 | Axis equivalence**",
+      "line": 1130
+    },
+    {
+      "heading": "**FOUR-02 | Exact rescue capacity and binary realization**",
+      "line": 1136
+    },
+    {
+      "heading": "**FOUR-33 | Two simultaneous subscriptions**",
+      "line": 1142
+    },
+    {
+      "heading": "**FOUR-25 | Prior matched replay**",
+      "line": 1148
+    },
+    {
+      "heading": "**FOUR-19 | Notification minimum**",
+      "line": 1154
+    },
+    {
+      "heading": "**FOUR-20 | Cost projections**",
+      "line": 1160
+    },
+    {
+      "heading": "**FOUR-18 | Accelerated replay**",
+      "line": 1166
+    },
+    {
+      "heading": "**FOUR-06 | Adaptive-only discoveries**",
+      "line": 1172
+    },
+    {
+      "heading": "**FOUR-07 | Native first-step ordering**",
+      "line": 1178
+    },
+    {
+      "heading": "**FOUR-08 | Negative mass**",
+      "line": 1184
+    },
+    {
+      "heading": "**FOUR-03 | Independent packet check**",
+      "line": 1190
+    },
+    {
+      "heading": "**FOUR-13 | A suppressed instrument change**",
+      "line": 1196
+    },
+    {
+      "heading": "**FOUR-14 | Stale and altered packets**",
+      "line": 1202
+    },
+    {
+      "heading": "**FOUR-23 | Weighted boundary**",
+      "line": 1208
+    },
+    {
+      "heading": "**FOUR-30 | Altered notices**",
+      "line": 1214
+    },
+    {
+      "heading": "**FOUR-34 | Implementation overhead snapshot**",
+      "line": 1220
+    },
+    {
+      "heading": "**FOUR-35 | Menu route correction**",
+      "line": 1226
+    }
+  ],
+  "id": "DRX-000113",
+  "source": "RESULTS_INDEX.md"
+}

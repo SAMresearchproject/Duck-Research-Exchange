@@ -1,0 +1,25 @@
+{
+  "creator": "Sean Brady",
+  "field": "Computation",
+  "files": {
+    "RESULTS_INDEX.json": "3c904eb280ce56fd6abe3dde30ec0f292bc8a2df014e09674e3d6f28fc37fd08",
+    "RESULTS_INDEX.md": "2f3afe145dfdd10b6f01ffe7ef305c0d14b364bf208482160414a027eeb277f9",
+    "SUMMARY.md": "bcf6d5d2d9f3fbc3a7d543c9ba85afe2d3568a0c62d7ea7f22d4f1ab93850c2e",
+    "peers/FOUR/REPORT.md": "a1ef2d0e636ac49334c7534ce7ad558975fbe4b8fe4f68815253e4c6596b5644",
+    "peers/FOUR/RESULTS_INDEX.md": "050fb077c80f38c9b2786b0766016ed55a625ebcdb8c723593269c1d9893452b",
+    "peers/ONE/REPORT.md": "0ed5eaad58d370149c18fb798f9ba299b5155231b9c34e9ed272b1dafba3356c",
+    "peers/ONE/RESULTS_INDEX.md": "51d9be7ddae47c5f63c10f65718b3616340094c36b683eee0fb7e866104b88d6",
+    "peers/THREE/REPORT.md": "467c62e4fb3626e96f527ca93996fc418f898eb88d09e8535a3c16d50f8f417d",
+    "peers/THREE/RESULTS_INDEX.md": "d9bbd18ae72816eaba143e5e567be397f30b6d3235864799d47ed91a28622b65",
+    "peers/TWO/REPORT.md": "8ba71e6b9fd9256d9a1005666d1d5342766d76781d3ae4393f54bc95f2be84c6",
+    "peers/TWO/RESULTS_INDEX.md": "15d060d3f45417808860d82aebd0ad3a22c66663e07d492049aa26e67c5c2313",
+    "target.md": "7024d09a142302fba30d869f935ac034309828ca4cd79d00418997a73a897f88"
+  },
+  "format": 1,
+  "id": "DRX-000112",
+  "license": "CC-BY-4.0",
+  "parents": [
+    "DRX-000111"
+  ],
+  "title": "What can a language model become through SAM?"
+}

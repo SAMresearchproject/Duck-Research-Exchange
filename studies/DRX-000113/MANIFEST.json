@@ -1,0 +1,25 @@
+{
+  "creator": "Sean Brady",
+  "field": "Computation",
+  "files": {
+    "RESULTS_INDEX.json": "c81b83da7972cdaededfae52c8e31412bcb54e1e14225bd8f6c2db61193c4a4c",
+    "RESULTS_INDEX.md": "a2a1000a97dfe52bbe0b136c532687c908ee4a80b8db5c6c216e28ff33fc3be9",
+    "SUMMARY.md": "f81241c505ffe0ed291c8742557b92c59a4d4d775b65a7656f79bbcaae9fd0c2",
+    "peers/FOUR/REPORT.md": "8971fda792391bc9bbb32d1c40fbcbe49bdca9532105fa572365594b015a1771",
+    "peers/FOUR/RESULTS_INDEX.md": "809c6f232115c530b46154e468b3e10858bb690f1a65cc5ced3a87fbbc8f1c9a",
+    "peers/ONE/REPORT.md": "92af58d2a31f521a6e20b18ef813b3d168debe4e50e34dc2257813942245a3a5",
+    "peers/ONE/RESULTS_INDEX.md": "0a01095015d30483a476c4174b9f200e87b0a603475fd5a6e37683f14ffa40cd",
+    "peers/THREE/REPORT.md": "ad0cdd325d83bd62bc3c2c01a0a2f594a2e918ce66fd0e609e67ac02fe23a19c",
+    "peers/THREE/RESULTS_INDEX.md": "db574319529316cca6e7a29a3af6b07785eacc4c0371e4e727a82818898b1f8a",
+    "peers/TWO/REPORT.md": "31481c6d34df6fcc0cd14f958ecdf5e4a907c58ecf4ad8f0956274e9698c1007",
+    "peers/TWO/RESULTS_INDEX.md": "292e9b04df0892ee224e553c0e7eda60e60cfd0b4d6236d475bfec973a4fa92f",
+    "target.md": "c39b3faaabefcedbb570e1746b5c7542ff8ff6bfe377bc3115b7f90be94da6f7"
+  },
+  "format": 1,
+  "id": "DRX-000113",
+  "license": "CC-BY-4.0",
+  "parents": [
+    "DRX-000112"
+  ],
+  "title": "Duck Intelligence and commercial reasoning efficiency"
+}

@@ -1,0 +1,1346 @@
+{
+  "entries": [
+    {
+      "heading": "# DRX-000111 · Can Duck build a local research peer?",
+      "line": 1
+    },
+    {
+      "heading": "## ONE",
+      "line": 3
+    },
+    {
+      "heading": "**ONE-52 | Blind language comparison across three Duck peers**  ",
+      "line": 5
+    },
+    {
+      "heading": "**ONE-05 | Frozen Duck trial**  ",
+      "line": 11
+    },
+    {
+      "heading": "**ONE-19 | Single-call end-to-end comparison**  ",
+      "line": 17
+    },
+    {
+      "heading": "**ONE-29 | Adaptive observation across process boundaries**  ",
+      "line": 23
+    },
+    {
+      "heading": "**ONE-43 | Report and skip contrast**  ",
+      "line": 29
+    },
+    {
+      "heading": "**ONE-42 | Portable archive**  ",
+      "line": 35
+    },
+    {
+      "heading": "**ONE-33 | Combined release**  ",
+      "line": 41
+    },
+    {
+      "heading": "**ONE-53 | Pairwise ceiling for word multisets**  ",
+      "line": 47
+    },
+    {
+      "heading": "**ONE-16 | Seven retained routes suffice in replay**  ",
+      "line": 53
+    },
+    {
+      "heading": "**ONE-10 | Checked trit forecast**  ",
+      "line": 59
+    },
+    {
+      "heading": "**ONE-30 | Ordinary readings suffice**  ",
+      "line": 65
+    },
+    {
+      "heading": "**ONE-31 | An added sensor changes the answer**  ",
+      "line": 71
+    },
+    {
+      "heading": "**ONE-32 | Remaining ambiguity after expansion**  ",
+      "line": 77
+    },
+    {
+      "heading": "**ONE-06 | Tied real parts resolved by imaginary reading**  ",
+      "line": 83
+    },
+    {
+      "heading": "**ONE-07 | Earlier witness retained**  ",
+      "line": 89
+    },
+    {
+      "heading": "**ONE-08 | Real parts suffice**  ",
+      "line": 95
+    },
+    {
+      "heading": "**ONE-09 | Prime shell at 173**  ",
+      "line": 101
+    },
+    {
+      "heading": "**ONE-11 | Unsupported temperature request**  ",
+      "line": 107
+    },
+    {
+      "heading": "**ONE-12 | Finite positivity control**  ",
+      "line": 113
+    },
+    {
+      "heading": "**ONE-14 | Restart and measurement recovery**  ",
+      "line": 119
+    },
+    {
+      "heading": "**ONE-15 | First-option control**  ",
+      "line": 125
+    },
+    {
+      "heading": "**ONE-20 | Menu reversal**  ",
+      "line": 131
+    },
+    {
+      "heading": "**ONE-60 | Blind archive independently replayable**  ",
+      "line": 137
+    },
+    {
+      "heading": "**ONE-02 | Provider phase wiring**  ",
+      "line": 143
+    },
+    {
+      "heading": "**ONE-03 | First real Qwen Duck study and restart**  ",
+      "line": 149
+    },
+    {
+      "heading": "**ONE-04 | Offline instrument controls**  ",
+      "line": 155
+    },
+    {
+      "heading": "**ONE-13 | Rejected additive forecast**  ",
+      "line": 161
+    },
+    {
+      "heading": "**ONE-17 | Integrated regression checks**  ",
+      "line": 167
+    },
+    {
+      "heading": "**ONE-18 | One-call variants frozen**  ",
+      "line": 173
+    },
+    {
+      "heading": "**ONE-21 | Gaussian equality**  ",
+      "line": 179
+    },
+    {
+      "heading": "**ONE-22 | Phase resolves a tie**  ",
+      "line": 185
+    },
+    {
+      "heading": "**ONE-23 | Inclusive prime count**  ",
+      "line": 191
+    },
+    {
+      "heading": "**ONE-24 | Full trit census**  ",
+      "line": 197
+    },
+    {
+      "heading": "**ONE-25 | Shell storage**  ",
+      "line": 203
+    },
+    {
+      "heading": "**ONE-26 | Phase leaves a tie**  ",
+      "line": 209
+    },
+    {
+      "heading": "**ONE-27 | Adaptive simulator protocol**  ",
+      "line": 215
+    },
+    {
+      "heading": "**ONE-28 | Adaptive failure handling**  ",
+      "line": 221
+    },
+    {
+      "heading": "**ONE-34 | Leading modulus preserved**  ",
+      "line": 227
+    },
+    {
+      "heading": "**ONE-35 | Strict prime bound**  ",
+      "line": 233
+    },
+    {
+      "heading": "**ONE-36 | Grouped number**  ",
+      "line": 239
+    },
+    {
+      "heading": "**ONE-37 | Deterministic transition fitting**  ",
+      "line": 245
+    },
+    {
+      "heading": "**ONE-38 | Optional sensor service**  ",
+      "line": 251
+    },
+    {
+      "heading": "**ONE-39 | Unsupported release request**  ",
+      "line": 257
+    },
+    {
+      "heading": "**ONE-40 | Interpreter cache discrepancy**  ",
+      "line": 263
+    },
+    {
+      "heading": "**ONE-54 | Blind routing case 01**  ",
+      "line": 269
+    },
+    {
+      "heading": "**ONE-55 | Blind routing case 02**  ",
+      "line": 275
+    },
+    {
+      "heading": "**ONE-56 | Blind routing case 03**  ",
+      "line": 281
+    },
+    {
+      "heading": "**ONE-57 | Blind routing case 04**  ",
+      "line": 287
+    },
+    {
+      "heading": "**ONE-58 | Blind routing case 05**  ",
+      "line": 293
+    },
+    {
+      "heading": "**ONE-59 | Blind routing case 06**  ",
+      "line": 299
+    },
+    {
+      "heading": "**ONE-61 | Earlier syntax comparator succeeds on announced wording**  ",
+      "line": 305
+    },
+    {
+      "heading": "**ONE-62 | Input binding failures and correction**  ",
+      "line": 311
+    },
+    {
+      "heading": "**ONE-64 | All local study costs**  ",
+      "line": 317
+    },
+    {
+      "heading": "**ONE-01 | Execution allowance**  ",
+      "line": 323
+    },
+    {
+      "heading": "**ONE-44 | Phrasing case 01**  ",
+      "line": 329
+    },
+    {
+      "heading": "**ONE-45 | Phrasing case 02**  ",
+      "line": 335
+    },
+    {
+      "heading": "**ONE-46 | Phrasing case 03**  ",
+      "line": 341
+    },
+    {
+      "heading": "**ONE-47 | Phrasing case 04**  ",
+      "line": 347
+    },
+    {
+      "heading": "**ONE-48 | Phrasing case 05**  ",
+      "line": 353
+    },
+    {
+      "heading": "**ONE-49 | Phrasing case 06**  ",
+      "line": 359
+    },
+    {
+      "heading": "**ONE-50 | Phrasing case 07**  ",
+      "line": 365
+    },
+    {
+      "heading": "**ONE-51 | Phrasing case 08**  ",
+      "line": 371
+    },
+    {
+      "heading": "**ONE-63 | Residual uncertainty**  ",
+      "line": 377
+    },
+    {
+      "heading": "**ONE-66 | Instrument input rejection**  ",
+      "line": 383
+    },
+    {
+      "heading": "**ONE-67 | Request binding**  ",
+      "line": 389
+    },
+    {
+      "heading": "**ONE-68 | Corrupted bytes retained**  ",
+      "line": 395
+    },
+    {
+      "heading": "**ONE-69 | Stored object path controls**  ",
+      "line": 401
+    },
+    {
+      "heading": "**ONE-70 | Gaussian field controls**  ",
+      "line": 407
+    },
+    {
+      "heading": "**ONE-71 | Prime sieve limit**  ",
+      "line": 413
+    },
+    {
+      "heading": "**ONE-72 | DI register recovery**  ",
+      "line": 419
+    },
+    {
+      "heading": "**ONE-73 | Wheel length limits**  ",
+      "line": 425
+    },
+    {
+      "heading": "**ONE-74 | Signed records control**  ",
+      "line": 431
+    },
+    {
+      "heading": "**ONE-75 | Altered decision state**  ",
+      "line": 437
+    },
+    {
+      "heading": "**ONE-76 | Restored decision trajectory**  ",
+      "line": 443
+    },
+    {
+      "heading": "**ONE-77 | Scripted invalid choice**  ",
+      "line": 449
+    },
+    {
+      "heading": "**ONE-78 | Prompt delimiter control**  ",
+      "line": 455
+    },
+    {
+      "heading": "**ONE-79 | Malformed grammar control**  ",
+      "line": 461
+    },
+    {
+      "heading": "**ONE-80 | Premature extra action**  ",
+      "line": 467
+    },
+    {
+      "heading": "**ONE-81 | Fractional input control**  ",
+      "line": 473
+    },
+    {
+      "heading": "**ONE-82 | Scripted forecast repair**  ",
+      "line": 479
+    },
+    {
+      "heading": "**ONE-83 | Scripted Gaussian equality**  ",
+      "line": 485
+    },
+    {
+      "heading": "**ONE-84 | Sensor service guards**  ",
+      "line": 491
+    },
+    {
+      "heading": "**ONE-85 | Ambiguity and malformed numeral handling**  ",
+      "line": 497
+    },
+    {
+      "heading": "**ONE-86 | Lexical comparator agreement**  ",
+      "line": 503
+    },
+    {
+      "heading": "**ONE-41 | Receipt enumeration correction**  ",
+      "line": 509
+    },
+    {
+      "heading": "**ONE-65 | Index reconciliation**  ",
+      "line": 515
+    },
+    {
+      "heading": "**ONE-87 | Control package and source handoffs**  ",
+      "line": 521
+    },
+    {
+      "heading": "## TWO",
+      "line": 528
+    },
+    {
+      "heading": "**TWO-106 | One bit retained in the ordered choice**",
+      "line": 530
+    },
+    {
+      "heading": "**TWO-107 | Six calls are necessary and sufficient under the stated restriction**",
+      "line": 536
+    },
+    {
+      "heading": "**TWO-108 | All query schedules**",
+      "line": 542
+    },
+    {
+      "heading": "**TWO-105 | Conditional target information, blind**",
+      "line": 548
+    },
+    {
+      "heading": "**TWO-84 | Word-multiset ceiling and separation**",
+      "line": 554
+    },
+    {
+      "heading": "**TWO-95 | A switched verdict can switch the chosen measurement**",
+      "line": 560
+    },
+    {
+      "heading": "**TWO-18 | Counterbalanced routing and follow-ups**",
+      "line": 566
+    },
+    {
+      "heading": "**TWO-60 | Frozen no-inference Duck control**",
+      "line": 572
+    },
+    {
+      "heading": "**TWO-48 | Zero-inference supplementary comparison**",
+      "line": 578
+    },
+    {
+      "heading": "**TWO-101 | Local invocation ledger**",
+      "line": 584
+    },
+    {
+      "heading": "**TWO-85 | Word contrast archive extraction**",
+      "line": 590
+    },
+    {
+      "heading": "**TWO-12 | Follow-up label concentration**",
+      "line": 596
+    },
+    {
+      "heading": "**TWO-104 | Conditional target information, skip**",
+      "line": 602
+    },
+    {
+      "heading": "**TWO-103 | Conditional target information, focus**",
+      "line": 608
+    },
+    {
+      "heading": "**TWO-110 | Full Duck syntax follow-up to TWO-86**",
+      "line": 614
+    },
+    {
+      "heading": "**TWO-86 | Post hoc syntactic comparison from FOUR**",
+      "line": 620
+    },
+    {
+      "heading": "**TWO-01 | Single-letter local inference**",
+      "line": 626
+    },
+    {
+      "heading": "**TWO-04 | dev0 development — For Gaussian integer a=0, b=1, compare powers m=5 and n=7. Begin with squared norm. Seek a reading separating them.**",
+      "line": 632
+    },
+    {
+      "heading": "**TWO-05 | dev1 development — Predict the next trit wheel census after length n=4 and check it.**",
+      "line": 638
+    },
+    {
+      "heading": "**TWO-06 | dev2 development — How many bits in the shell prime product at n=13?**",
+      "line": 644
+    },
+    {
+      "heading": "**TWO-07 | rev0 development — For Gaussian integer a=0, b=1, compare powers m=5 and n=7. Begin with squared norm. Seek a reading separating them.**",
+      "line": 650
+    },
+    {
+      "heading": "**TWO-08 | rev1 development — Predict the next trit wheel census after length n=4 and check it.**",
+      "line": 656
+    },
+    {
+      "heading": "**TWO-09 | rev2 development — For Gaussian a=2 b=1 m=2 n=4, seek a distinguishing reading for powers beginning with norm.**",
+      "line": 662
+    },
+    {
+      "heading": "**TWO-10 | rev3 development — Will a finite scan of 200 sites alone establish a maximum for every positive integer?**",
+      "line": 668
+    },
+    {
+      "heading": "**TWO-11 | rev4 development — Compute the capital city of France.**",
+      "line": 674
+    },
+    {
+      "heading": "**TWO-13 | Paused and recovered**",
+      "line": 680
+    },
+    {
+      "heading": "**TWO-14 | Scripted branch controls**",
+      "line": 686
+    },
+    {
+      "heading": "**TWO-15 | Invalid state and object controls**",
+      "line": 692
+    },
+    {
+      "heading": "**TWO-17 | Frozen module custody**",
+      "line": 698
+    },
+    {
+      "heading": "**TWO-19 | Gaussian route invariant**",
+      "line": 704
+    },
+    {
+      "heading": "**TWO-20 | Tied norms followed first line 5/5**",
+      "line": 710
+    },
+    {
+      "heading": "**TWO-21 | Tied real parts led to imag in every layout**",
+      "line": 716
+    },
+    {
+      "heading": "**TWO-22 | Forecast route invariant**",
+      "line": 722
+    },
+    {
+      "heading": "**TWO-23 | Initial rule chose A 7/7**",
+      "line": 728
+    },
+    {
+      "heading": "**TWO-24 | Revised rule chose first line 5/5**",
+      "line": 734
+    },
+    {
+      "heading": "**TWO-25 | Gaussian route missed under four letter rotations**",
+      "line": 740
+    },
+    {
+      "heading": "**TWO-26 | Unequal norm triggered three redundant requests**",
+      "line": 746
+    },
+    {
+      "heading": "**TWO-27 | Finite observation missed on two description rotations**",
+      "line": 752
+    },
+    {
+      "heading": "**TWO-28 | Unsupported route invariant**",
+      "line": 758
+    },
+    {
+      "heading": "**TWO-29 | Lexical primary 01**",
+      "line": 764
+    },
+    {
+      "heading": "**TWO-30 | Lexical primary 02**",
+      "line": 770
+    },
+    {
+      "heading": "**TWO-31 | Lexical primary 03**",
+      "line": 776
+    },
+    {
+      "heading": "**TWO-32 | Lexical primary 04**",
+      "line": 782
+    },
+    {
+      "heading": "**TWO-33 | Lexical primary 05**",
+      "line": 788
+    },
+    {
+      "heading": "**TWO-34 | Lexical primary 06**",
+      "line": 794
+    },
+    {
+      "heading": "**TWO-35 | Lexical retro 01**",
+      "line": 800
+    },
+    {
+      "heading": "**TWO-36 | Lexical retro 02**",
+      "line": 806
+    },
+    {
+      "heading": "**TWO-37 | Lexical retro 03**",
+      "line": 812
+    },
+    {
+      "heading": "**TWO-38 | Lexical retro 04**",
+      "line": 818
+    },
+    {
+      "heading": "**TWO-39 | Lexical retro 05**",
+      "line": 824
+    },
+    {
+      "heading": "**TWO-40 | Lexical retro 06**",
+      "line": 830
+    },
+    {
+      "heading": "**TWO-41 | Lexical retro 07**",
+      "line": 836
+    },
+    {
+      "heading": "**TWO-42 | Observation [2, 4]**",
+      "line": 842
+    },
+    {
+      "heading": "**TWO-43 | Observation [2, 4, 6]**",
+      "line": 848
+    },
+    {
+      "heading": "**TWO-44 | Observation [2, 4, 8]**",
+      "line": 854
+    },
+    {
+      "heading": "**TWO-45 | Observation [2, 4, 16]**",
+      "line": 860
+    },
+    {
+      "heading": "**TWO-46 | One observation resolves a three-rule family**",
+      "line": 866
+    },
+    {
+      "heading": "**TWO-47 | Interface intervention and computation costs**",
+      "line": 872
+    },
+    {
+      "heading": "**TWO-49 | Language 01 pair ordered inputs**",
+      "line": 878
+    },
+    {
+      "heading": "**TWO-50 | Language 02 modulus moved to front, wrong argument tuple**",
+      "line": 884
+    },
+    {
+      "heading": "**TWO-51 | Language 03 inclusive prime bound**",
+      "line": 890
+    },
+    {
+      "heading": "**TWO-52 | Language 04 strict bound treated as inclusive**",
+      "line": 896
+    },
+    {
+      "heading": "**TWO-53 | Language 05 thousands separator rejected**",
+      "line": 902
+    },
+    {
+      "heading": "**TWO-54 | Language 06 plain integer accepted**",
+      "line": 908
+    },
+    {
+      "heading": "**TWO-55 | Language 07 trit occupancy**",
+      "line": 914
+    },
+    {
+      "heading": "**TWO-56 | Language 08 missing trit length rejected**",
+      "line": 920
+    },
+    {
+      "heading": "**TWO-57 | Learned lexical cutoff replay**",
+      "line": 926
+    },
+    {
+      "heading": "**TWO-58 | Unused cascade branch**",
+      "line": 932
+    },
+    {
+      "heading": "**TWO-59 | Restart without any model**",
+      "line": 938
+    },
+    {
+      "heading": "**TWO-61 | Blinded 01 pair**",
+      "line": 944
+    },
+    {
+      "heading": "**TWO-62 | Blinded 02 prime_count**",
+      "line": 950
+    },
+    {
+      "heading": "**TWO-63 | Blinded 03 pair**",
+      "line": 956
+    },
+    {
+      "heading": "**TWO-64 | Blinded 04 prime_count**",
+      "line": 962
+    },
+    {
+      "heading": "**TWO-65 | Blinded 05 pair**",
+      "line": 968
+    },
+    {
+      "heading": "**TWO-66 | Blinded 06 prime_count**",
+      "line": 974
+    },
+    {
+      "heading": "**TWO-67 | Patched retest of TWO-49 01 pair**",
+      "line": 980
+    },
+    {
+      "heading": "**TWO-68 | Patched retest of TWO-50 02 pair**",
+      "line": 986
+    },
+    {
+      "heading": "**TWO-69 | Patched retest of TWO-51 03 prime_count**",
+      "line": 992
+    },
+    {
+      "heading": "**TWO-70 | Patched retest of TWO-52 04 prime_count**",
+      "line": 998
+    },
+    {
+      "heading": "**TWO-71 | Patched retest of TWO-53 05 prime_count**",
+      "line": 1004
+    },
+    {
+      "heading": "**TWO-72 | Patched retest of TWO-54 06 prime_count**",
+      "line": 1010
+    },
+    {
+      "heading": "**TWO-73 | Patched retest of TWO-55 07 census**",
+      "line": 1016
+    },
+    {
+      "heading": "**TWO-74 | Patched retest of TWO-56 08 census**",
+      "line": 1022
+    },
+    {
+      "heading": "**TWO-75 | Control archive extraction**",
+      "line": 1028
+    },
+    {
+      "heading": "**TWO-76 | Focus 01 requests census**",
+      "line": 1034
+    },
+    {
+      "heading": "**TWO-77 | Focus 02 requests shell**",
+      "line": 1040
+    },
+    {
+      "heading": "**TWO-78 | Focus 03 requests shell**",
+      "line": 1046
+    },
+    {
+      "heading": "**TWO-79 | Focus 04 requests census**",
+      "line": 1052
+    },
+    {
+      "heading": "**TWO-80 | Focus 05 requests shell**",
+      "line": 1058
+    },
+    {
+      "heading": "**TWO-81 | Focus 06 requests prime_count**",
+      "line": 1064
+    },
+    {
+      "heading": "**TWO-82 | Focus 07 requests prime_count**",
+      "line": 1070
+    },
+    {
+      "heading": "**TWO-83 | Focus 08 requests shell**",
+      "line": 1076
+    },
+    {
+      "heading": "**TWO-87 | Evidence pair 0**",
+      "line": 1082
+    },
+    {
+      "heading": "**TWO-88 | Evidence pair 1**",
+      "line": 1088
+    },
+    {
+      "heading": "**TWO-89 | Evidence pair 2**",
+      "line": 1094
+    },
+    {
+      "heading": "**TWO-90 | Evidence pair 3**",
+      "line": 1100
+    },
+    {
+      "heading": "**TWO-91 | Evidence pair 4**",
+      "line": 1106
+    },
+    {
+      "heading": "**TWO-92 | Evidence pair 5**",
+      "line": 1112
+    },
+    {
+      "heading": "**TWO-93 | Evidence pair 6**",
+      "line": 1118
+    },
+    {
+      "heading": "**TWO-94 | Evidence pair 7**",
+      "line": 1124
+    },
+    {
+      "heading": "**TWO-96 | Post hoc layout agreement coordinate**",
+      "line": 1130
+    },
+    {
+      "heading": "**TWO-97 | Post hoc layout agreement routes**",
+      "line": 1136
+    },
+    {
+      "heading": "**TWO-98 | Post hoc layout agreement followups**",
+      "line": 1142
+    },
+    {
+      "heading": "**TWO-99 | Post hoc layout agreement letters**",
+      "line": 1148
+    },
+    {
+      "heading": "**TWO-100 | Post hoc layout agreement symbols**",
+      "line": 1154
+    },
+    {
+      "heading": "**TWO-102 | Diagnostic archive**",
+      "line": 1160
+    },
+    {
+      "heading": "**TWO-109 | Offline information package**",
+      "line": 1166
+    },
+    {
+      "heading": "**TWO-02 | Memory measurements**",
+      "line": 1172
+    },
+    {
+      "heading": "**TWO-16 | Invalid input controls**",
+      "line": 1178
+    },
+    {
+      "heading": "**TWO-03 | Menu path**",
+      "line": 1184
+    },
+    {
+      "heading": "## THREE",
+      "line": 1191
+    },
+    {
+      "heading": "**THREE-25 | Local inference on opposite intentions**  ",
+      "line": 1193
+    },
+    {
+      "heading": "**THREE-21.01 | Adaptive Duck 01**  ",
+      "line": 1199
+    },
+    {
+      "heading": "**THREE-21.02 | Adaptive Duck 02**  ",
+      "line": 1205
+    },
+    {
+      "heading": "**THREE-21.03 | Adaptive Duck 03**  ",
+      "line": 1211
+    },
+    {
+      "heading": "**THREE-16 | Additional sensor and sharp boundary**  ",
+      "line": 1217
+    },
+    {
+      "heading": "**THREE-15 | Complete ambiguous circle criterion**  ",
+      "line": 1223
+    },
+    {
+      "heading": "**THREE-12 | Qwen first-option equivalence**  ",
+      "line": 1229
+    },
+    {
+      "heading": "**THREE-09 | Exact cost of directional adaptation**  ",
+      "line": 1235
+    },
+    {
+      "heading": "**THREE-08.1 | Fresh trial 01**  ",
+      "line": 1241
+    },
+    {
+      "heading": "**THREE-08.2 | Fresh trial 02**  ",
+      "line": 1247
+    },
+    {
+      "heading": "**THREE-08.3 | Fresh trial 03**  ",
+      "line": 1253
+    },
+    {
+      "heading": "**THREE-08.4 | Fresh trial 04**  ",
+      "line": 1259
+    },
+    {
+      "heading": "**THREE-08.5 | Fresh trial 05**  ",
+      "line": 1265
+    },
+    {
+      "heading": "**THREE-08.6 | Fresh trial 06**  ",
+      "line": 1271
+    },
+    {
+      "heading": "**THREE-08.7 | Fresh trial 07**  ",
+      "line": 1277
+    },
+    {
+      "heading": "**THREE-19 | Exhaustive sequential recovery**  ",
+      "line": 1283
+    },
+    {
+      "heading": "**THREE-14 | Greedy counterexample**  ",
+      "line": 1289
+    },
+    {
+      "heading": "**THREE-01 | Recovery across processes**  ",
+      "line": 1295
+    },
+    {
+      "heading": "**THREE-06 | Complete Gaussian ambiguity classification**  ",
+      "line": 1301
+    },
+    {
+      "heading": "**THREE-23 | Portable offline study kit**  ",
+      "line": 1307
+    },
+    {
+      "heading": "**THREE-24.01 | Blind focus 01**  ",
+      "line": 1313
+    },
+    {
+      "heading": "**THREE-24.02 | Blind focus 02**  ",
+      "line": 1319
+    },
+    {
+      "heading": "**THREE-24.03 | Blind focus 03**  ",
+      "line": 1325
+    },
+    {
+      "heading": "**THREE-24.04 | Blind focus 04**  ",
+      "line": 1331
+    },
+    {
+      "heading": "**THREE-24.05 | Blind focus 05**  ",
+      "line": 1337
+    },
+    {
+      "heading": "**THREE-24.06 | Blind focus 06**  ",
+      "line": 1343
+    },
+    {
+      "heading": "**THREE-17 | Minimal fixed linear modulus**  ",
+      "line": 1349
+    },
+    {
+      "heading": "**THREE-22.01 | Blinded binding 01**  ",
+      "line": 1355
+    },
+    {
+      "heading": "**THREE-22.02 | Blinded binding 02**  ",
+      "line": 1361
+    },
+    {
+      "heading": "**THREE-22.03 | Blinded binding 03**  ",
+      "line": 1367
+    },
+    {
+      "heading": "**THREE-22.04 | Blinded binding 04**  ",
+      "line": 1373
+    },
+    {
+      "heading": "**THREE-22.05 | Blinded binding 05**  ",
+      "line": 1379
+    },
+    {
+      "heading": "**THREE-22.06 | Blinded binding 06**  ",
+      "line": 1385
+    },
+    {
+      "heading": "**THREE-11.first0 | Policy first0**  ",
+      "line": 1391
+    },
+    {
+      "heading": "**THREE-11.first1 | Policy first1**  ",
+      "line": 1397
+    },
+    {
+      "heading": "**THREE-11.greedy0 | Policy greedy0**  ",
+      "line": 1403
+    },
+    {
+      "heading": "**THREE-11.greedy1 | Policy greedy1**  ",
+      "line": 1409
+    },
+    {
+      "heading": "**THREE-11.live0 | Policy live0**  ",
+      "line": 1415
+    },
+    {
+      "heading": "**THREE-11.live1 | Policy live1**  ",
+      "line": 1421
+    },
+    {
+      "heading": "**THREE-18.1 | Sequential recovery [7, 1]**  ",
+      "line": 1427
+    },
+    {
+      "heading": "**THREE-18.2 | Sequential recovery [-7, 1]**  ",
+      "line": 1433
+    },
+    {
+      "heading": "**THREE-18.3 | Sequential recovery [6, 0]**  ",
+      "line": 1439
+    },
+    {
+      "heading": "**THREE-18.4 | Sequential recovery [-6, 0]**  ",
+      "line": 1445
+    },
+    {
+      "heading": "**THREE-18.5 | Sequential recovery [-18, 6]**  ",
+      "line": 1451
+    },
+    {
+      "heading": "**THREE-07 | Deterministic probe counts**  ",
+      "line": 1457
+    },
+    {
+      "heading": "**THREE-13 | Transfer of greedy and fixed policies**  ",
+      "line": 1463
+    },
+    {
+      "heading": "**THREE-02.5 | shell 256**  ",
+      "line": 1469
+    },
+    {
+      "heading": "**THREE-02.6 | shell 512**  ",
+      "line": 1475
+    },
+    {
+      "heading": "**THREE-02.7 | census 10**  ",
+      "line": 1481
+    },
+    {
+      "heading": "**THREE-02.8 | prime_count 1000000**  ",
+      "line": 1487
+    },
+    {
+      "heading": "**THREE-03 | Coordinate discrimination**  ",
+      "line": 1493
+    },
+    {
+      "heading": "**THREE-05.bad_inputs | bad_inputs**  ",
+      "line": 1499
+    },
+    {
+      "heading": "**THREE-05.corruption | corruption**  ",
+      "line": 1505
+    },
+    {
+      "heading": "**THREE-05.gaussian | gaussian**  ",
+      "line": 1511
+    },
+    {
+      "heading": "**THREE-05.scope | scope**  ",
+      "line": 1517
+    },
+    {
+      "heading": "**THREE-20.1 | Cross-arm study 1**  ",
+      "line": 1523
+    },
+    {
+      "heading": "**THREE-20.2 | Cross-arm study 2**  ",
+      "line": 1529
+    },
+    {
+      "heading": "**THREE-20.3 | Cross-arm study 3**  ",
+      "line": 1535
+    },
+    {
+      "heading": "**THREE-20.4 | Cross-arm study 4**  ",
+      "line": 1541
+    },
+    {
+      "heading": "**THREE-20.5 | Cross-arm study 5**  ",
+      "line": 1547
+    },
+    {
+      "heading": "**THREE-20.6 | Cross-arm study 6**  ",
+      "line": 1553
+    },
+    {
+      "heading": "**THREE-18.6 | Invalid input {'value': True}**  ",
+      "line": 1559
+    },
+    {
+      "heading": "**THREE-18.7 | Invalid input {'value': 100}**  ",
+      "line": 1565
+    },
+    {
+      "heading": "**THREE-18.8 | Invalid input {'expand': True}**  ",
+      "line": 1571
+    },
+    {
+      "heading": "**THREE-10 | Alternative sensor menus**  ",
+      "line": 1577
+    },
+    {
+      "heading": "**THREE-02.1 | shell 13**  ",
+      "line": 1583
+    },
+    {
+      "heading": "**THREE-02.2 | shell 32**  ",
+      "line": 1589
+    },
+    {
+      "heading": "**THREE-02.3 | shell 64**  ",
+      "line": 1595
+    },
+    {
+      "heading": "**THREE-02.4 | shell 128**  ",
+      "line": 1601
+    },
+    {
+      "heading": "**THREE-04 | Scope and phase development examples**  ",
+      "line": 1607
+    },
+    {
+      "heading": "**THREE-26 | Recovery boundary and archive checks**  ",
+      "line": 1613
+    },
+    {
+      "heading": "## FOUR",
+      "line": 1620
+    },
+    {
+      "heading": "**FOUR-05 | Seven held-out outcomes**",
+      "line": 1622
+    },
+    {
+      "heading": "**FOUR-06 | Imaginary witness after two ties**",
+      "line": 1628
+    },
+    {
+      "heading": "**FOUR-10 | Revised forecast checked on new length**",
+      "line": 1634
+    },
+    {
+      "heading": "**FOUR-16 | Actual one-call replication**",
+      "line": 1640
+    },
+    {
+      "heading": "**FOUR-23 | Correct routing still left three input failures**",
+      "line": 1646
+    },
+    {
+      "heading": "**FOUR-25 | Modulus-first permutation**",
+      "line": 1652
+    },
+    {
+      "heading": "**FOUR-27 | Strict endpoint**",
+      "line": 1658
+    },
+    {
+      "heading": "**FOUR-32 | Bounded English parser and replay**",
+      "line": 1664
+    },
+    {
+      "heading": "**FOUR-33 | Fresh test of input repair**",
+      "line": 1670
+    },
+    {
+      "heading": "**FOUR-40 | Portable bundle**",
+      "line": 1676
+    },
+    {
+      "heading": "**FOUR-41 | Integer circle observation classes**",
+      "line": 1682
+    },
+    {
+      "heading": "**FOUR-44 | Residual antipodes**",
+      "line": 1688
+    },
+    {
+      "heading": "**FOUR-47 | Clause selection with “instead of”**",
+      "line": 1694
+    },
+    {
+      "heading": "**FOUR-48 | Clause selection with “skip”**",
+      "line": 1700
+    },
+    {
+      "heading": "**FOUR-50 | Blind contrasts reverse the earlier advantage of the clause rule**",
+      "line": 1706
+    },
+    {
+      "heading": "**FOUR-51 | Selective replay**",
+      "line": 1712
+    },
+    {
+      "heading": "**FOUR-52 | Restricted schedule connection**",
+      "line": 1718
+    },
+    {
+      "heading": "**FOUR-53 | False positive from additional exclusion**",
+      "line": 1724
+    },
+    {
+      "heading": "**FOUR-54 | Guarded hybrid demonstration**",
+      "line": 1730
+    },
+    {
+      "heading": "**FOUR-60 | Portable selective launcher**",
+      "line": 1736
+    },
+    {
+      "heading": "**FOUR-02 | Fresh evaluation commitment**",
+      "line": 1742
+    },
+    {
+      "heading": "**FOUR-07 | Norm witness and rejected extra request**",
+      "line": 1748
+    },
+    {
+      "heading": "**FOUR-08 | Real witness after norm tie**",
+      "line": 1754
+    },
+    {
+      "heading": "**FOUR-09 | Prime shell headroom**",
+      "line": 1760
+    },
+    {
+      "heading": "**FOUR-11 | Unavailable observation**",
+      "line": 1766
+    },
+    {
+      "heading": "**FOUR-12 | Insufficient finite sample**",
+      "line": 1772
+    },
+    {
+      "heading": "**FOUR-13 | Observed label pattern**",
+      "line": 1778
+    },
+    {
+      "heading": "**FOUR-24 | Signed pair in expected order**",
+      "line": 1784
+    },
+    {
+      "heading": "**FOUR-26 | Inclusive endpoint**",
+      "line": 1790
+    },
+    {
+      "heading": "**FOUR-28 | Grouped thousands**",
+      "line": 1796
+    },
+    {
+      "heading": "**FOUR-29 | Ungrouped thousands**",
+      "line": 1802
+    },
+    {
+      "heading": "**FOUR-30 | Unlabelled word length**",
+      "line": 1808
+    },
+    {
+      "heading": "**FOUR-31 | Missing word length**",
+      "line": 1814
+    },
+    {
+      "heading": "**FOUR-34 | Leading modulus**",
+      "line": 1820
+    },
+    {
+      "heading": "**FOUR-35 | Strict grouped bound**",
+      "line": 1826
+    },
+    {
+      "heading": "**FOUR-36 | Trailing modulus**",
+      "line": 1832
+    },
+    {
+      "heading": "**FOUR-37 | Inclusive grouped bound**",
+      "line": 1838
+    },
+    {
+      "heading": "**FOUR-38 | Phase only**",
+      "line": 1844
+    },
+    {
+      "heading": "**FOUR-39 | Omitted prime bound**",
+      "line": 1850
+    },
+    {
+      "heading": "**FOUR-42 | Original sensors sufficient**",
+      "line": 1856
+    },
+    {
+      "heading": "**FOUR-43 | Expansion after a four-way tie**",
+      "line": 1862
+    },
+    {
+      "heading": "**FOUR-46 | Word-multiset ceiling**",
+      "line": 1868
+    },
+    {
+      "heading": "**FOUR-49 | Portable clause controller**",
+      "line": 1874
+    },
+    {
+      "heading": "**FOUR-55 | Affirmative first**",
+      "line": 1880
+    },
+    {
+      "heading": "**FOUR-56 | Exclusion first**",
+      "line": 1886
+    },
+    {
+      "heading": "**FOUR-57 | No exclusion marker**",
+      "line": 1892
+    },
+    {
+      "heading": "**FOUR-58 | Failed control repaired**",
+      "line": 1898
+    },
+    {
+      "heading": "**FOUR-62 | Local inference ledger**",
+      "line": 1904
+    },
+    {
+      "heading": "**FOUR-04 | Session usage replacement**",
+      "line": 1910
+    },
+    {
+      "heading": "**FOUR-14 | Restart and accounting audit**",
+      "line": 1916
+    },
+    {
+      "heading": "**FOUR-15 | Supplementary commitment**",
+      "line": 1922
+    },
+    {
+      "heading": "**FOUR-17 | Equal powers**",
+      "line": 1928
+    },
+    {
+      "heading": "**FOUR-18 | Phase distinguishes**",
+      "line": 1934
+    },
+    {
+      "heading": "**FOUR-19 | Inclusive count**",
+      "line": 1940
+    },
+    {
+      "heading": "**FOUR-20 | Full census**",
+      "line": 1946
+    },
+    {
+      "heading": "**FOUR-21 | Shell storage**",
+      "line": 1952
+    },
+    {
+      "heading": "**FOUR-22 | Phase still ties**",
+      "line": 1958
+    },
+    {
+      "heading": "**FOUR-61 | Unseen nested language**",
+      "line": 1964
+    },
+    {
+      "heading": "**FOUR-01 | Capability menu recovery**",
+      "line": 1970
+    },
+    {
+      "heading": "**FOUR-03 | Superseded usage interpretation**",
+      "line": 1976
+    },
+    {
+      "heading": "**FOUR-45 | Reproducibility and next test**",
+      "line": 1982
+    },
+    {
+      "heading": "**FOUR-59 | Superseded archive filter**",
+      "line": 1988
+    }
+  ],
+  "id": "DRX-000111",
+  "source": "RESULTS_INDEX.md"
+}

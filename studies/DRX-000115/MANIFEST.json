@@ -1,0 +1,23 @@
+{
+  "creator": "Sean Brady",
+  "field": "Mathematics",
+  "files": {
+    "RESULTS_INDEX.json": "f6c4a874a8a83cc344127dad85d38ade98dc40458dab1e74af72aa545cc6ea21",
+    "RESULTS_INDEX.md": "3ad0a3f2933cd4c2a86050ced83e00e5faead9561f81b8a3c0cebee063bab3fc",
+    "SUMMARY.md": "b7b635ffadb1b7d109b00c94b7ff9760290348f6120cff9db13ac5cd8314b30e",
+    "peers/FOUR/REPORT.md": "c56212d4b9ca8c16de71dc68a88fd451688e70cefd848f7c26ea41db2200f70f",
+    "peers/FOUR/RESULTS_INDEX.md": "332170b1ff9e60c1f0c3a9571e872ba2f122cbd2af6be12059d58f7528abcd4a",
+    "peers/ONE/REPORT.md": "0ae2fc2b93c408ee1dd3d62abc79fa3d9b98e73c6317a4d78558e50e45a34ccd",
+    "peers/ONE/RESULTS_INDEX.md": "c92805ac1c7d2c05762ddd747ed8718c4345ee22f160dfc0d9ae74fdb45e5eee",
+    "peers/THREE/REPORT.md": "6b757bb61f043ab485c235ec0d29e35d99be63b28809e601fb9cc5d20889b8b9",
+    "peers/THREE/RESULTS_INDEX.md": "60efa0eb41087500dafd9fed4195b408e4da9ad9e0d5432dbcbd45abde9cff02",
+    "peers/TWO/REPORT.md": "7d22814df78b5fe0b5647b5b333937afb39606c33ededeb10db586fdf779eccd",
+    "peers/TWO/RESULTS_INDEX.md": "4a45718171a947ed2994c9154f8158649ef247e13dd75260914a7a7abd881b47",
+    "target.md": "77eb89ad4a1ff7fa89a7773a05d674b5d3ef571ba418e3abc92fe2dfb4c7f4cd"
+  },
+  "format": 1,
+  "id": "DRX-000115",
+  "license": "CC-BY-4.0",
+  "parents": [],
+  "title": "What else can arithmetic do? Exploring SAMcalc"
+}

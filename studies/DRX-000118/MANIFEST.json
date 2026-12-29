@@ -1,0 +1,23 @@
+{
+  "creator": "Sean Brady",
+  "field": "Mathematics",
+  "files": {
+    "RESULTS_INDEX.json": "30564bb250a4b56270608bdd4e7b0f4ff2526e5c64b2f333f2b2d88636579adb",
+    "RESULTS_INDEX.md": "8336c0caafb005659e94dd20f1f1b76a90ea723f609d62437ab8d5828e26ffd3",
+    "SUMMARY.md": "7f1c04943b8ba9bbb7a3aa0ba16b30698411d2406d94405ec103901072cb46e1",
+    "peers/FOUR/REPORT.md": "09b2fca92660a0ac403839b905044193a93f9f4a1c3c27c05a4809228dc5c6b4",
+    "peers/FOUR/RESULTS_INDEX.md": "fb9d49f052e19cd73240cf98f8363e641c4a1f26ab9d2b7990ed24fa60f9533f",
+    "peers/ONE/REPORT.md": "729401313126953fb554f9e5dd736da9a171d4f6c86ff0f3b4638e117fbf72f0",
+    "peers/ONE/RESULTS_INDEX.md": "f057fa85f41144c6998156c1c1e82df86521f617f397a352a4bed7ece5bf4ce5",
+    "peers/THREE/REPORT.md": "e89bb62fb67d5da6ae1079c1c8f83f498da434274c262608781ab41fa58a9633",
+    "peers/THREE/RESULTS_INDEX.md": "dd81521cc2c3342171aa260ada0a21948ea7b44900c5b22c863eb4af134a457d",
+    "peers/TWO/REPORT.md": "a56f0729d034e1052a1773c6a25798a1637910a7c1baebb81ce915daf319304b",
+    "peers/TWO/RESULTS_INDEX.md": "7e1673b1225c89af935909fc5b41b01807b271df21d32005816a52a1c4231f23",
+    "target.md": "3369dada94e1eecb5c088efb17e2fa8a42a9378eec4196a88bfd7080237ef45e"
+  },
+  "format": 1,
+  "id": "DRX-000118",
+  "license": "CC-BY-4.0",
+  "parents": [],
+  "title": "The Riemann hypothesis and the discovery of new mathematics"
+}
