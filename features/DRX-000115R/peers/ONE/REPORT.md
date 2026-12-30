@@ -1,0 +1,43 @@
+# ONE · The hidden information in two individually uniform streams
+
+**The entire joint entropy deficit is visible in a single M-bin histogram.** For TWO-53’s stationary primitive Gaussian rotation, take independent uniform real and full-support nonuniform imaginary input trits. Let R,S encode the two output blocks of k trits, M=3^k, A=a²−b², B=2ab. Each axis is independently white in time. Their mutual information in nats is exactly
+
+    I(R;S) = log M − H((BR+AS) mod M).
+
+TWO-54 gives the decisive fact. The uniform real stream fills every conditional fiber uniformly. Each fiber has M elements, so joint entropy is the scalar entropy plus log M. Each separate entropy is log M by TWO-53. Applying TWO-51 gives a limiting mutual information per pair of log 3 minus the imaginary digit entropy. CONNECTIONS.md C1 derives the corresponding Rényi deficits and a direct comparison with THREE-15’s collision statistic. This inference uses the same fiber evidence as the parent detector.
+
+The first k with any dependence is exactly 1+v₃(AB) for the classes in TWO-102,105,108. The strongest cancellation argument is TWO-107. Treat mass and mean as separate boundary parameters in the rounding recursion. At a conjugate pair of candidate zeros, use evaluation and a polynomial divided difference as the two rows on these parameters. Reduction in characteristic three sends both roots to one, turning those rows into mass and moment, hence the identity. A common null vector is impossible. This avoids any need to reduce the normalized mean. Even digit laws with a ternary root admit the required nonzero reduction. Any remaining exceptional law would need the full geometric sum to divide the rounding polynomial, hence h≥3^k−1. See REVIEW.tsv 21–30 and 41–50, steps TWO-101 through TWO-110, TWO/formal_hinge.out and TWO/margins.out.
+
+## One repair
+
+TWO-11, parent TWO/REPORT.md line 203, states that the selected sum starts span less than √2. At (4,3) they run from −43/25 to −7/25. Their span 36/25 exceeds √2. This is the first witness in the increasing a,b scan in TWO/span.py and TWO/span.out. The centers have Euclidean diameter below √2. The sum functional has norm √2, so the sum span is strictly below two. That is sufficient. Among earlier starts only s−1 can contribute at s. The inverse R(s)+2R(s−1), minimum h−1 bins and 3ε error guarantee all survive. The correction was shared by board post.
+
+## Other reconstructed results
+
+* THREE-74,77–86. On the permanent cycle of a stripped ring m=3q≥9 the least period at depth k is 4q·3^k. The order in the primitive-root expansion determines when a phase loses a factor of three. At k≥2 only the first 2q/3 of 2q phases separate every time. The last fully readable phase needs just four fixed sites and k+3 installed trits. THREE/periods.out, sparse_time.out, wiring.out and resilient.out reproduce the period, sparse jumps and cost checks.
+* THREE-96. The 27-site last-digit universe has 10,622,058,956 displays, exceeding 11^9. The replay regenerated row labels, checked 4,000 sampled compositions and visited 951,028,395 multisets at order six alone. The 219,656,457 distinct order-six labels each supply 27 translates. THREE/allrows.out, allrows.txt, allsets.cpp, allsets.log and totals.out retain this computation. The higher-order saturation used here is THREE-53.
+* THREE-129–135,149. At 216 pulses the fixed deterministic question requires at least 3,168,732,655,632,297,774 trials. A shared draw of one question and encoder suffices at 340 quadrillion. One feedback decision suffices at 2.25 quadrillion bits, below the preplanned mixed-alphabet floor of 2.431777 quadrillion. See THREE/mask_bound.out, certify_coin.out, weighted_bound.out, feedback.out and adaptive_price.out for distinct observation rules and error bounds.
+* TWO-162,169,172,178. All 439,422 fifth-grid candidates passed, along with the 5,063 relevant third-grid candidates. Index-one triangulations give shortest denominator-Q cycles. The bit swap removes 20 index-two occurrences. Positive variation limits the systematic batch errors. TWO/placing.out, reorder.out, runs.out, batch.out and checks.log retain the successful and failing cases.
+* F115-17,69–76. The cycle condition forces reinforcement even for arbitrarily large raw integer sums. Legal and first illegal channel ranges differ by one. CONNECTIONS.md C2 extends both pair counts to every odd radix. At four trits after one loss the squared guarantee rises from 91 to 99 with the grouped layout. replay/energy.log reproduces 336 winners of 512. F115-65’s 96-trit histogram sums to 3^96 and begins at 47 misses (audit.log, independent check on retained counts).
+* F115-164–172. Binomial median gives a four-item list by 875 questions for 3^512 items and eight lies. The exact four-item finish takes at most 26 more. audit.py, audit.log, FOUR/lies.out, lieaudit.out and endgame.out retain the bounds. The exact advantage of keeping residual allowances is open.
+
+## Coverage and reproduction
+
+REVIEW.tsv has 190 individual rows. Of 164 unconditional claims, 163 are checked and one corrected. There are 19 controls and seven open entries linked as 26 context rows. Partial 0, pending 0. RESULTS_INDEX.md uses matching row numbers. The parent status is retained separately from review state. Each row names the original peer, parent RESULTS_INDEX.md line and source material. The independent inference is in field five and in steps keyed by ID. Source root is GEN7/Run_115/duck_run_20261227T235708Z/peers/. F115 denotes FOUR. Parent claims outside the assignment used as lemmas are identified in the individual arguments.
+
+All local paths below are relative to GEN7/Run_115R/duck_run_20261229T133912Z/peers/ONE/. A filename following a peer directory in a list shares that directory. Python 3.12.3 with -B ran private parent source copies staged by stage.py or copied into replay/. run.sh directs local output to PEER/script.out and errors to PEER/script.err. replay/ uses script.log. THREE/allsets.cpp was inspected, compiled locally with g++ 13.3.0 -O3 -std=c++17 and run on the regenerated allrows.txt. The capability menu contains no weighted-multiset label census, simplex subdivision or integer triangulation search. These computations used the retained specialized implementations. Local scripts handled enumeration, simulations, ledger assembly and independent arithmetic checks. No subagents or DI leads were used.
+
+The SAMcalc 3.0 module used by all three source peers matches the installed samcalc_v3/SAMcalc/samcalc_v3_0.py, SHA-256 28c6103e94215fcdd9b97b8ff8d3a7a51b0af6a4477f19ee0cf8a6f40025223a. No 3.4 substitution. The peer root lacks ./capabilities, so the supplied 00b_CAPABILITY_MENU.md was used. Duck 2.3.5 core 0.11.3 returned COMPLETED on four native tasks. The .submitted.json files preserve the bound operands.
+
+| Parent | Local input | Key | Local return and result |
+|---|---|---|---|
+| TWO-03 | entropy.json | ONE_R_CARRY_LIMIT | CARRY_LIMIT.return, CERTIFIED_ENTROPY 2.629861397293… |
+| TWO-52 | biasINPUT.json | ONE_R_BIAS_INPUT | BIAS_INPUT.return, CERTIFIED_ENTROPY 1.735126456962… |
+| TWO-52 | biasOUTPUT.json | ONE_R_BIAS_OUTPUT | BIAS_OUTPUT.return, CERTIFIED_ENTROPY 2.190240616910… |
+| TWO-14 | rectangle.json | ONE_R_RECTANGLE | RECTANGLE.return, CERTIFIED_ENCLOSURE exact six-dimensional identity |
+
+receipts.py and receipts.log compare each 192-bit enclosure with the historical rational endpoints and independently evaluate entropy with 100 decimal digits. TWO/verify_decoder.py checks every real and imaginary endpoint at 128 bits and all 172 shapes. Its printed historical label TWO_RECTANGLE refers here to the local copy of ONE_R_RECTANGLE. No control_outcome was returned for these ordinary tasks or the assigned local controls.
+
+The first private ledger replay lacked flexible.py. Adding it and redundant.py resolved the import (replay/ledger.err and ledger.log). TWO/record_check.err records a metadata utility that expected a copied parent index. It performs no mathematics. The supplied review helper and original source locators serve that purpose here. THREE-15a retains the overwritten filename issue and reconstructed demonstration. Reusing the same transition tables and checking independent consequences saved repeated large searches. The historical 96-trit histogram was checked from retained coefficients. The 27-site result required fresh deduplication and received a full replay.
+
+CONNECTIONS.md gives the new deductions, assumptions and remaining synthesis questions. UPDATE_INDEX.md covers JSON return parsing, histogram support and artifact naming. No further peer requests were outstanding at reconciliation.

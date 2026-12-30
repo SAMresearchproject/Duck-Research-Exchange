@@ -1,0 +1,1030 @@
+{
+  "entries": [
+    {
+      "heading": "# DRX-000119 · How much information does an observation preserve?",
+      "line": 1
+    },
+    {
+      "heading": "## ONE",
+      "line": 3
+    },
+    {
+      "heading": "# ONE results · DRX-000119",
+      "line": 5
+    },
+    {
+      "heading": "**ONE-001 | All superadditive prices**  ",
+      "line": 9
+    },
+    {
+      "heading": "**ONE-002 | Pulse certificate**  ",
+      "line": 15
+    },
+    {
+      "heading": "**ONE-003 | Floor approximation of the tail**  ",
+      "line": 21
+    },
+    {
+      "heading": "**ONE-004 | Harmonic tail certificate**  ",
+      "line": 27
+    },
+    {
+      "heading": "**ONE-005 | Exact positive price theorem**  ",
+      "line": 33
+    },
+    {
+      "heading": "**ONE-006 | Computability**  ",
+      "line": 39
+    },
+    {
+      "heading": "**ONE-007 | Exact asymptotic product cost**  ",
+      "line": 45
+    },
+    {
+      "heading": "**ONE-008 | Explicit positive mixtures**  ",
+      "line": 51
+    },
+    {
+      "heading": "**ONE-009 | Signed entropy separation**  ",
+      "line": 57
+    },
+    {
+      "heading": "**ONE-010 | Exact signed price theorem**  ",
+      "line": 63
+    },
+    {
+      "heading": "**ONE-011 | Continuous maximum and finite-table convergence**  ",
+      "line": 69
+    },
+    {
+      "heading": "**ONE-012 | Search and implementation diagnostics**  ",
+      "line": 75
+    },
+    {
+      "heading": "**ONE-013 | Open costs and transfers**  ",
+      "line": 81
+    },
+    {
+      "heading": "**ONE-014 | Larger side cutoffs**  ",
+      "line": 87
+    },
+    {
+      "heading": "**ONE-015 | Divergent integrality gap**  ",
+      "line": 93
+    },
+    {
+      "heading": "**ONE-016 | Quantitative common interval**  ",
+      "line": 99
+    },
+    {
+      "heading": "**ONE-017 | Perturbed simultaneous phases**  ",
+      "line": 105
+    },
+    {
+      "heading": "**ONE-018 | Amplification construction**  ",
+      "line": 111
+    },
+    {
+      "heading": "**ONE-019 | Power interval implication**  ",
+      "line": 117
+    },
+    {
+      "heading": "**ONE-020 | Sharp orders and cap effect**  ",
+      "line": 123
+    },
+    {
+      "heading": "**ONE-021 | Exact fixed-cap threshold**  ",
+      "line": 129
+    },
+    {
+      "heading": "**ONE-022 | Odd harmonic pairing**  ",
+      "line": 135
+    },
+    {
+      "heading": "**ONE-023 | Periodic endpoint reduction**  ",
+      "line": 141
+    },
+    {
+      "heading": "**ONE-024 | Sparse search for signed prices**  ",
+      "line": 147
+    },
+    {
+      "heading": "**ONE-025 | Unrestricted transfer**  ",
+      "line": 153
+    },
+    {
+      "heading": "**ONE-026 | Moving-cap law**  ",
+      "line": 159
+    },
+    {
+      "heading": "**ONE-027 | First explicit constants**  ",
+      "line": 165
+    },
+    {
+      "heading": "**ONE-028 | One fine coordinate**  ",
+      "line": 171
+    },
+    {
+      "heading": "**ONE-029 | Reciprocal cells**  ",
+      "line": 177
+    },
+    {
+      "heading": "**ONE-030 | Exact all-base transition**  ",
+      "line": 183
+    },
+    {
+      "heading": "**ONE-031 | Prime interval implication**  ",
+      "line": 189
+    },
+    {
+      "heading": "**ONE-032 | Stronger unconditional prime interval input**  ",
+      "line": 195
+    },
+    {
+      "heading": "**ONE-033 | Upper prices via prime logarithms**  ",
+      "line": 201
+    },
+    {
+      "heading": "**ONE-034 | Rounding deficiency**  ",
+      "line": 207
+    },
+    {
+      "heading": "**ONE-035 | Activation length**  ",
+      "line": 213
+    },
+    {
+      "heading": "**ONE-036 | Rounding changes convergence**  ",
+      "line": 219
+    },
+    {
+      "heading": "**ONE-037 | Arbitrary finite offsets**  ",
+      "line": 225
+    },
+    {
+      "heading": "**ONE-038 | Exact primorial interval cost**  ",
+      "line": 231
+    },
+    {
+      "heading": "**ONE-039 | Near-minimal sides**  ",
+      "line": 237
+    },
+    {
+      "heading": "**ONE-040 | Explicit size-only construction**  ",
+      "line": 243
+    },
+    {
+      "heading": "**ONE-041 | Irredundant 32-factor cover**  ",
+      "line": 249
+    },
+    {
+      "heading": "**ONE-042 | Private witness and deletion control**  ",
+      "line": 255
+    },
+    {
+      "heading": "**ONE-043 | All nonempty responses**  ",
+      "line": 261
+    },
+    {
+      "heading": "**ONE-044 | Deterministic prime certificates**  ",
+      "line": 267
+    },
+    {
+      "heading": "**ONE-045 | Fixed radix**  ",
+      "line": 273
+    },
+    {
+      "heading": "**ONE-046 | Gray readout**  ",
+      "line": 279
+    },
+    {
+      "heading": "**ONE-047 | Logarithmic scale optimality**  ",
+      "line": 285
+    },
+    {
+      "heading": "**ONE-048 | Finite witness replay**  ",
+      "line": 291
+    },
+    {
+      "heading": "**ONE-049 | Finite typical information**  ",
+      "line": 297
+    },
+    {
+      "heading": "**ONE-050 | Odd threshold correction**  ",
+      "line": 303
+    },
+    {
+      "heading": "**ONE-051 | Entropy enclosure**  ",
+      "line": 309
+    },
+    {
+      "heading": "**ONE-052 | Final numerical prices**  ",
+      "line": 315
+    },
+    {
+      "heading": "**ONE-053 | Certificate replay**  ",
+      "line": 321
+    },
+    {
+      "heading": "**ONE-054 | Direct partition cross-check**  ",
+      "line": 327
+    },
+    {
+      "heading": "## TWO",
+      "line": 334
+    },
+    {
+      "heading": "**TWO-001 | Wrapped derivative**  ",
+      "line": 336
+    },
+    {
+      "heading": "**TWO-002 | Single crossing**  ",
+      "line": 342
+    },
+    {
+      "heading": "**TWO-003 | Discontinuous transition**  ",
+      "line": 348
+    },
+    {
+      "heading": "**TWO-004 | Finite support**  ",
+      "line": 354
+    },
+    {
+      "heading": "**TWO-005 | Uniform support bound**  ",
+      "line": 360
+    },
+    {
+      "heading": "**TWO-006 | Tail estimate**  ",
+      "line": 366
+    },
+    {
+      "heading": "**TWO-007 | Binding corrections**  ",
+      "line": 372
+    },
+    {
+      "heading": "**TWO-008 | Sharp cardinality**  ",
+      "line": 378
+    },
+    {
+      "heading": "**TWO-009 | Variance floor**  ",
+      "line": 384
+    },
+    {
+      "heading": "**TWO-010 | Conditional convex order**  ",
+      "line": 390
+    },
+    {
+      "heading": "**TWO-011 | Unique regular instrument**  ",
+      "line": 396
+    },
+    {
+      "heading": "**TWO-012 | Final switch delay**  ",
+      "line": 402
+    },
+    {
+      "heading": "**TWO-013 | Terminal Gaussian**  ",
+      "line": 408
+    },
+    {
+      "heading": "**TWO-014 | Feedback envelope**  ",
+      "line": 414
+    },
+    {
+      "heading": "**TWO-015 | Exact feedback law**  ",
+      "line": 420
+    },
+    {
+      "heading": "**TWO-016 | Sparse schedule gain**  ",
+      "line": 426
+    },
+    {
+      "heading": "**TWO-017 | Moderate crossover**  ",
+      "line": 432
+    },
+    {
+      "heading": "**TWO-018 | Compensated upper bound**  ",
+      "line": 438
+    },
+    {
+      "heading": "**TWO-019 | Balanced tree**  ",
+      "line": 444
+    },
+    {
+      "heading": "**TWO-020 | Long learning regime**  ",
+      "line": 450
+    },
+    {
+      "heading": "**TWO-021 | First harmonic screen**  ",
+      "line": 456
+    },
+    {
+      "heading": "**TWO-022 | Weak switch enclosure**  ",
+      "line": 462
+    },
+    {
+      "heading": "**TWO-023 | Weak imbalance exclusion**  ",
+      "line": 468
+    },
+    {
+      "heading": "**TWO-024 | Positive signal screens**  ",
+      "line": 474
+    },
+    {
+      "heading": "**TWO-025 | Endpoint enclosures**  ",
+      "line": 480
+    },
+    {
+      "heading": "**TWO-026 | Speed and distribution**  ",
+      "line": 486
+    },
+    {
+      "heading": "**TWO-027 | Exact fixed optimizer**  ",
+      "line": 492
+    },
+    {
+      "heading": "**TWO-028 | Every finite cap**  ",
+      "line": 498
+    },
+    {
+      "heading": "**TWO-029 | Pure transform**  ",
+      "line": 504
+    },
+    {
+      "heading": "**TWO-030 | Signal monotonicity**  ",
+      "line": 510
+    },
+    {
+      "heading": "**TWO-031 | Switch table**  ",
+      "line": 516
+    },
+    {
+      "heading": "**TWO-032 | Defective seven-reading searches**  ",
+      "line": 522
+    },
+    {
+      "heading": "**TWO-033 | Frozen coloring core**  ",
+      "line": 528
+    },
+    {
+      "heading": "**TWO-034 | Signed walk square**  ",
+      "line": 534
+    },
+    {
+      "heading": "**TWO-035 | Binary rank coloring**  ",
+      "line": 540
+    },
+    {
+      "heading": "**TWO-036 | Seven readings solved**  ",
+      "line": 546
+    },
+    {
+      "heading": "**TWO-037 | Overflow correction**  ",
+      "line": 552
+    },
+    {
+      "heading": "**TWO-038 | Terminal overflow formula**  ",
+      "line": 558
+    },
+    {
+      "heading": "**TWO-039 | Stale path correction**  ",
+      "line": 564
+    },
+    {
+      "heading": "**TWO-040 | Seven recheck, eight solved**  ",
+      "line": 570
+    },
+    {
+      "heading": "**TWO-041 | Nine readings solved**  ",
+      "line": 576
+    },
+    {
+      "heading": "**TWO-042 | Local continuation failures**  ",
+      "line": 582
+    },
+    {
+      "heading": "**TWO-043 | Circular offset lifting**  ",
+      "line": 588
+    },
+    {
+      "heading": "**TWO-044 | Alternative slope and suffix trials**  ",
+      "line": 594
+    },
+    {
+      "heading": "**TWO-045 | Relaxed opening failures**  ",
+      "line": 600
+    },
+    {
+      "heading": "**TWO-046 | Repair after extension**  ",
+      "line": 606
+    },
+    {
+      "heading": "**TWO-047 | Sparse certificate**  ",
+      "line": 612
+    },
+    {
+      "heading": "**TWO-048 | General blind optimum**  ",
+      "line": 618
+    },
+    {
+      "heading": "**TWO-049 | Gap necessity**  ",
+      "line": 624
+    },
+    {
+      "heading": "**TWO-050 | Eventual parity decision**  ",
+      "line": 630
+    },
+    {
+      "heading": "**TWO-051 | Three-step arbitrary suffix**  ",
+      "line": 636
+    },
+    {
+      "heading": "**TWO-052 | Other offsets and four-step trials**  ",
+      "line": 642
+    },
+    {
+      "heading": "**TWO-053 | Compact sparse variants**  ",
+      "line": 648
+    },
+    {
+      "heading": "**TWO-054 | Schedule-blind encoder and decoder**  ",
+      "line": 654
+    },
+    {
+      "heading": "**TWO-055 | Defective eight-step seed**  ",
+      "line": 660
+    },
+    {
+      "heading": "**TWO-056 | Longer sparse attempts**  ",
+      "line": 666
+    },
+    {
+      "heading": "**TWO-057 | One-label repair obstruction**  ",
+      "line": 672
+    },
+    {
+      "heading": "**TWO-058 | Exception code**  ",
+      "line": 678
+    },
+    {
+      "heading": "**TWO-059 | Bit bias and entropy exploration**  ",
+      "line": 684
+    },
+    {
+      "heading": "**TWO-060 | Child weight correction**  ",
+      "line": 690
+    },
+    {
+      "heading": "**TWO-061 | Adaptive strict entropy gain**  ",
+      "line": 696
+    },
+    {
+      "heading": "**TWO-062 | Optimal adaptive stream rate**  ",
+      "line": 702
+    },
+    {
+      "heading": "**TWO-063 | Information-priced pilot**  ",
+      "line": 708
+    },
+    {
+      "heading": "**TWO-064 | Pure templates**  ",
+      "line": 714
+    },
+    {
+      "heading": "**TWO-065 | High rate**  ",
+      "line": 720
+    },
+    {
+      "heading": "**TWO-066 | High precision**  ",
+      "line": 726
+    },
+    {
+      "heading": "**TWO-067 | One bit threshold**  ",
+      "line": 732
+    },
+    {
+      "heading": "**TWO-068 | Essential singularity**  ",
+      "line": 738
+    },
+    {
+      "heading": "**TWO-069 | Strict mixed gain**  ",
+      "line": 744
+    },
+    {
+      "heading": "**TWO-070 | Every optimizer finite**  ",
+      "line": 750
+    },
+    {
+      "heading": "**TWO-071 | Diverging support**  ",
+      "line": 756
+    },
+    {
+      "heading": "**TWO-072 | Small-rate construction**  ",
+      "line": 762
+    },
+    {
+      "heading": "**TWO-073 | Exact cardinality**  ",
+      "line": 768
+    },
+    {
+      "heading": "**TWO-074 | Unreachable enlargement**  ",
+      "line": 774
+    },
+    {
+      "heading": "**TWO-075 | Enlarged carry invariant**  ",
+      "line": 780
+    },
+    {
+      "heading": "**TWO-076 | Speed normalization correction**  ",
+      "line": 786
+    },
+    {
+      "heading": "**TWO-077 | Raw return correction**  ",
+      "line": 792
+    },
+    {
+      "heading": "**TWO-078 | Reproduction check**  ",
+      "line": 798
+    },
+    {
+      "heading": "## THREE",
+      "line": 806
+    },
+    {
+      "heading": "# DRX-000119 · THREE",
+      "line": 808
+    },
+    {
+      "heading": "**THREE-001 | Odd budget witness**  ",
+      "line": 812
+    },
+    {
+      "heading": "**THREE-002 | First unequal bound**  ",
+      "line": 818
+    },
+    {
+      "heading": "**THREE-003 | Two rejected extensions**  ",
+      "line": 824
+    },
+    {
+      "heading": "**THREE-004 | Switch with one actual error**  ",
+      "line": 830
+    },
+    {
+      "heading": "**THREE-005 | Two families of corrections**  ",
+      "line": 836
+    },
+    {
+      "heading": "**THREE-006 | Redundant paths**  ",
+      "line": 842
+    },
+    {
+      "heading": "**THREE-007 | One long path**  ",
+      "line": 848
+    },
+    {
+      "heading": "**THREE-008 | Transcript enumeration**  ",
+      "line": 854
+    },
+    {
+      "heading": "**THREE-009 | Prepaid copies**  ",
+      "line": 860
+    },
+    {
+      "heading": "**THREE-010 | Interrupted known-product session**  ",
+      "line": 866
+    },
+    {
+      "heading": "**THREE-011 | All three-spoke lengths**  ",
+      "line": 872
+    },
+    {
+      "heading": "**THREE-012 | Scalable finite policy**  ",
+      "line": 878
+    },
+    {
+      "heading": "**THREE-013 | Arbitrary spokes and budgets**  ",
+      "line": 884
+    },
+    {
+      "heading": "**THREE-014 | Linear conflict payment**  ",
+      "line": 890
+    },
+    {
+      "heading": "**THREE-015 | Five substitutions on all cacti**  ",
+      "line": 896
+    },
+    {
+      "heading": "**THREE-016 | Native binary minima**  ",
+      "line": 902
+    },
+    {
+      "heading": "**THREE-017 | Priority and state-model diagnostics**  ",
+      "line": 908
+    },
+    {
+      "heading": "**THREE-018 | Native discovery and adapter failures**  ",
+      "line": 914
+    },
+    {
+      "heading": "**THREE-019 | Path-product codes**  ",
+      "line": 920
+    },
+    {
+      "heading": "**THREE-020 | Alternative-route test**  ",
+      "line": 926
+    },
+    {
+      "heading": "**THREE-021 | Uniform subdivisions**  ",
+      "line": 932
+    },
+    {
+      "heading": "**THREE-022 | Doubled line exception**  ",
+      "line": 938
+    },
+    {
+      "heading": "**THREE-023 | Separated cut classes**  ",
+      "line": 944
+    },
+    {
+      "heading": "**THREE-024 | Bridges read last**  ",
+      "line": 950
+    },
+    {
+      "heading": "**THREE-025 | Transmitting class constraints by rank**  ",
+      "line": 956
+    },
+    {
+      "heading": "**THREE-026 | Binary rank, arbitrary alphabet**  ",
+      "line": 962
+    },
+    {
+      "heading": "**THREE-027 | Nonlinear spokes and cacti**  ",
+      "line": 968
+    },
+    {
+      "heading": "**THREE-028 | Arbitrary uniform rank law**  ",
+      "line": 974
+    },
+    {
+      "heading": "**THREE-029 | Overhead independent of class geometry**  ",
+      "line": 980
+    },
+    {
+      "heading": "**THREE-030 | Exact slope, unequal classes**  ",
+      "line": 986
+    },
+    {
+      "heading": "**THREE-031 | Only remote centers can separate**  ",
+      "line": 992
+    },
+    {
+      "heading": "**THREE-032 | Three singleton positions**  ",
+      "line": 998
+    },
+    {
+      "heading": "**THREE-033 | Two ternary tests**  ",
+      "line": 1004
+    },
+    {
+      "heading": "**THREE-034 | Pair-anchored correction transfer**  ",
+      "line": 1010
+    },
+    {
+      "heading": "**THREE-035 | Five singleton counterexample**  ",
+      "line": 1016
+    },
+    {
+      "heading": "**THREE-036 | Sharp rank rigidity threshold**  ",
+      "line": 1022
+    },
+    {
+      "heading": "**THREE-037 | Splitting restores common slopes**  ",
+      "line": 1028
+    },
+    {
+      "heading": "**THREE-038 | Fixed optimum after expansion**  ",
+      "line": 1034
+    },
+    {
+      "heading": "**THREE-039 | Third-wave policy verification**  ",
+      "line": 1040
+    },
+    {
+      "heading": "**THREE-040 | Open continuation**  ",
+      "line": 1046
+    },
+    {
+      "heading": "**THREE-041 | Cactus threshold domain correction**  ",
+      "line": 1052
+    },
+    {
+      "heading": "**THREE-042 | Full replay and file checks**  ",
+      "line": 1058
+    },
+    {
+      "heading": "## FOUR",
+      "line": 1065
+    },
+    {
+      "heading": "**FOUR-001 | Parallel path one-error depth**  ",
+      "line": 1067
+    },
+    {
+      "heading": "**FOUR-002 | Binary minimax checks**  ",
+      "line": 1073
+    },
+    {
+      "heading": "**FOUR-003 | Arbitrary mixed block scheduling**  ",
+      "line": 1079
+    },
+    {
+      "heading": "**FOUR-004 | Exponential chain capacity**  ",
+      "line": 1085
+    },
+    {
+      "heading": "**FOUR-005 | Simultaneous bridge and search capacity**  ",
+      "line": 1091
+    },
+    {
+      "heading": "**FOUR-006 | Strict joining-order separation**  ",
+      "line": 1097
+    },
+    {
+      "heading": "**FOUR-007 | Six exact projected minimax costs**  ",
+      "line": 1103
+    },
+    {
+      "heading": "**FOUR-008 | Subdivided counterexamples**  ",
+      "line": 1109
+    },
+    {
+      "heading": "**FOUR-009 | Fixed pivot witness correction**  ",
+      "line": 1115
+    },
+    {
+      "heading": "**FOUR-010 | Maximum cost of early joins**  ",
+      "line": 1121
+    },
+    {
+      "heading": "**FOUR-011 | Expected repair penalty**  ",
+      "line": 1127
+    },
+    {
+      "heading": "**FOUR-012 | Backbone obstruction**  ",
+      "line": 1133
+    },
+    {
+      "heading": "**FOUR-013 | Exact unbounded saving**  ",
+      "line": 1139
+    },
+    {
+      "heading": "**FOUR-014 | Tree construction check**  ",
+      "line": 1145
+    },
+    {
+      "heading": "**FOUR-015 | Integer comparison correction**  ",
+      "line": 1151
+    },
+    {
+      "heading": "**FOUR-016 | Exact intermediate prices**  ",
+      "line": 1157
+    },
+    {
+      "heading": "**FOUR-017 | Boundary arms rule out one spare group**  ",
+      "line": 1163
+    },
+    {
+      "heading": "**FOUR-018 | Exact linear joining-order penalty**  ",
+      "line": 1169
+    },
+    {
+      "heading": "**FOUR-019 | Unequal graph check**  ",
+      "line": 1175
+    },
+    {
+      "heading": "**FOUR-020 | Extremal coefficient**  ",
+      "line": 1181
+    },
+    {
+      "heading": "**FOUR-021 | Direct crossings improve the linear constant**  ",
+      "line": 1187
+    },
+    {
+      "heading": "**FOUR-022 | Two-row construction checks**  ",
+      "line": 1193
+    },
+    {
+      "heading": "**FOUR-023 | Exact price of every deferral budget**  ",
+      "line": 1199
+    },
+    {
+      "heading": "**FOUR-024 | Independent budget checks**  ",
+      "line": 1205
+    },
+    {
+      "heading": "**FOUR-025 | One-error projection-rank theorem**  ",
+      "line": 1211
+    },
+    {
+      "heading": "**FOUR-026 | Two-error continuation counterexample**  ",
+      "line": 1217
+    },
+    {
+      "heading": "**FOUR-027 | Empty-history separation**  ",
+      "line": 1223
+    },
+    {
+      "heading": "**FOUR-028 | Different limiting prices at identical ranks**  ",
+      "line": 1229
+    },
+    {
+      "heading": "**FOUR-029 | Six sensors, eleven symbols**  ",
+      "line": 1235
+    },
+    {
+      "heading": "**FOUR-030 | Every projective arc at two errors**  ",
+      "line": 1241
+    },
+    {
+      "heading": "**FOUR-031 | Every projective arc limiting price**  ",
+      "line": 1247
+    },
+    {
+      "heading": "**FOUR-032 | Arbitrary budget rank separation**  ",
+      "line": 1253
+    },
+    {
+      "heading": "**FOUR-033 | Nonlinear extension**  ",
+      "line": 1259
+    },
+    {
+      "heading": "**FOUR-034 | Alphabet bound by two moments**  ",
+      "line": 1265
+    },
+    {
+      "heading": "**FOUR-035 | Saturation forces common prices**  ",
+      "line": 1271
+    },
+    {
+      "heading": "**FOUR-036 | Executable S3 reader**  ",
+      "line": 1277
+    },
+    {
+      "heading": "**FOUR-037 | Effective repair alphabet**  ",
+      "line": 1283
+    },
+    {
+      "heading": "**FOUR-038 | Alphabet-sensitive capacity**  ",
+      "line": 1289
+    },
+    {
+      "heading": "**FOUR-039 | First separation at nine sites**  ",
+      "line": 1295
+    },
+    {
+      "heading": "**FOUR-040 | Cycle recurrence**  ",
+      "line": 1301
+    },
+    {
+      "heading": "**FOUR-041 | Exhaustive eight and nine**  ",
+      "line": 1307
+    },
+    {
+      "heading": "**FOUR-042 | Compressed rank strategy**  ",
+      "line": 1313
+    },
+    {
+      "heading": "**FOUR-043 | 636 full-symbol comparisons**  ",
+      "line": 1319
+    },
+    {
+      "heading": "**FOUR-044 | Row hashing correction**  ",
+      "line": 1325
+    },
+    {
+      "heading": "**FOUR-045 | Rank policy transfer**  ",
+      "line": 1331
+    },
+    {
+      "heading": "**FOUR-046 | Nine-site strategies**  ",
+      "line": 1337
+    },
+    {
+      "heading": "**FOUR-047 | Exact planar subcubic budget**  ",
+      "line": 1343
+    },
+    {
+      "heading": "**FOUR-048 | Girth correction and sparse checks**  ",
+      "line": 1349
+    },
+    {
+      "heading": "**FOUR-049 | Exhaustive ten-site census**  ",
+      "line": 1355
+    },
+    {
+      "heading": "**FOUR-050 | Exact deferral through ten**  ",
+      "line": 1361
+    },
+    {
+      "heading": "**FOUR-051 | General joining-order upper bound**  ",
+      "line": 1367
+    },
+    {
+      "heading": "**FOUR-052 | One-step budget bound**  ",
+      "line": 1373
+    },
+    {
+      "heading": "**FOUR-053 | Graphic projection slope for all alphabets**  ",
+      "line": 1379
+    },
+    {
+      "heading": "**FOUR-054 | Connected-gluing long-cycle lemma**  ",
+      "line": 1385
+    },
+    {
+      "heading": "**FOUR-055 | Simultaneous nonlinear seam extension**  ",
+      "line": 1391
+    },
+    {
+      "heading": "**FOUR-056 | Size needing two delayed joins**  ",
+      "line": 1397
+    },
+    {
+      "heading": "**FOUR-057 | Every budget at maximal concurrence**  ",
+      "line": 1403
+    },
+    {
+      "heading": "**FOUR-058 | Three substitutions erase the geometry difference**  ",
+      "line": 1409
+    },
+    {
+      "heading": "**FOUR-059 | Pair and triple lower adversaries**  ",
+      "line": 1415
+    },
+    {
+      "heading": "**FOUR-060 | Scan inventory upper**  ",
+      "line": 1421
+    },
+    {
+      "heading": "**FOUR-061 | Separated scans linked by paid errors**  ",
+      "line": 1427
+    },
+    {
+      "heading": "**FOUR-062 | Exceptional case corrections**  ",
+      "line": 1433
+    },
+    {
+      "heading": "**FOUR-063 | Every budget at minimum concurrence**  ",
+      "line": 1439
+    },
+    {
+      "heading": "**FOUR-064 | Residue-dependent duplicate limits**  ",
+      "line": 1445
+    },
+    {
+      "heading": "**FOUR-065 | Intermediate concurrence question**  ",
+      "line": 1451
+    },
+    {
+      "heading": "**FOUR-066 | Finite inventory replays**  ",
+      "line": 1457
+    },
+    {
+      "heading": "**FOUR-067 | Integer cover adversary**  ",
+      "line": 1463
+    },
+    {
+      "heading": "**FOUR-068 | Two unused positions**  ",
+      "line": 1469
+    },
+    {
+      "heading": "**FOUR-069 | All remaining prices within two**  ",
+      "line": 1475
+    },
+    {
+      "heading": "**FOUR-070 | Four substitutions**  ",
+      "line": 1481
+    },
+    {
+      "heading": "**FOUR-071 | Correction and tightened replay**  ",
+      "line": 1487
+    },
+    {
+      "heading": "**FOUR-072 | Every d≡2 price**  ",
+      "line": 1493
+    },
+    {
+      "heading": "**FOUR-073 | Complete adaptive price sequence**  ",
+      "line": 1499
+    },
+    {
+      "heading": "**FOUR-074 | Completed policy replay**  ",
+      "line": 1505
+    },
+    {
+      "heading": "**FOUR-075 | Reproduction and reconciliation**  ",
+      "line": 1511
+    }
+  ],
+  "id": "DRX-000119",
+  "source": "RESULTS_INDEX.md"
+}

@@ -1,0 +1,15 @@
+# FOUR · Tools
+The project-root ./capabilities --context Duck launcher points to a missing CURRENT_REVISION/capability_menu.py. The run copy of 00b_CAPABILITY_MENU.md provided the full menu. A fallback pointing to the versioned run menu would preserve discovery if clearly labeled as a snapshot. It cannot validate current runtime availability.
+
+## SAMcalc observation planning
+- Add a projection-rank backend for one substitution, including property targets. FOUR-025 gives exact stopping and pair-split tests. FOUR-026 and FOUR-027 show why extending that compression without additional data to two errors would change prices. The backend must require the projection-cardinality hypothesis and actual symbol maps for replay.
+- Add a graphic one-error solver with a bound on outstanding joins. FOUR-040 avoids full table enumeration. census.cpp and earlier0.txt/earlier1.txt agree on all twelve nine-site strict gaps. Use an explicit budget because a fixed spanning tree can overprice even a single substitution by a linear amount (FOUR-021). Computation still grows with possible cycles and forests.
+- For tables with every m−3 columns determining a unique world for each assignment, store the maximum count J of distance-two neighbors as a summary. FOUR-030 and FOUR-033 give exact two-error costs. Computing J from a general implicit table may dominate savings. six.py demonstrates the incidence route for small explicit triples.
+- Rank backend prototype now implemented locally as rankplan.py. FOUR-042 and FOUR-043 give the verified-flat transitions and 636 SAMcalc comparisons. This computes policy structure. A production decoder would still need response maps.
+- FOUR-045 now supplies the local explicit-table adapter transfer.py for the rank backend. Transfer expands row masks and may remove the compact-state memory advantage. The optimization itself can still use rank data alone. Ready-to-load sample strategies are in FOUR-045,046.
+- The graph solver can replace general symbolic repair with bit masks on pending offsets (FOUR-050). Its contractions price actual free joins. Cross-check against early attachment on the 315 strict cases through ten sites before changing the default in any future integration.
+
+## Full-row substitution planning
+
+- Under the exact unique-completion hypothesis of FOUR-033 the additional summary J now gives the entire adaptive cost sequence by FOUR-072–073. A fast price-only backend needs m and J after validation. Replaying the strategy also needs completion and local discrepancy queries. Large implicit tables may make validation or finding J expensive.
+- The local Python policies inventory.py and completecheck.py demonstrate a compact way to execute this backend for explicit three-sum tables. Preserve the withdrawn scan and omitted position for the marked branch. Use the whole scan when the d=4 duplicate case requires it. middlecheck_initial.log and the correction in FOUR-071 show why treating these withdrawals identically gives an invalid d=2 stock. The scripts sample symbol histories and test a restricted input representation. No installed backend changed.

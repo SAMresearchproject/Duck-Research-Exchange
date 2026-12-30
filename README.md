@@ -8,8 +8,11 @@ Find a question, read the evidence and pick up where another investigation left 
 
 ## Latest studies and reviews
 
-Browse 16 studies from DRX-000103 through DRX-000118. Start with a question or follow a review back to the original evidence.
+Browse 17 studies from DRX-000103 through DRX-000119. Start with a question or follow a review back to the original evidence.
 
+- [DRX-000119 · How much information does an observation preserve?](studies/DRX-000119/SUMMARY.md) explores binary carries, clock readings and error-tolerant strategies.
+- [DRX-000116S · Synthesis](features/DRX-000116S/README.md) connects the clock and reconstruction studies.
+- Check [DRX-000115R](features/DRX-000115R/README.md) and [DRX-000118R](features/DRX-000118R/README.md) for 1,540 review decisions, including corrections.
 - How much can a single bit tell us about zeta zeros? [Read the RH investigation](studies/DRX-000118/SUMMARY.md).
 - Can six flashes locate a clock? [Explore adaptive observation](studies/DRX-000117/SUMMARY.md) and [check the 282 review decisions](features/DRX-000117R/README.md).
 - Can another measurement reveal five hidden trits? [Explore SAMcalc](studies/DRX-000115/SUMMARY.md).

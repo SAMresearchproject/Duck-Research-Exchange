@@ -1,0 +1,27 @@
+{
+  "creator": "Sean Brady",
+  "field": "Mathematics",
+  "files": {
+    "RESULTS_INDEX.json": "93dc1f947dcf196dcf15d3e9ca2bcd2aee1d246a945dcf0f0305a194f4f9fc8b",
+    "RESULTS_INDEX.md": "3be2107b010ec7cbde6f05a2e01aca979c34a959678c088cdbf2a07db111ae48",
+    "SUMMARY.md": "32a0c9491cd7e88e8c5ac17708e94935c850e0fa30c2ac255bd26fa7a373bf53",
+    "peers/FOUR/REPORT.md": "0080f156b5364868110dbb74272997749208f675041e9bc218fecd4100b7e250",
+    "peers/FOUR/RESULTS_INDEX.md": "63a8435dfedd1bbbd3539bf6f756fa19167bcb5bfe613686ce8c3b13e7340dec",
+    "peers/ONE/REPORT.md": "1d76d3171a7056400122b0d1e1272bef505dfe654c160cec5ed7c249593a0842",
+    "peers/ONE/RESULTS_INDEX.md": "9c6fb7a0f036972739e77225bcf259bdc0e37ee3b4ee7cc392d94eda22bbbb7b",
+    "peers/THREE/REPORT.md": "8a8d6d0cee0c9752f696fbc97fdf5d2cfc4565cc12241b3f38f6109ecc39f962",
+    "peers/THREE/RESULTS_INDEX.md": "33ce8e393ea97276b8e8090b131cc602703c5455068a5898239ed2246a859da7",
+    "peers/TWO/REPORT.md": "1c20482233829583e729cba2c863ef4f141d0c7a2ad3bc0e8e3b949a78fc01b6",
+    "peers/TWO/RESULTS_INDEX.md": "acb2c417c20c83844617c8c4e7d162cd72706c50bfaf82e26a7fc974486e9090",
+    "target.md": "109eb99e85fd55ab079f8bad385c57ec758a72530ebc834572af446c9c497809"
+  },
+  "format": 1,
+  "id": "DRX-000119",
+  "license": "CC-BY-4.0",
+  "parents": [
+    "DRX-000116",
+    "DRX-000117",
+    "DRX-000118"
+  ],
+  "title": "How much information does an observation preserve?"
+}
