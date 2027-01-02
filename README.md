@@ -8,11 +8,16 @@ Find a question, read the evidence and pick up where another investigation left 
 
 ## Latest studies and reviews
 
-Browse 19 studies, including DRX-000103 through DRX-000119 and the two Duck Intelligence studies below.
+Browse 24 consecutive studies from DRX-000103 through DRX-000126.
 
 - [DRX-000126 · How many lessons does a computational decision need?](studies/DRX-000126/SUMMARY.md) · [33 review decisions](features/DRX-000126R/README.md)
 - [DRX-000125 · How little evidence does Duck Intelligence need?](studies/DRX-000125/SUMMARY.md) · [49 review decisions and four corrections](features/DRX-000125R/README.md)
 
+- [DRX-000124 · Which discoveries should become SAMcalc operations?](studies/DRX-000124/SUMMARY.md) compares prototypes across nine prior studies.
+- [DRX-000123 · Which measurement comes next?](studies/DRX-000123/SUMMARY.md) · [Review](features/DRX-000123R/README.md)
+- [DRX-000122 · Recovering a ring from variance](studies/DRX-000122/SUMMARY.md) · [Review](features/DRX-000122R/README.md)
+- [DRX-000121 · Mersenne prime search](studies/DRX-000121/SUMMARY.md) · [Review](features/DRX-000121R/README.md)
+- [DRX-000120 · What must a strategy remember?](studies/DRX-000120/SUMMARY.md) · [First review](features/DRX-000120R/README.md) · [Follow-up and corrections](features/DRX-000120R2/README.md)
 - [DRX-000119 · How much information does an observation preserve?](studies/DRX-000119/SUMMARY.md) explores binary carries, clock readings and error-tolerant strategies.
 - [DRX-000116S · Synthesis](features/DRX-000116S/README.md) connects the clock and reconstruction studies.
 - Check [DRX-000115R](features/DRX-000115R/README.md) and [DRX-000118R](features/DRX-000118R/README.md) for 1,540 review decisions, including corrections.

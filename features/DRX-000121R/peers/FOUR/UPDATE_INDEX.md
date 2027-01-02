@@ -1,0 +1,1 @@
+Duck should provide an atomic raw JSON receipt export separate from bounded display. THREE-026 had six truncated successful displays. A direct export avoids manual recovery at the cost of storing full responses. Keep mutable cursors outside fixed evidence manifests (THREE-027).

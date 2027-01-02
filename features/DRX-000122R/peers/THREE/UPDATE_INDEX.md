@@ -1,0 +1,4 @@
+# Implementation handoff
+* ONE-014–016, rows 2–4. Add a dyadic jump solver with separate synthesis and packed verification receipts. Cache reflected sine kernels per order. Linear storage in exchange for floating arithmetic and separate exact checks. Regression cases include shared factors and order two.
+* FOUR-009–014, rows 33–38. Offer narrow interval list decoding beside histogram counts. Expose maximal span and surviving starts. Prefix maxima handle wide overlaps at potentially exponential output cost. Keep width-one balanced residue and sparse_second.log regressions.
+* FOUR-025–028, rows 41–44. Record cyclic stabilizers by nonzero rank multiplicity and branch counts alongside polynomial certificates. This catches the 7692 undercount in REPORT.md cheaply but leaves leaf arithmetic to verification.

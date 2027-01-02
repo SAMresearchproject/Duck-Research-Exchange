@@ -1,0 +1,22 @@
+{
+  "creator": "Sean Brady",
+  "field": "Mathematics and computation",
+  "files": {
+    "RESULTS_INDEX.json": "f3178a32f85e7a197827c71a047fac69a32044f51d53ec8af487dd40696fb1d8",
+    "RESULTS_INDEX.md": "cdc26d60467c9cf78a5da3368d4b1ed4476a1203f3d4614278fb066eed8cf445",
+    "SUMMARY.md": "9af54d81d1d25aa578493dd32bdf53641afd5bc68cec330d9e1641dc65542217",
+    "peers/FOUR/REPORT.md": "417aff3f5909b40211de652825b1319b8d11263f0d813ffee9cbb382871e081d",
+    "peers/FOUR/RESULTS_INDEX.md": "944500938fcf217c4044b10300d93ca3a559021eafe84e1b74d8078a1b706a70",
+    "peers/ONE/REPORT.md": "e376fc58a8acab1f28d8fb0677e8bfc7e2a0662ac3b0c2f66d659269d0772d57",
+    "peers/ONE/RESULTS_INDEX.md": "f5b2a64218752924c2d1e7beb14561c17da7f0001bea04ce3ad81b176e512c42",
+    "peers/THREE/REPORT.md": "fa4cce234062432ad45496deafe395eecb5972d65611eff169b884e8ed43830a",
+    "peers/THREE/RESULTS_INDEX.md": "3e79463aa10ea3e6b881da4b57ef3e2ec7478181b9b11f85a0b88bf8642cb479",
+    "peers/TWO/REPORT.md": "a221ac954da010341cceadf73fa0b6bc8da5223ff93eadeeba505317aa058774",
+    "peers/TWO/RESULTS_INDEX.md": "d2ebca6d164ab575a542dfa1e6c48863ecaae3050dfc39021c2cb526cacb3774"
+  },
+  "format": 1,
+  "id": "DRX-000121",
+  "license": "CC-BY-4.0",
+  "parents": [],
+  "title": "Can a Mersenne prime search use fewer operations?"
+}

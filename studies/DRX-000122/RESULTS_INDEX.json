@@ -1,0 +1,26 @@
+{
+  "entries": [
+    {
+      "heading": "# DRX-000122 · How much can a single observation recover?",
+      "line": 1
+    },
+    {
+      "heading": "## ONE · Ring variance",
+      "line": 5
+    },
+    {
+      "heading": "## TWO · Exact and stable recovery",
+      "line": 9
+    },
+    {
+      "heading": "## THREE · One-bit observations",
+      "line": 13
+    },
+    {
+      "heading": "## FOUR · Recovering the observer",
+      "line": 17
+    }
+  ],
+  "id": "DRX-000122",
+  "source": "RESULTS_INDEX.md"
+}

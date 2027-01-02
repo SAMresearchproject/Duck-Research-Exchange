@@ -1,0 +1,22 @@
+{
+  "creator": "Sean Brady",
+  "field": "Mathematics and computation",
+  "files": {
+    "RESULTS_INDEX.json": "9ba018b2513398143219f82ea4eb0eb032fe1d005ee3394181d0abca9f2d28ca",
+    "RESULTS_INDEX.md": "42ca5d28c3ff3ef61dac90a1390fe24e8b06d1a632cdf3ffc5a2b04627c1851d",
+    "SUMMARY.md": "558e36e81aa76a7f40f79ce64795b0a41aa3275871ec2ca116790bfdf690e4a9",
+    "peers/FOUR/REPORT.md": "2b54c52f8968adc08ec4993380b91aa02a11196afabca3e3bde13b089388a1bb",
+    "peers/FOUR/RESULTS_INDEX.md": "018697505d550d41c3185570148eb00b0e8a5bfb225630ac51a32585d40b48e2",
+    "peers/ONE/REPORT.md": "32b98e8e3a99113eb35c72a192cd58acaace2166bc661549c86d850550016869",
+    "peers/ONE/RESULTS_INDEX.md": "8dd150914be268a48bafc2dfd58c7dc384673dc48eaec79a35d7b5188303e922",
+    "peers/THREE/REPORT.md": "c383f87c6805bd4ebd84b11b66f7050a520cb6f9a7714bce9f1b6db97f282526",
+    "peers/THREE/RESULTS_INDEX.md": "34b071b49ad5c845bf0235885b90fc021cf222e350d0b4f4e6782bfd5ee665c6",
+    "peers/TWO/REPORT.md": "2f5641703f260dca610a6c31d83198fbc33e20aad09206fb1621c204b17ca0a9",
+    "peers/TWO/RESULTS_INDEX.md": "4482d7f69b9856d9b5179817b0b734b26d97dcf4943fdc04f046449e86cea907"
+  },
+  "format": 1,
+  "id": "DRX-000122",
+  "license": "CC-BY-4.0",
+  "parents": [],
+  "title": "How much can a single observation recover?"
+}

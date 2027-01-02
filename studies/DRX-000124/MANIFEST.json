@@ -1,0 +1,32 @@
+{
+  "creator": "Sean Brady",
+  "field": "Mathematics and computation",
+  "files": {
+    "RESULTS_INDEX.json": "e56e99899b24e8014fe1d480e76d09df8fbf9370c1afb88e8ae50c187e2b50c9",
+    "RESULTS_INDEX.md": "732707303f2f492ab8f7cef64d97cc72efe1b687288096b7e4a14b54e3620af1",
+    "SUMMARY.md": "019218f31967cc3e6ad91b1dd47a137ff23d9fbd56f36a4fbdccc04582a498ca",
+    "peers/FOUR/REPORT.md": "bb0789b2bf20ae099c0a8d7835fc34b939a7ed843b4b6ae884a808961c483685",
+    "peers/FOUR/RESULTS_INDEX.md": "9676acc26d2af92e8b4f6e3d71f846e1663ba4853c4be5fd9c0678b511ce09e5",
+    "peers/ONE/REPORT.md": "ab0703cd182a04cb82179dad9df631c26840acc7a67c3186b39d142b2992b3c4",
+    "peers/ONE/RESULTS_INDEX.md": "e1f59297ec509f2bb19cbcb096a89f988314826a8988336c82349547d74c3b0c",
+    "peers/THREE/REPORT.md": "ff8d0b7c59959c31112c9ba331316d7d15d70bffd8bc87c226a384df9d89199f",
+    "peers/THREE/RESULTS_INDEX.md": "51484b942437f9d2a987bb785c9f070fed5c0716afc040e4beb8dac5137401d5",
+    "peers/TWO/REPORT.md": "464050fc39b2628af257999dd572a66469b75f815db4c5be8c20686b4b95db29",
+    "peers/TWO/RESULTS_INDEX.md": "aa1cd7642456e8afac7a151a9905e8923bded2735d41e82bcbbb6f39bde47bd7"
+  },
+  "format": 1,
+  "id": "DRX-000124",
+  "license": "CC-BY-4.0",
+  "parents": [
+    "DRX-000115",
+    "DRX-000116",
+    "DRX-000117",
+    "DRX-000118",
+    "DRX-000119",
+    "DRX-000120",
+    "DRX-000121",
+    "DRX-000122",
+    "DRX-000123"
+  ],
+  "title": "Which discoveries should become SAMcalc operations?"
+}

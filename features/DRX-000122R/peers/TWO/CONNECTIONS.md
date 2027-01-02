@@ -1,0 +1,9 @@
+# What survives the counter
+
+**R-TWO-035–040, THREE-043/044 and FOUR-021–024.** At known width and exactly three starts both reversal differences factor into a Vandermonde on gap powers. The first uses signed powers with a bounded even correction, the second unsigned powers. The nearest mirror shapes therefore coincide by n modulo three. No identification of the probabilities follows. For independent bits the squared standardized separation Δp²/[p(1−p)] scales as N⁻² for uniform distinct all-pass pairs at floor(N/8), and N⁻³ for ambiguity of a uniform word under independent gap-dependent integer noise. This accounts for the extra factor N in trials. Compare triple.log and risk.log. Next ask whether the corresponding four-gap extremal shapes coincide.
+
+**R-TWO-017–020,044–046.** Native signs impose one parity relation on unit support. An inactive mismatch opens the cycle. An extreme mismatch forces a break even with unknown signs. Erasing coordinate labels by setting all equality markers to one returns exactly THREE-009 at zero firing markers. This identity uses shared counting reasoning. Independent cells.log checks the shifted reference and simultaneous events. A tempting conversion from match words to extreme locations fails since a mismatch can be unit or extreme. Which other retained input features preserve the sign-independent count?
+
+**R-TWO-027,041–043.** The delayed alternative works whenever a single hidden change can remain feasible through f touches. Directed wiring uses distance-weighted edge visits, labels use incidence with a spare site. The former upper schedule cannot transfer verbatim because a swap preserves the unordered pair. Next isolate residual list geometry at k=3,4.
+
+**R-TWO-009–012.** The same PSD trace bound controls both missing-size fluctuations and the scale estimated on the visible complement. The lower bound uses direct rounding. Whether another decoder recovers a longer prefix remains open.

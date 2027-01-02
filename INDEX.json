@@ -472,6 +472,128 @@
     },
     {
       "creator": "Sean Brady",
+      "field": "Mathematics and computation",
+      "files": {
+        "RESULTS_INDEX.json": "7aca3cf754390c38363d0ad68b9a0e517ad41f8e5ff637ca85d1d8dfd37906ae",
+        "RESULTS_INDEX.md": "c35ddf4a6f6c11db512149c32eefb9aef2934ff36b364ff6bc8f36b798e942bd",
+        "SUMMARY.md": "d5e3cdda8d2bffdacfad59edc79d1b0f782bb2d404a4352030c00fa01d00264d",
+        "peers/FOUR/REPORT.md": "4aa93492465c1487e38fdaa2ccfc47863aa1cc47111c48f379f8e2afa9682e0e",
+        "peers/FOUR/RESULTS_INDEX.md": "a47de144143714560697d6fee0b0836ea763f4a9bac5743d24ff548aedca01b0",
+        "peers/ONE/REPORT.md": "71217d874e977ea3f0fe1bb573cb8a0e45298ec8cf59354bc623000a5873d64e",
+        "peers/ONE/RESULTS_INDEX.md": "1d61bc47c3bb93489c2e7c1c00c37cb350d6e6892442edc33c6bb76c916f8dfa",
+        "peers/THREE/REPORT.md": "6f1ba84772b3d9ce56f450751547eed0ede7f4edd256c9a79baab174161b65f3",
+        "peers/THREE/RESULTS_INDEX.md": "9960d1789c5f79a09281cc3ab1d0896096f69854b466fe79a9ae5af13e97ed6b",
+        "peers/TWO/REPORT.md": "fd1a149e5468f030aad8b6fe110823520d39bf23f42474cc0ff7cd64aa1cbd82",
+        "peers/TWO/RESULTS_INDEX.md": "8e71572145d47d229a765b1770d0a78895ac5f5c830bf01cd64bb67c54ff752b"
+      },
+      "format": 1,
+      "id": "DRX-000120",
+      "license": "CC-BY-4.0",
+      "parents": [],
+      "title": "What must a strategy remember?"
+    },
+    {
+      "creator": "Sean Brady",
+      "field": "Mathematics and computation",
+      "files": {
+        "RESULTS_INDEX.json": "f3178a32f85e7a197827c71a047fac69a32044f51d53ec8af487dd40696fb1d8",
+        "RESULTS_INDEX.md": "cdc26d60467c9cf78a5da3368d4b1ed4476a1203f3d4614278fb066eed8cf445",
+        "SUMMARY.md": "9af54d81d1d25aa578493dd32bdf53641afd5bc68cec330d9e1641dc65542217",
+        "peers/FOUR/REPORT.md": "417aff3f5909b40211de652825b1319b8d11263f0d813ffee9cbb382871e081d",
+        "peers/FOUR/RESULTS_INDEX.md": "944500938fcf217c4044b10300d93ca3a559021eafe84e1b74d8078a1b706a70",
+        "peers/ONE/REPORT.md": "e376fc58a8acab1f28d8fb0677e8bfc7e2a0662ac3b0c2f66d659269d0772d57",
+        "peers/ONE/RESULTS_INDEX.md": "f5b2a64218752924c2d1e7beb14561c17da7f0001bea04ce3ad81b176e512c42",
+        "peers/THREE/REPORT.md": "fa4cce234062432ad45496deafe395eecb5972d65611eff169b884e8ed43830a",
+        "peers/THREE/RESULTS_INDEX.md": "3e79463aa10ea3e6b881da4b57ef3e2ec7478181b9b11f85a0b88bf8642cb479",
+        "peers/TWO/REPORT.md": "a221ac954da010341cceadf73fa0b6bc8da5223ff93eadeeba505317aa058774",
+        "peers/TWO/RESULTS_INDEX.md": "d2ebca6d164ab575a542dfa1e6c48863ecaae3050dfc39021c2cb526cacb3774"
+      },
+      "format": 1,
+      "id": "DRX-000121",
+      "license": "CC-BY-4.0",
+      "parents": [],
+      "title": "Can a Mersenne prime search use fewer operations?"
+    },
+    {
+      "creator": "Sean Brady",
+      "field": "Mathematics and computation",
+      "files": {
+        "RESULTS_INDEX.json": "9ba018b2513398143219f82ea4eb0eb032fe1d005ee3394181d0abca9f2d28ca",
+        "RESULTS_INDEX.md": "42ca5d28c3ff3ef61dac90a1390fe24e8b06d1a632cdf3ffc5a2b04627c1851d",
+        "SUMMARY.md": "558e36e81aa76a7f40f79ce64795b0a41aa3275871ec2ca116790bfdf690e4a9",
+        "peers/FOUR/REPORT.md": "2b54c52f8968adc08ec4993380b91aa02a11196afabca3e3bde13b089388a1bb",
+        "peers/FOUR/RESULTS_INDEX.md": "018697505d550d41c3185570148eb00b0e8a5bfb225630ac51a32585d40b48e2",
+        "peers/ONE/REPORT.md": "32b98e8e3a99113eb35c72a192cd58acaace2166bc661549c86d850550016869",
+        "peers/ONE/RESULTS_INDEX.md": "8dd150914be268a48bafc2dfd58c7dc384673dc48eaec79a35d7b5188303e922",
+        "peers/THREE/REPORT.md": "c383f87c6805bd4ebd84b11b66f7050a520cb6f9a7714bce9f1b6db97f282526",
+        "peers/THREE/RESULTS_INDEX.md": "34b071b49ad5c845bf0235885b90fc021cf222e350d0b4f4e6782bfd5ee665c6",
+        "peers/TWO/REPORT.md": "2f5641703f260dca610a6c31d83198fbc33e20aad09206fb1621c204b17ca0a9",
+        "peers/TWO/RESULTS_INDEX.md": "4482d7f69b9856d9b5179817b0b734b26d97dcf4943fdc04f046449e86cea907"
+      },
+      "format": 1,
+      "id": "DRX-000122",
+      "license": "CC-BY-4.0",
+      "parents": [],
+      "title": "How much can a single observation recover?"
+    },
+    {
+      "creator": "Sean Brady",
+      "field": "Mathematics and computation",
+      "files": {
+        "RESULTS_INDEX.json": "2b33b81d2ba53ee070870ad91f6e1cdfe2c938b23d06c460f359a04c39123c97",
+        "RESULTS_INDEX.md": "e7becc1c9dd3bc70daea1f76808bfb9390ab02eb49d36501ca21ccc691c05ebe",
+        "SUMMARY.md": "2c0716a2c2e86866412b141238e8c11a0b007a70f0b8e096f466ff7f34d63d06",
+        "peers/FOUR/REPORT.md": "0f2c2803946920523b5b416c87bfe7e824d55c85b1fa8d95d6c695df01029b0d",
+        "peers/FOUR/RESULTS_INDEX.md": "8825d7570f4ec0d83094c402aa7b950edb4d0127250b2162bb87b15e87d8c952",
+        "peers/ONE/REPORT.md": "cfc4ccd260717ec0a682e3163bacbc8273097a324c8959b31ab57ec539f40ded",
+        "peers/ONE/RESULTS_INDEX.md": "061b789f0885e9e58d6df26d2530ad1cc39c5e4bb03051940fe2380704f97afb",
+        "peers/THREE/REPORT.md": "feeaa81def35318348c59e07483b7170a94d27607e6f9886963cddabb65cccef",
+        "peers/THREE/RESULTS_INDEX.md": "a4421722dffcfb959f59e6fd2db8a3c53ab921c3b7a174868ec33ead7414d1c3",
+        "peers/TWO/REPORT.md": "9315024f6de541e10d5cc447bc474e093b8b77da4aaa20efb8dd321252dd6a3a",
+        "peers/TWO/RESULTS_INDEX.md": "9c68b932297e9f2cad4ac0de7c622eafb2d7722a3c8f336dc81467f3e55736a6"
+      },
+      "format": 1,
+      "id": "DRX-000123",
+      "license": "CC-BY-4.0",
+      "parents": [
+        "DRX-000122"
+      ],
+      "title": "What survives a turn, and which measurement comes next?"
+    },
+    {
+      "creator": "Sean Brady",
+      "field": "Mathematics and computation",
+      "files": {
+        "RESULTS_INDEX.json": "e56e99899b24e8014fe1d480e76d09df8fbf9370c1afb88e8ae50c187e2b50c9",
+        "RESULTS_INDEX.md": "732707303f2f492ab8f7cef64d97cc72efe1b687288096b7e4a14b54e3620af1",
+        "SUMMARY.md": "019218f31967cc3e6ad91b1dd47a137ff23d9fbd56f36a4fbdccc04582a498ca",
+        "peers/FOUR/REPORT.md": "bb0789b2bf20ae099c0a8d7835fc34b939a7ed843b4b6ae884a808961c483685",
+        "peers/FOUR/RESULTS_INDEX.md": "9676acc26d2af92e8b4f6e3d71f846e1663ba4853c4be5fd9c0678b511ce09e5",
+        "peers/ONE/REPORT.md": "ab0703cd182a04cb82179dad9df631c26840acc7a67c3186b39d142b2992b3c4",
+        "peers/ONE/RESULTS_INDEX.md": "e1f59297ec509f2bb19cbcb096a89f988314826a8988336c82349547d74c3b0c",
+        "peers/THREE/REPORT.md": "ff8d0b7c59959c31112c9ba331316d7d15d70bffd8bc87c226a384df9d89199f",
+        "peers/THREE/RESULTS_INDEX.md": "51484b942437f9d2a987bb785c9f070fed5c0716afc040e4beb8dac5137401d5",
+        "peers/TWO/REPORT.md": "464050fc39b2628af257999dd572a66469b75f815db4c5be8c20686b4b95db29",
+        "peers/TWO/RESULTS_INDEX.md": "aa1cd7642456e8afac7a151a9905e8923bded2735d41e82bcbbb6f39bde47bd7"
+      },
+      "format": 1,
+      "id": "DRX-000124",
+      "license": "CC-BY-4.0",
+      "parents": [
+        "DRX-000115",
+        "DRX-000116",
+        "DRX-000117",
+        "DRX-000118",
+        "DRX-000119",
+        "DRX-000120",
+        "DRX-000121",
+        "DRX-000122",
+        "DRX-000123"
+      ],
+      "title": "Which discoveries should become SAMcalc operations?"
+    },
+    {
+      "creator": "Sean Brady",
       "field": "Computation",
       "files": {
         "RESULTS_INDEX.json": "c2e31832661b5665aca05178d654296bb7bd554584c67fd625b6fb8149b8fdb7",

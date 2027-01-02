@@ -1,0 +1,22 @@
+{
+  "creator": "Sean Brady",
+  "field": "Mathematics and computation",
+  "files": {
+    "RESULTS_INDEX.json": "7aca3cf754390c38363d0ad68b9a0e517ad41f8e5ff637ca85d1d8dfd37906ae",
+    "RESULTS_INDEX.md": "c35ddf4a6f6c11db512149c32eefb9aef2934ff36b364ff6bc8f36b798e942bd",
+    "SUMMARY.md": "d5e3cdda8d2bffdacfad59edc79d1b0f782bb2d404a4352030c00fa01d00264d",
+    "peers/FOUR/REPORT.md": "4aa93492465c1487e38fdaa2ccfc47863aa1cc47111c48f379f8e2afa9682e0e",
+    "peers/FOUR/RESULTS_INDEX.md": "a47de144143714560697d6fee0b0836ea763f4a9bac5743d24ff548aedca01b0",
+    "peers/ONE/REPORT.md": "71217d874e977ea3f0fe1bb573cb8a0e45298ec8cf59354bc623000a5873d64e",
+    "peers/ONE/RESULTS_INDEX.md": "1d61bc47c3bb93489c2e7c1c00c37cb350d6e6892442edc33c6bb76c916f8dfa",
+    "peers/THREE/REPORT.md": "6f1ba84772b3d9ce56f450751547eed0ede7f4edd256c9a79baab174161b65f3",
+    "peers/THREE/RESULTS_INDEX.md": "9960d1789c5f79a09281cc3ab1d0896096f69854b466fe79a9ae5af13e97ed6b",
+    "peers/TWO/REPORT.md": "fd1a149e5468f030aad8b6fe110823520d39bf23f42474cc0ff7cd64aa1cbd82",
+    "peers/TWO/RESULTS_INDEX.md": "8e71572145d47d229a765b1770d0a78895ac5f5c830bf01cd64bb67c54ff752b"
+  },
+  "format": 1,
+  "id": "DRX-000120",
+  "license": "CC-BY-4.0",
+  "parents": [],
+  "title": "What must a strategy remember?"
+}

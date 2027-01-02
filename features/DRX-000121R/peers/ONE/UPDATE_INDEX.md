@@ -1,0 +1,1 @@
+Duck should retain symbol type and target partition with histogram exports. THREE-015 and FOUR-023 share a panel yet a layer-one miss costs H an additional 5 in CONNECTIONS.md. Keeping the LL split when known avoids ambiguous repricing at the cost of one extra count. Flag unknown splits explicitly.

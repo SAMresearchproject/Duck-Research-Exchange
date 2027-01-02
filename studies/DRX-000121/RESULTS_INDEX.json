@@ -1,0 +1,26 @@
+{
+  "entries": [
+    {
+      "heading": "# DRX-000121 · Can a Mersenne prime search use fewer operations?",
+      "line": 1
+    },
+    {
+      "heading": "## ONE · Verification work",
+      "line": 5
+    },
+    {
+      "heading": "## TWO · Lucas–Lehmer endpoint",
+      "line": 9
+    },
+    {
+      "heading": "## THREE · Screening budgets",
+      "line": 13
+    },
+    {
+      "heading": "## FOUR · Retaining the first divisor",
+      "line": 17
+    }
+  ],
+  "id": "DRX-000121",
+  "source": "RESULTS_INDEX.md"
+}

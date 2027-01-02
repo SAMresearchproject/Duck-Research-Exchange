@@ -1,0 +1,24 @@
+{
+  "creator": "Sean Brady",
+  "field": "Mathematics and computation",
+  "files": {
+    "RESULTS_INDEX.json": "2b33b81d2ba53ee070870ad91f6e1cdfe2c938b23d06c460f359a04c39123c97",
+    "RESULTS_INDEX.md": "e7becc1c9dd3bc70daea1f76808bfb9390ab02eb49d36501ca21ccc691c05ebe",
+    "SUMMARY.md": "2c0716a2c2e86866412b141238e8c11a0b007a70f0b8e096f466ff7f34d63d06",
+    "peers/FOUR/REPORT.md": "0f2c2803946920523b5b416c87bfe7e824d55c85b1fa8d95d6c695df01029b0d",
+    "peers/FOUR/RESULTS_INDEX.md": "8825d7570f4ec0d83094c402aa7b950edb4d0127250b2162bb87b15e87d8c952",
+    "peers/ONE/REPORT.md": "cfc4ccd260717ec0a682e3163bacbc8273097a324c8959b31ab57ec539f40ded",
+    "peers/ONE/RESULTS_INDEX.md": "061b789f0885e9e58d6df26d2530ad1cc39c5e4bb03051940fe2380704f97afb",
+    "peers/THREE/REPORT.md": "feeaa81def35318348c59e07483b7170a94d27607e6f9886963cddabb65cccef",
+    "peers/THREE/RESULTS_INDEX.md": "a4421722dffcfb959f59e6fd2db8a3c53ab921c3b7a174868ec33ead7414d1c3",
+    "peers/TWO/REPORT.md": "9315024f6de541e10d5cc447bc474e093b8b77da4aaa20efb8dd321252dd6a3a",
+    "peers/TWO/RESULTS_INDEX.md": "9c68b932297e9f2cad4ac0de7c622eafb2d7722a3c8f336dc81467f3e55736a6"
+  },
+  "format": 1,
+  "id": "DRX-000123",
+  "license": "CC-BY-4.0",
+  "parents": [
+    "DRX-000122"
+  ],
+  "title": "What survives a turn, and which measurement comes next?"
+}

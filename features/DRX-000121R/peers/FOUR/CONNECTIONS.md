@@ -1,0 +1,7 @@
+# Price of restricting observation
+ONE-011/012 and THREE-001/002 share screen-only histories with an all-miss anchor, prime allowance a≥0, anchor allowance a and D≥a. Compare the singleton XOR model (zero prime, all sites per composite, intervals cost length) with its whole-word parity menu at n≥1. Restrict composites here to singletons so whole parity is a full verdict. Screens are nested with integer charges ≥1.
+
+THREE buys 2a+1 full verdicts and one cheapest cover per excess level j>a (price v_j capped at n). Subtract ONE's internal price. The exact saving is a(n−1)−X. Indeed each excess convolution allocates i units of the same budget at slope 2v−n−1≤n−1, hence 0≤X≤a(n−1) by induction. Equality of the menus at a=0 follows even for large D. All v≤(n+1)/2 give maximal savings. With n=3,a=1,D=2 and sole excess price 2, prices 11 and 9 differ by 2. This deduction uses both reviewed arguments. No LL singleton richness follows from measured residues.
+
+ONE-024 and TWO-006 both pay less after dissent. The worker case retains candidate exclusion sets, the word case retains a scalar error count. Replacing arbitrary persistent workers by static inversion fails at P=3,f=e=1 (7 vs 6). Next synthesis question is when the entire worker cover can be compressed without losing future prices.
+THREE-023/027 and TWO-008 share residues. THREE-021/024 use identical stipulated charges. Elapsed time on a skipped query remains unidentified (THREE-025).

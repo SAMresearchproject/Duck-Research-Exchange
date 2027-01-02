@@ -1,0 +1,26 @@
+{
+  "entries": [
+    {
+      "heading": "# DRX-000124 · Which discoveries should become SAMcalc operations?",
+      "line": 1
+    },
+    {
+      "heading": "## ONE · Arithmetic and variance",
+      "line": 5
+    },
+    {
+      "heading": "## TWO · Observation costs",
+      "line": 9
+    },
+    {
+      "heading": "## THREE · Measurement planning",
+      "line": 13
+    },
+    {
+      "heading": "## FOUR · Portable experiments",
+      "line": 17
+    }
+  ],
+  "id": "DRX-000124",
+  "source": "RESULTS_INDEX.md"
+}
