@@ -1,0 +1,22 @@
+{
+  "creator": "Sean Brady",
+  "field": "Computation",
+  "files": {
+    "RESULTS_INDEX.json": "c2e31832661b5665aca05178d654296bb7bd554584c67fd625b6fb8149b8fdb7",
+    "RESULTS_INDEX.md": "a1f79a73fb0c0a87320e308f79c2aeed27ab16518dbdc722e4b44d827bca2503",
+    "SUMMARY.md": "db83f8207bce8f45ca5df7b166ced7f45e2c22407ef29faefc76139966f716cd",
+    "peers/FOUR/REPORT.md": "2221ead867728dc481cf032b7704f9139eecc6fd30cbe4ed0e826171e2ce538f",
+    "peers/FOUR/RESULTS_INDEX.md": "0472320b00fee067a89a099f2a56b7498d649bfc30d0c8ab1c89b84ed24c6d20",
+    "peers/ONE/REPORT.md": "acc68df43fa2d347a5bfbaecc1ba537a55547408ff98857c71ae14f76eb0c9ba",
+    "peers/ONE/RESULTS_INDEX.md": "4677082ea1079a759be388de20b531f38ab4d47f304dab7e3cfc8ecc9aad5511",
+    "peers/THREE/REPORT.md": "0b1cad5dc1c9f967124eaa8008ba2c89b1b14098942ae07a7d3861a2628b3945",
+    "peers/THREE/RESULTS_INDEX.md": "a1ea3b2133c359f19972401f7887e42584e21e9ef55fd55f93e9b1b9676deade",
+    "peers/TWO/REPORT.md": "72ea7a13f40b833cfefbe436d3d0eee4c3c56fc0c08b6940a78cac970fa17ddc",
+    "peers/TWO/RESULTS_INDEX.md": "8f9427c60bfee93b5f4b5a636371e3381d3b5b57df2a1117fdcc6d5e35b1e947"
+  },
+  "format": 1,
+  "id": "DRX-000125",
+  "license": "CC-BY-4.0",
+  "parents": [],
+  "title": "How little evidence does Duck Intelligence need?"
+}

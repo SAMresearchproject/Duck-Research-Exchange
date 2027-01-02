@@ -1,0 +1,6 @@
+- REPORT.md and responses.jsonl give measured intent, pilot and command outcomes. audit.py verifies both manifests and regenerates responses.jsonl, bytext.json and collisions.json. audit.log records hashes, timings and local execution.
+- Diagnostic.lean, lean.log, diagnostic.py cover four-label identification. See LEAN_INDEX.md.
+- predictions.md precedes local perturbations. pair.json and task.json with job.json are the native attempts. ONE_PAIR126.json and ONE_DIFF126.json preserve failures.
+- QUEUE.md contains unmeasured follow-ups.
+- policies.py and policies.log exhaust all 65 ordered policies, separating adaptive identification from teaching.
+- entropy.py checks order, subset and winner .return.json records against GEN5_ENTROPY task data.

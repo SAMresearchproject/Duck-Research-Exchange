@@ -1,0 +1,33 @@
+# FOUR evidence
+- PLAN.md, cases.py, cases.jsonl, freeze.sha256 — initial independent split.
+- oracle.py, versions.json, direct.json — private Duck CLI and UI receipts, core route failures.
+- snapshots/, predict.py, raw.jsonl, score.py, router.json, specialist.json — frozen rules and scored proposals.
+- context.py, context.json — guide cost, gate ablations, retry.
+- evidence_plan.md, evidence.py, evidence.json — command-bound receipt checks.
+- language.tsv, language.sha256, language.py, language_raw.json, stress.py, stress.json — fresh semantics panel.
+- scope.py, scope.json — targeted post-error repair.
+- sequence_plan.md, sequence.py, sequence_rows.json, sequence_direct.json — sequence transfer and private CLI receipts.
+- factorial.py, factorial.json — crossed punctuation and direction.
+- check.py, evidence.sha256 — run python3 -IB check.py from FOUR. Add --cli for full CLI rerun. seal.sh generated the manifest. Do not regenerate before checking saved evidence.
+- tokens.py, token_probe.json, token_panel.py, token_panel.json, token_panel.log — b11559 vocabulary-only token counts.
+- ternary_plan.md, ternary.py, ternary.json, ternary.log — exact fixed-probe checks.
+- pair.py, pair.json — equal-display pair controls.
+- census_plan.md, census.py, census.jsonl, census.log, deepcheck.py — display census and replay.
+- integration_plan.md, integration/, integration_test.py, integration_rows.json, followup.py, followup.json — follow-up completion.
+- Q3_PLAN.md, q3_cases.json, q3_tasks.json, q3_freeze.sha256, q3.py — prospective serial Qwen3 panel.
+- teaching_plan.md, teaching.py, teaching.json, shorter.py, shorter.json — exact policy elimination and positive length frontier.
+- replay_failed.log, replay.log — first extended replay redirected both input and output to an empty buffer. Adding an explicit no-save return fixed that test harness. Full CLI and extended verification passed.
+- enclosure_plan.md, enclosure.py, enclosure.json — original versus doubled trit scale.
+- extra_check.py, integration_check.py — replay synthetic teaching and dialogue.
+- demo_plan.md, demo.py, demo_tasks.json, serial.sha256 — paired Qwen3 demonstrations. q3_freeze.sha256 last entry identifies pre_demo/q3.py before parameterizing file prefixes.
+- q3_meta.json, q3_returns.jsonl, q3_score.py, q3_score.json, demo_meta.json, demo_returns.jsonl, model_check.py, measured.json — raw b11559 trials and timing. Replay analysis without inference via extra_check.py. The serial-infer scripts are provenance only and require an exclusive model slot and fresh output paths.
+- typed_plan.md, typed.py, typed.sha256, typed_tasks.json, typed_meta.json, typed_returns.jsonl, typed_score.py, typed_score.json, typed_measured.json — names-only follow-up. Use typed_score.json for semantic scores. typed_measured.json is for tokenizer accounting only.
+- order_plan.md, order.py, order.sha256, order_tasks.json, order_returns.jsonl, order_meta.json, order_score.py, order_score.json — fixed grammar, changed list order.
+- verify_models.py — validate the 56 archived Qwen3 responses, metadata and scores without loading tensors.
+- stage_plan.md, stage.sha256, stage_di.py, lessons.json, stage_test.py, stage_test.json — executable controlled-language learner, 545 decisions, 325 receipts.
+- lesson_plan.md, lesson_probe.py, lesson.sha256, two_tasks.json, two_returns.jsonl, reordered_tasks.json, reordered_returns.jsonl, lesson_score.py, lesson_score.json — matched demonstration count/order.
+- fraction_plan.md, fraction.sha256, fraction_probe.py, fraction_tasks.json, fraction_returns.jsonl, fraction_meta.json — three exact substitutions.
+- verify_lessons.py, stage_check.py, verify.sh — combined local replay. Current complete inference inventory is 75 calls (32 + 8 + 8 + 8 + 16 + 3).
+- verified_timing_failure.log and verified.log — the first combined check compared per-call ns literally. stage_check.py now excludes both ns and run_ns and still compares every label, field and receipt.
+- counts_check.py — independent reconciliation of reported cost and accuracy totals to raw evidence. Run by verify.sh.
+- handoff_verify.log — final deep run including score reconciliation passed. The run controller appends peer notes to outbox.jsonl. Posting the verification note changed its checksum, so the final manifest excludes this mutable transport log.

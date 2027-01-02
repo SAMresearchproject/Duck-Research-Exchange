@@ -1,0 +1,11 @@
+# Measured results
+- T1 audit.py → rows.json, totals, parents.json. Historical and current outcomes including all invalid completions. Frozen inputs listed in ../../../READY and ../../../SHA256SUMS.
+- T2 gate.py → gated.json and validation.log. Proposal validity, authorization and gate timings on the exposed panel.
+- T3 predictions.md and frozen → replay.py → receipts.json and replay.log. Private execution, altered operands, erasure diagnostic and duplicate verification.
+- T4 independent.py → independent.log. Parent pilot and exhaustive finite word checks.
+- T5 queue.json. Unmeasured model interventions. Send only text with the corresponding frozen decoding configuration if later authorized.
+- T6 minimum.plan, minimum.freeze, minimum.py and minimum.log. Retrospective validator subset search with synthetic additions.
+- T7 Erasure.lean and lean.log. Machine-checked channel counterexample.
+- T8 information.py → information.log and G/R/J.json. Run native returns G.return, R.return, J.return. python3 bounds.py → bounds.log. No declared engine controls.
+- T9 asymmetric.plan and witness.plan with corresponding .freeze digests. Run asymmetric.py and witness.py for private results in corresponding JSON files. These fixtures expand the diagnostics only, outside gate.py's original approval list.
+- T10 history.py → history.log. Historical b11559 counters from the 32 parent source files verified against parents.json.

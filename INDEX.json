@@ -469,6 +469,52 @@
         "DRX-000118"
       ],
       "title": "How much information does an observation preserve?"
+    },
+    {
+      "creator": "Sean Brady",
+      "field": "Computation",
+      "files": {
+        "RESULTS_INDEX.json": "c2e31832661b5665aca05178d654296bb7bd554584c67fd625b6fb8149b8fdb7",
+        "RESULTS_INDEX.md": "a1f79a73fb0c0a87320e308f79c2aeed27ab16518dbdc722e4b44d827bca2503",
+        "SUMMARY.md": "db83f8207bce8f45ca5df7b166ced7f45e2c22407ef29faefc76139966f716cd",
+        "peers/FOUR/REPORT.md": "2221ead867728dc481cf032b7704f9139eecc6fd30cbe4ed0e826171e2ce538f",
+        "peers/FOUR/RESULTS_INDEX.md": "0472320b00fee067a89a099f2a56b7498d649bfc30d0c8ab1c89b84ed24c6d20",
+        "peers/ONE/REPORT.md": "acc68df43fa2d347a5bfbaecc1ba537a55547408ff98857c71ae14f76eb0c9ba",
+        "peers/ONE/RESULTS_INDEX.md": "4677082ea1079a759be388de20b531f38ab4d47f304dab7e3cfc8ecc9aad5511",
+        "peers/THREE/REPORT.md": "0b1cad5dc1c9f967124eaa8008ba2c89b1b14098942ae07a7d3861a2628b3945",
+        "peers/THREE/RESULTS_INDEX.md": "a1ea3b2133c359f19972401f7887e42584e21e9ef55fd55f93e9b1b9676deade",
+        "peers/TWO/REPORT.md": "72ea7a13f40b833cfefbe436d3d0eee4c3c56fc0c08b6940a78cac970fa17ddc",
+        "peers/TWO/RESULTS_INDEX.md": "8f9427c60bfee93b5f4b5a636371e3381d3b5b57df2a1117fdcc6d5e35b1e947"
+      },
+      "format": 1,
+      "id": "DRX-000125",
+      "license": "CC-BY-4.0",
+      "parents": [],
+      "title": "How little evidence does Duck Intelligence need?"
+    },
+    {
+      "creator": "Sean Brady",
+      "field": "Computation",
+      "files": {
+        "RESULTS_INDEX.json": "2b2f7dded05210c0ffa880f88cf6a51f8653063b7d1ae877780aaaecb9511370",
+        "RESULTS_INDEX.md": "59f02df25be6c716e3259a8805e256e7e04b29380e87012d6493eabf00de4a3d",
+        "SUMMARY.md": "f090061c1454b99122801cdea8f53d3ead2ccde34c5eecf643ecac582ca5bde0",
+        "peers/FOUR/REPORT.md": "8893cfe14c9cec12d563808a53431b3c175742f05519b7483da904e47b132596",
+        "peers/FOUR/RESULTS_INDEX.md": "3338d03d476002707ba6d3fdf626426ebec5441cdb49daa9f6391a346e207d5f",
+        "peers/ONE/REPORT.md": "47e319086207720197d550fb2add855d04a71b8eedfb19c251c5fcd374fe54d1",
+        "peers/ONE/RESULTS_INDEX.md": "f9a03cd098b23a1ca4fe0b5042d06c283fc5bb8a0d722c0761dbc4b657b94080",
+        "peers/THREE/REPORT.md": "2ae54dd008cb74bc699da7851a58a391ea4c2b66d0f76342304361eb55f5a113",
+        "peers/THREE/RESULTS_INDEX.md": "80a78a7ff8bb52bf962dab0ea7b0e835ce66089c72717c5c1cf3c6dab5a1c09b",
+        "peers/TWO/REPORT.md": "0d4278eddbb390ea22f30382fad94e54fd8f006753920dc512d797c1724ca029",
+        "peers/TWO/RESULTS_INDEX.md": "32d21ac90c1966b56ad6c04620e163878d9f1deb457b503de568c40eb333650d"
+      },
+      "format": 1,
+      "id": "DRX-000126",
+      "license": "CC-BY-4.0",
+      "parents": [
+        "DRX-000125"
+      ],
+      "title": "How many lessons does a computational decision need?"
     }
   ]
 }

@@ -1,0 +1,3 @@
+# DI priority 1
+
+R-TWO-001–003, THREE-001–006, parent UPDATE_INDEX.md items 1–3. Require a whole-request authorization and typed binding before lookup. Fail fixture period3_0 proposes period 9 2 with deletion and must ABSTAIN even on a warm hit. Pass period0_0 for the same command without deletion. Clarify missing low trits. Pin source, family, named budgets, stage string and ordered channels including ? before execution. Compare full word, residuals and feasibility. score.log:24–43 and finite.log:1–10 supply tests. This blocks command collisions at the cost of more cache entries and review for unfamiliar wording. Keep teacher proposals separate until approved.

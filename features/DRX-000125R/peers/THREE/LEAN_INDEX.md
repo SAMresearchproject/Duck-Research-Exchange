@@ -1,0 +1,6 @@
+# Lean Machine
+Parent ONE/LEAN_INDEX.md:2 has no Lean artifacts. No checked declarations or axiom output. All below are proposals.
+
+* R-THREE-001 ONE-002/003. Start with fiber_const: for observation o : X → Y and target t : X → Z, with Z inhabited, (∃ g, t = g ∘ o) ↔ ∀ x y, o x = o y → t x = t y. Choose one preimage on range and default elsewhere using classical choice. Smallest next lemma is the forward implication by congruence. Apply to field restrictions with three witness pairs and m=d+A, L=d−h, h=rank=length weights, rank determined by samples. General realization needs rational Vandermonde independence.
+* R-THREE-003 ONE-005. For naturals 1≤m≤n, h≤d≤m, rank C(m+2,3)−1+C(d+1,2)+h bijects triples onto Fin (C(n+3,3)−1). First establish consecutive d-block endpoints by Pascal, then m blocks. Receipt realization is separate.
+* R-THREE-005 ONE-009. Restrict policies to duplicate-free lists over four routes, outputs first enabled or none, enabled iff required bit subset. For independent intent pair (P,LPHW), no set of fewer than six single-intent labeled masks isolates it. Prove deletion of a never-selected entry preserves observed labels, then explicit one-example alternatives. Use fiber_const for numeric collapse. No stage inversion declaration in parent ONE.

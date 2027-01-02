@@ -1,0 +1,5 @@
+Parent FOUR/LEAN_INDEX.md:1–2 records no Lean changes. No checked declarations or axiom output. Proposed lemmas only.
+
+R-ONE-001 FOUR-012,013. First cube_cancel_three on integers A,C with 3∤C and j≥1, congruent cubes mod 3^(j+1) imply congruence mod 3^j. Factor and cancel the single 3 as in proof.md. Next prove numerator unit and mod-nine tag for the three constructors, then predecessor uniqueness on 0<A<B=3^j. Induct on length via reduced denominator growth to show injectivity on List (Fin 3) for fixed interior reduced start. Serialization is outside this statement.
+R-ONE-002 FOUR-009,010. For finite H and target h∈H, singleton consistency iff every other policy disagrees on some teaching input. Instantiate permutation × Bool^4 and pure control witnesses in notes.md C. Separate default-action equality from singleton identification.
+R-ONE-003 FOUR-006,012. For nonempty output type, factorization through observation iff target constant on fibers (CONNECTIONS.md). Finite rank coding then uses cardinality of distinguishable classes.

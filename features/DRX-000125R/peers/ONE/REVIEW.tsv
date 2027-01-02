@@ -1,0 +1,14 @@
+FOUR-001	checked	REPORT.md:1-2	Heading has no separate numerical claim. Mapped all 13 following sections to parent evidence	notes.md E and RESULTS_INDEX.md
+FOUR-002	checked	REPORT.md:3-12	Reconcile summaries against 009–013 and UPDATE_INDEX.md	audit.log serial.log proof.md and notes.md C–D. Exact versus displayed separated
+FOUR-003	checked	REPORT.md:13-25	Compare canonical labels, transfer subset and UI receipts against raw proposals	panels.log lines 1–10 and notes.md A. 13 and 12 hits, four invalid specialist commands
+FOUR-004	corrected	REPORT.md:26-40	Separate retry attempts from decisions and read cost from payload	panels.log lines 15–20 and notes.md A. 35 extra attempts, 0.435 ms per hit
+FOUR-005	checked	REPORT.md:41-55	Sum retained tokenizer measurements, separate context ceiling from modeled billing	panels.log lines 15–20 and notes.md A. 20596 minimum full request
+FOUR-006	checked	REPORT.md:56-61	Jordan orbit dimension and authentic opposite loss swap	panels.py evidence block and panels.log 21–26. Bound 96, raw 64
+FOUR-007	checked	REPORT.md:62-76	Measure final command after ticket rather than first action	panels.log 27–33 and notes.md B. 15 to 36 completions
+FOUR-008	checked	REPORT.md:77-87	Compare held-out semantics with valid proposals	panels.log 11–14 and notes.md B. Both 2/20
+FOUR-009	checked	REPORT.md:88-101	Two pure controls hide permutation. Repetition and two names require three digits	notes.md C, panels.log teaching masks and audit.log. Unique policy
+FOUR-010	checked	REPORT.md:102-126	Exhaustive four-name product and private replay excluding timing	audit.py and audit.log 1–2, notes.md C. All 545 including 325 receipts
+FOUR-011	checked	REPORT.md:127-188	Rescore 75 archived replies including typed order, lesson order and fraction interventions	serial.py serial.log notes.md D. Two valid missing starts
+FOUR-012	checked	REPORT.md:189-206	Leading two coefficients recover first letter. Rank count and crossed punctuation	proof.md and panels.log sequence, factorial, direct. 27 distinct at each start
+FOUR-013	checked	REPORT.md:207-240	Unit cube lifting, denominator induction, full display replay and enclosure separation	proof.md audit.py audit.log panels.log 68–72. Additional mixed-length ties
+FOUR-014	checked	REPORT.md:241-245	Trace replay scripts, excluded timings and deep logs	notes.md E and audit.log. Extension 55767 matched

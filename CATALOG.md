@@ -21,3 +21,5 @@
 | [DRX-000117](studies/DRX-000117/SUMMARY.md) | Mathematics | [You Don’t Know What You Don’t Know](studies/DRX-000117/RESULTS_INDEX.md) | — |
 | [DRX-000118](studies/DRX-000118/SUMMARY.md) | Mathematics | [The Riemann hypothesis and the discovery of new mathematics](studies/DRX-000118/RESULTS_INDEX.md) | — |
 | [DRX-000119](studies/DRX-000119/SUMMARY.md) | Mathematics | [How much information does an observation preserve?](studies/DRX-000119/RESULTS_INDEX.md) | [DRX-000116](studies/DRX-000116/SUMMARY.md), [DRX-000117](studies/DRX-000117/SUMMARY.md), [DRX-000118](studies/DRX-000118/SUMMARY.md) |
+| [DRX-000125](studies/DRX-000125/SUMMARY.md) | Computation | [How little evidence does Duck Intelligence need?](studies/DRX-000125/RESULTS_INDEX.md) | — |
+| [DRX-000126](studies/DRX-000126/SUMMARY.md) | Computation | [How many lessons does a computational decision need?](studies/DRX-000126/RESULTS_INDEX.md) | [DRX-000125](studies/DRX-000125/SUMMARY.md) |

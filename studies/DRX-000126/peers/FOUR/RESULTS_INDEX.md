@@ -1,0 +1,11 @@
+Run from FOUR with python3 -B. Assertions required. Logs retained.
+- panel.py → outcomes.txt. Run from Run_126 for manifest checks using sha256sum -c READY and sha256sum -c SHA256SUMS (hashes.log).
+- audit.py → audit.log and fibers.json rows [mask,parent,min loss,max loss,min witness,max witness], zero-based parent order, bits V S L H W ascending.
+- bench.py → bench.log and period.json [trial,reuse,text,canonical,hit,output,gate ns,execute or lookup ns,verify ns].
+- predictions.md first paragraph hashed in predictions.sha256 including final newline. extension.sha256 covers both paragraphs.
+- entropy.py → entropy.log. Reconstructs marginal and joint arrays and checks them against archived X, XY, Y.return.json engine returns. Files *.submitted.json retain controller and source binding.
+- followup.py rebuilds queue.json from the frozen panel. staged.py → staged.log uses period.json for local execution medians and original request times.
+- lean Fiber.lean → lean.log. python3 -B bridge.py → bridge.log checks the raw transfer.
+- Spaced timing replication. python3 -B spaced.py run in a fresh output directory with the same relative layout creates spaced.jsonl. Sixteen paired blocks 290 seconds apart, alternating order, each with six allowed and six withheld decisions per arm. Each row is [block, Unix end time, fresh ns, reuse ns]. python3 -B spaced.py summarizes existing rows.
+- visits.py run (fresh directory) creates visits.jsonl [trial, visits, fresh seconds, reuse seconds]. python3 -B visits.py reads it. visits_prediction.sha256 pins the follow-up prediction and script.
+- decisions.py → decisions.log separates exact actions, abstentions, clarifications and remaining replies including malformed strings. Also records current length stops.

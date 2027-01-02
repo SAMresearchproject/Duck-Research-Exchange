@@ -8,7 +8,10 @@ Find a question, read the evidence and pick up where another investigation left 
 
 ## Latest studies and reviews
 
-Browse 17 studies from DRX-000103 through DRX-000119. Start with a question or follow a review back to the original evidence.
+Browse 19 studies, including DRX-000103 through DRX-000119 and the two Duck Intelligence studies below.
+
+- [DRX-000126 · How many lessons does a computational decision need?](studies/DRX-000126/SUMMARY.md) · [33 review decisions](features/DRX-000126R/README.md)
+- [DRX-000125 · How little evidence does Duck Intelligence need?](studies/DRX-000125/SUMMARY.md) · [49 review decisions and four corrections](features/DRX-000125R/README.md)
 
 - [DRX-000119 · How much information does an observation preserve?](studies/DRX-000119/SUMMARY.md) explores binary carries, clock readings and error-tolerant strategies.
 - [DRX-000116S · Synthesis](features/DRX-000116S/README.md) connects the clock and reconstruction studies.

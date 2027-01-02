@@ -1,0 +1,19 @@
+- REPORT.md contains results and boundaries.
+- corpus.py and corpus.jsonl contain authored examples and expected labels.
+- fit.py, pred.py, their JSON submissions and .return files retain Duck CART evidence.
+- specialist.py, check.py, first.log, scores.json and sources.sha256 retain original predictions, timing and UI receipts.
+- repair.py, v2.py, repair_cases.jsonl and repair.log retain the independent failures and revision.
+- stress.py, stress.jsonl, summarize.py cover fresh generated role perturbations.
+- ablate.py, SafeOnly, CompleteSlots, ThreeRows submissions and returns, gates.py and gates.log document training ablations and finite identification.
+- language.tsv copied from FOUR, scope.py, scope.jsonl and v3.py cover request scope.
+- packets.py and requests.jsonl are pending teacher requests. reject.py and validator.jsonl are synthetic acceptance controls.
+- bounded.py and boundtest.py compare a restricted grammar on one.tsv plus saved and fresh rows in bound.jsonl.
+- budget.py, tokens_four.py, budget.jsonl retain the vocabulary-only Qwen3 counts.
+- Q3_PLAN.md, prospective.jsonl, probe.py, identity.json and q3_*.json retain actual Qwen3 inference, separate from Qwen4 requests. score_probe.py, panel0.json, panel1.json, probe.log, validate_probe.py, review0.json, review1.json and review.log record scoring and reviewed replay. output_tokens.py and output_tokens.jsonl count normalized responses.
+- teacher.sha256 pins the two unavailable-teacher logs and empty output.
+- salvage.py and salvage.log give local repair counts and exact modal-label ceilings.
+- dispatch.py is the runnable four-family prototype. dispatch_test.py replays dispatch.jsonl.
+- COPY_PLAN.md, counter.py, counter_plan.jsonl, cf_*.json, counter_check.py and counter.log retain the matched values intervention. No further inference is needed to replay.
+- ORDER_PLAN.md, order.py, order_plan.jsonl, order.log and order_*0.json retain the matched order swap.
+- EXTEND_PLAN.md, extend.py, extend_plan.jsonl, extend.log, all order_*.json, audit_order.py, order_audit.log, follow_tokens.py and follow_tokens.jsonl complete the order panel.
+- audit_panel.py and audit_panel.log verify saved response text and tokenizer bindings for all 52 Qwen3 calls.
