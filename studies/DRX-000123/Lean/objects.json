@@ -1,0 +1,3461 @@
+{
+  "R123.stableOK": {
+    "origin": "123/ONE-034",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Archive.lean#L67",
+    "group": "LM12-Archive",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Archive",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "R123.stableOK : R123.stable = true",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "R123.stableOK._native.native_decide.ax_1_1"
+    ],
+    "line": 2397,
+    "audit_output": "'R123.stableOK' depends on axioms: [propext, Classical.choice, Quot.sound, R123.stableOK._native.native_decide.ax_1_1]"
+  },
+  "R123.testOK": {
+    "origin": "123/ONE-034",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Archive.lean#L68",
+    "group": "LM12-Archive",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Archive",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "R123.testOK : (List.range 3).all R123.test = true",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "R123.testOK._native.native_decide.ax_1_1"
+    ],
+    "line": 2399,
+    "audit_output": "'R123.testOK' depends on axioms: [propext, Classical.choice, Quot.sound, R123.testOK._native.native_decide.ax_1_1]"
+  },
+  "R123.stepOK": {
+    "origin": "123/ONE-034",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Archive.lean#L71",
+    "group": "LM12-Archive",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Archive",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "R123.stepOK : ((List.range 8192).all fun x => decide (R123.step x < 8192)) = true",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "R123.stepOK._native.native_decide.ax_1_1"
+    ],
+    "line": 2401,
+    "audit_output": "'R123.stepOK' depends on axioms: [propext, Classical.choice, Quot.sound, R123.stepOK._native.native_decide.ax_1_1]"
+  },
+  "R123.step_lt": {
+    "origin": "123/ONE-034",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Archive.lean#L72",
+    "group": "LM12-Archive",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Archive",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "R123.step_lt (x : ℕ) (hx : x < 8192) : R123.step x < 8192",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "R123.stepOK._native.native_decide.ax_1_1"
+    ],
+    "line": 2403,
+    "audit_output": "'R123.step_lt' depends on axioms: [propext, Classical.choice, Quot.sound, R123.stepOK._native.native_decide.ax_1_1]"
+  },
+  "R123.walk_lt": {
+    "origin": "123/ONE-034",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Archive.lean#L74",
+    "group": "LM12-Archive",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Archive",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "R123.walk_lt (x : ℕ) (hx : x < 8192) (n : ℕ) : R123.walk n x < 8192",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "R123.stepOK._native.native_decide.ax_1_1"
+    ],
+    "line": 2405,
+    "audit_output": "'R123.walk_lt' depends on axioms: [propext, Classical.choice, Quot.sound, R123.stepOK._native.native_decide.ax_1_1]"
+  },
+  "R123.walk_add": {
+    "origin": "123/ONE-034",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Archive.lean#L78",
+    "group": "LM12-Archive",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Archive",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "R123.walk_add (a b x : ℕ) : R123.walk (a + b) x = R123.walk b (R123.walk a x)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2407,
+    "audit_output": "'R123.walk_add' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "R123.retreat": {
+    "origin": "123/ONE-034",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Archive.lean#L83",
+    "group": "LM12-Archive",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Archive",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "R123.retreat (x : ℕ) (hx : x < 8192) (n : ℕ) : R123.undo[R123.walk (20 + n + 1) x]! = R123.walk (20 + n) x",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "R123.stableOK._native.native_decide.ax_1_1",
+      "R123.stepOK._native.native_decide.ax_1_1"
+    ],
+    "line": 2409,
+    "audit_output": "'R123.retreat' depends on axioms: [propext, Classical.choice, Quot.sound, R123.stableOK._native.native_decide.ax_1_1, R123.stepOK._native.native_decide.ax_1_1]"
+  },
+  "R123.state": {
+    "origin": "123/ONE-034",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Archive.lean#L89",
+    "group": "LM12-Archive",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Archive",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "R123.state (k x n : ℕ) : (R123.run k x n).1 = R123.walk n x",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2415,
+    "audit_output": "'R123.state' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "R123.freeze": {
+    "origin": "123/ONE-034",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Archive.lean#L94",
+    "group": "LM12-Archive",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Archive",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "R123.freeze (k x n : ℕ) : (R123.run k x (20 + n)).2 = (R123.run k x 20).2",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2417,
+    "audit_output": "'R123.freeze' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "R123.read20": {
+    "origin": "123/ONE-034",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Archive.lean#L103",
+    "group": "LM12-Archive",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Archive",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "R123.read20 (k x : ℕ) (hk : k < 3) (hx : x < 8192) : (R123.table (R123.key k))[R123.key k x]! = x",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "R123.testOK._native.native_decide.ax_1_1"
+    ],
+    "line": 2419,
+    "audit_output": "'R123.read20' depends on axioms: [propext, Classical.choice, Quot.sound, R123.testOK._native.native_decide.ax_1_1]"
+  },
+  "R123.archive": {
+    "origin": "123/ONE-034",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Archive.lean#L108",
+    "group": "LM12-Archive",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Archive",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "R123.archive (k x y h : ℕ) (hk : k < 3) (hx : x < 8192) (hy : y < 8192) (ph : k = 0 ∨ R123.phase x = R123.phase y)\n  (he : R123.run k x h = R123.run k y h) : x = y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "R123.stableOK._native.native_decide.ax_1_1",
+      "R123.stepOK._native.native_decide.ax_1_1",
+      "R123.testOK._native.native_decide.ax_1_1"
+    ],
+    "line": 2421,
+    "audit_output": "'R123.archive' depends on axioms: [propext, Classical.choice, Quot.sound, R123.stableOK._native.native_decide.ax_1_1, R123.stepOK._native.native_decide.ax_1_1, R123.testOK._native.native_decide.ax_1_1]"
+  },
+  "R123.lower39": {
+    "origin": "123/ONE-034",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Archive.lean#L148",
+    "group": "LM12-Archive",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Archive",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "R123.lower39 :\n  R123.witness\n      (have x :=\n        have x :=\n          have x := [7306, 7314, 7316, 7336, 7361];\n          7224 :: 7237 :: 7249 :: 7252 :: 7272 :: x;\n        have x := 5282 :: 5313 :: 5314 :: 7190 :: 7196 :: x;\n        5176 :: 5187 :: 5217 :: 5251 :: 5254 :: x;\n      have x :=\n        have x := 3234 :: 3240 :: 3265 :: 5142 :: 5148 :: x;\n        3124 :: 3141 :: 3153 :: 3156 :: 3218 :: x;\n      have x := 1091 :: 1097 :: 1155 :: 1172 :: 3116 :: x;\n      1052 :: 1065 :: 1068 :: 1076 :: x)\n      39 false =\n    true",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "R123.lower39._native.native_decide.ax_1_1"
+    ],
+    "line": 2429,
+    "audit_output": "'R123.lower39' depends on axioms: [propext, Classical.choice, Quot.sound, R123.lower39._native.native_decide.ax_1_1]"
+  },
+  "R123.lower13": {
+    "origin": "123/ONE-034",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Archive.lean#L149",
+    "group": "LM12-Archive",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Archive",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "R123.lower13 :\n  R123.witness [2110, 2135, 2141, 2155, 2157, 2222, 2234, 2236, 2247, 2251, 2259, 2261, 2282] 13 true = true",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "R123.lower13._native.native_decide.ax_1_1"
+    ],
+    "line": 2445,
+    "audit_output": "'R123.lower13' depends on axioms: [propext, Classical.choice, Quot.sound, R123.lower13._native.native_decide.ax_1_1]"
+  },
+  "R123.finiteWidth": {
+    "origin": "123/ONE-034",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Archive.lean#L156",
+    "group": "LM12-Archive",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Archive",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "R123.finiteWidth : (List.range 3).all R123.widthTest = true",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "R123.finiteWidth._native.native_decide.ax_1_1"
+    ],
+    "line": 2448,
+    "audit_output": "'R123.finiteWidth' depends on axioms: [propext, Classical.choice, Quot.sound, R123.finiteWidth._native.native_decide.ax_1_1]"
+  },
+  "R123.capacity": {
+    "origin": "123/ONE-034",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Archive.lean#L157",
+    "group": "LM12-Archive",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Archive",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "R123.capacity (k x h : ℕ) (hk : k < 3) (hx : x < 8192) : (R123.run k x h).2 < R123.width k",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "R123.finiteWidth._native.native_decide.ax_1_1"
+    ],
+    "line": 2453,
+    "audit_output": "'R123.capacity' depends on axioms: [propext, Classical.choice, Quot.sound, R123.finiteWidth._native.native_decide.ax_1_1]"
+  },
+  "Sparse123.stableOK": {
+    "origin": "123/ONE-054",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Sparse.lean#L70",
+    "group": "LM12-Sparse",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Sparse",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Sparse123.stableOK : Sparse123.stable = true",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Sparse123.stableOK._native.native_decide.ax_1_1"
+    ],
+    "line": 2458,
+    "audit_output": "'Sparse123.stableOK' depends on axioms: [propext, Classical.choice, Quot.sound, Sparse123.stableOK._native.native_decide.ax_1_1]"
+  },
+  "Sparse123.testOK": {
+    "origin": "123/ONE-054",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Sparse.lean#L71",
+    "group": "LM12-Sparse",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Sparse",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Sparse123.testOK : (List.range 3).all Sparse123.test = true",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Sparse123.testOK._native.native_decide.ax_1_1"
+    ],
+    "line": 2463,
+    "audit_output": "'Sparse123.testOK' depends on axioms: [propext, Classical.choice, Quot.sound, Sparse123.testOK._native.native_decide.ax_1_1]"
+  },
+  "Sparse123.stepOK": {
+    "origin": "123/ONE-054",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Sparse.lean#L74",
+    "group": "LM12-Sparse",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Sparse",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Sparse123.stepOK : ((List.range 8192).all fun x => decide (Sparse123.step x < 8192)) = true",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Sparse123.stepOK._native.native_decide.ax_1_1"
+    ],
+    "line": 2468,
+    "audit_output": "'Sparse123.stepOK' depends on axioms: [propext, Classical.choice, Quot.sound, Sparse123.stepOK._native.native_decide.ax_1_1]"
+  },
+  "Sparse123.step_lt": {
+    "origin": "123/ONE-054",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Sparse.lean#L75",
+    "group": "LM12-Sparse",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Sparse",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Sparse123.step_lt (x : ℕ) (hx : x < 8192) : Sparse123.step x < 8192",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Sparse123.stepOK._native.native_decide.ax_1_1"
+    ],
+    "line": 2473,
+    "audit_output": "'Sparse123.step_lt' depends on axioms: [propext, Classical.choice, Quot.sound, Sparse123.stepOK._native.native_decide.ax_1_1]"
+  },
+  "Sparse123.walk_lt": {
+    "origin": "123/ONE-054",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Sparse.lean#L77",
+    "group": "LM12-Sparse",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Sparse",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Sparse123.walk_lt (x : ℕ) (hx : x < 8192) (n : ℕ) : Sparse123.walk n x < 8192",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Sparse123.stepOK._native.native_decide.ax_1_1"
+    ],
+    "line": 2478,
+    "audit_output": "'Sparse123.walk_lt' depends on axioms: [propext, Classical.choice, Quot.sound, Sparse123.stepOK._native.native_decide.ax_1_1]"
+  },
+  "Sparse123.walk_add": {
+    "origin": "123/ONE-054",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Sparse.lean#L81",
+    "group": "LM12-Sparse",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Sparse",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Sparse123.walk_add (a b x : ℕ) : Sparse123.walk (a + b) x = Sparse123.walk b (Sparse123.walk a x)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2483,
+    "audit_output": "'Sparse123.walk_add' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Sparse123.retreat": {
+    "origin": "123/ONE-054",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Sparse.lean#L86",
+    "group": "LM12-Sparse",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Sparse",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Sparse123.retreat (x : ℕ) (hx : x < 8192) (n : ℕ) :\n  Sparse123.undo[Sparse123.walk (20 + n + 1) x]! = Sparse123.walk (20 + n) x",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Sparse123.stableOK._native.native_decide.ax_1_1",
+      "Sparse123.stepOK._native.native_decide.ax_1_1"
+    ],
+    "line": 2485,
+    "audit_output": "'Sparse123.retreat' depends on axioms: [propext, Classical.choice, Quot.sound, Sparse123.stableOK._native.native_decide.ax_1_1, Sparse123.stepOK._native.native_decide.ax_1_1]"
+  },
+  "Sparse123.state": {
+    "origin": "123/ONE-054",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Sparse.lean#L92",
+    "group": "LM12-Sparse",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Sparse",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Sparse123.state (k x n : ℕ) : (Sparse123.run k x n).1 = Sparse123.walk n x",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2492,
+    "audit_output": "'Sparse123.state' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Sparse123.freeze": {
+    "origin": "123/ONE-054",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Sparse.lean#L97",
+    "group": "LM12-Sparse",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Sparse",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Sparse123.freeze (k x n : ℕ) : (Sparse123.run k x (20 + n)).2 = (Sparse123.run k x 20).2",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2494,
+    "audit_output": "'Sparse123.freeze' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Sparse123.read20": {
+    "origin": "123/ONE-054",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Sparse.lean#L106",
+    "group": "LM12-Sparse",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Sparse",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Sparse123.read20 (k x : ℕ) (hk : k < 3) (hx : x < 8192) : (Sparse123.table (Sparse123.key k))[Sparse123.key k x]! = x",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Sparse123.testOK._native.native_decide.ax_1_1"
+    ],
+    "line": 2496,
+    "audit_output": "'Sparse123.read20' depends on axioms: [propext, Classical.choice, Quot.sound, Sparse123.testOK._native.native_decide.ax_1_1]"
+  },
+  "Sparse123.archive": {
+    "origin": "123/ONE-054",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Sparse.lean#L111",
+    "group": "LM12-Sparse",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Sparse",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Sparse123.archive (k x y h : ℕ) (hk : k < 3) (hx : x < 8192) (hy : y < 8192)\n  (ph : k = 0 ∨ Sparse123.phase x = Sparse123.phase y) (he : Sparse123.run k x h = Sparse123.run k y h) : x = y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Sparse123.stableOK._native.native_decide.ax_1_1",
+      "Sparse123.stepOK._native.native_decide.ax_1_1",
+      "Sparse123.testOK._native.native_decide.ax_1_1"
+    ],
+    "line": 2501,
+    "audit_output": "'Sparse123.archive' depends on axioms: [propext, Classical.choice, Quot.sound, Sparse123.stableOK._native.native_decide.ax_1_1, Sparse123.stepOK._native.native_decide.ax_1_1, Sparse123.testOK._native.native_decide.ax_1_1]"
+  },
+  "Sparse123.lower39": {
+    "origin": "123/ONE-054",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Sparse.lean#L151",
+    "group": "LM12-Sparse",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Sparse",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Sparse123.lower39 :\n  Sparse123.witness\n      (have x :=\n        have x :=\n          have x := [7306, 7314, 7316, 7336, 7361];\n          7224 :: 7237 :: 7249 :: 7252 :: 7272 :: x;\n        have x := 5282 :: 5313 :: 5314 :: 7190 :: 7196 :: x;\n        5176 :: 5187 :: 5217 :: 5251 :: 5254 :: x;\n      have x :=\n        have x := 3234 :: 3240 :: 3265 :: 5142 :: 5148 :: x;\n        3124 :: 3141 :: 3153 :: 3156 :: 3218 :: x;\n      have x := 1091 :: 1097 :: 1155 :: 1172 :: 3116 :: x;\n      1052 :: 1065 :: 1068 :: 1076 :: x)\n      39 false =\n    true",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Sparse123.lower39._native.native_decide.ax_1_1"
+    ],
+    "line": 2509,
+    "audit_output": "'Sparse123.lower39' depends on axioms: [propext, Classical.choice, Quot.sound, Sparse123.lower39._native.native_decide.ax_1_1]"
+  },
+  "Sparse123.lower13": {
+    "origin": "123/ONE-054",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Sparse.lean#L152",
+    "group": "LM12-Sparse",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Sparse",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Sparse123.lower13 :\n  Sparse123.witness [2110, 2135, 2141, 2155, 2157, 2222, 2234, 2236, 2247, 2251, 2259, 2261, 2282] 13 true = true",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Sparse123.lower13._native.native_decide.ax_1_1"
+    ],
+    "line": 2528,
+    "audit_output": "'Sparse123.lower13' depends on axioms: [propext, Classical.choice, Quot.sound, Sparse123.lower13._native.native_decide.ax_1_1]"
+  },
+  "Sparse123.finiteWidth": {
+    "origin": "123/ONE-054",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Sparse.lean#L159",
+    "group": "LM12-Sparse",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Sparse",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Sparse123.finiteWidth : (List.range 3).all Sparse123.widthTest = true",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Sparse123.finiteWidth._native.native_decide.ax_1_1"
+    ],
+    "line": 2534,
+    "audit_output": "'Sparse123.finiteWidth' depends on axioms: [propext, Classical.choice, Quot.sound, Sparse123.finiteWidth._native.native_decide.ax_1_1]"
+  },
+  "Sparse123.capacity": {
+    "origin": "123/ONE-054",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Sparse.lean#L160",
+    "group": "LM12-Sparse",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Sparse",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Sparse123.capacity (k x h : ℕ) (hk : k < 3) (hx : x < 8192) : (Sparse123.run k x h).2 < Sparse123.width k",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Sparse123.finiteWidth._native.native_decide.ax_1_1"
+    ],
+    "line": 2539,
+    "audit_output": "'Sparse123.capacity' depends on axioms: [propext, Classical.choice, Quot.sound, Sparse123.finiteWidth._native.native_decide.ax_1_1]"
+  },
+  "Witness123.constraint_True_ok": {
+    "origin": "123/ONE-054",
+    "description": "../LM15/../LM14/../LM13/../LM12/JoinedWitness.lean#L41",
+    "group": "LM12-JoinedWitness",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "JoinedWitness",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Witness123.constraint_True_ok : Witness123.constraint_True.all (Witness123.checkWitness true true) = true",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Witness123.constraint_True_ok._native.native_decide.ax_1_1"
+    ],
+    "line": 2544,
+    "audit_output": "'Witness123.constraint_True_ok' depends on axioms: [propext, Classical.choice, Quot.sound, Witness123.constraint_True_ok._native.native_decide.ax_1_1]"
+  },
+  "Witness123.constraint_False_ok": {
+    "origin": "123/ONE-054",
+    "description": "../LM15/../LM14/../LM13/../LM12/JoinedWitness.lean#L44",
+    "group": "LM12-JoinedWitness",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "JoinedWitness",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Witness123.constraint_False_ok : Witness123.constraint_False.all (Witness123.checkWitness false true) = true",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Witness123.constraint_False_ok._native.native_decide.ax_1_1"
+    ],
+    "line": 2549,
+    "audit_output": "'Witness123.constraint_False_ok' depends on axioms: [propext, Classical.choice, Quot.sound, Witness123.constraint_False_ok._native.native_decide.ax_1_1]"
+  },
+  "Witness123.unphased_True_ok": {
+    "origin": "123/ONE-054",
+    "description": "../LM15/../LM14/../LM13/../LM12/JoinedWitness.lean#L47",
+    "group": "LM12-JoinedWitness",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "JoinedWitness",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Witness123.unphased_True_ok : Witness123.unphased_True.all (Witness123.checkWitness true false) = true",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Witness123.unphased_True_ok._native.native_decide.ax_1_1"
+    ],
+    "line": 2554,
+    "audit_output": "'Witness123.unphased_True_ok' depends on axioms: [propext, Classical.choice, Quot.sound, Witness123.unphased_True_ok._native.native_decide.ax_1_1]"
+  },
+  "Witness123.unphased_False_ok": {
+    "origin": "123/ONE-054",
+    "description": "../LM15/../LM14/../LM13/../LM12/JoinedWitness.lean#L50",
+    "group": "LM12-JoinedWitness",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "JoinedWitness",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Witness123.unphased_False_ok : Witness123.unphased_False.all (Witness123.checkWitness false false) = true",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Witness123.unphased_False_ok._native.native_decide.ax_1_1"
+    ],
+    "line": 2559,
+    "audit_output": "'Witness123.unphased_False_ok' depends on axioms: [propext, Classical.choice, Quot.sound, Witness123.unphased_False_ok._native.native_decide.ax_1_1]"
+  },
+  "Clock123.stepOK": {
+    "origin": "123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Clock.lean#L31",
+    "group": "LM12-Clock",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Clock",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Clock123.stepOK : ((List.range 8192).all fun x => decide (Clock123.step x < 8192)) = true",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Clock123.stepOK._native.native_decide.ax_1_1"
+    ],
+    "line": 2564,
+    "audit_output": "'Clock123.stepOK' depends on axioms: [propext, Classical.choice, Quot.sound, Clock123.stepOK._native.native_decide.ax_1_1]"
+  },
+  "Clock123.step_lt": {
+    "origin": "123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Clock.lean#L32",
+    "group": "LM12-Clock",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Clock",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Clock123.step_lt (x : ℕ) (hx : x < 8192) : Clock123.step x < 8192",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Clock123.stepOK._native.native_decide.ax_1_1"
+    ],
+    "line": 2569,
+    "audit_output": "'Clock123.step_lt' depends on axioms: [propext, Classical.choice, Quot.sound, Clock123.stepOK._native.native_decide.ax_1_1]"
+  },
+  "Clock123.walk_lt": {
+    "origin": "123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Clock.lean#L34",
+    "group": "LM12-Clock",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Clock",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Clock123.walk_lt (x : ℕ) (hx : x < 8192) (n : ℕ) : Clock123.walk n x < 8192",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Clock123.stepOK._native.native_decide.ax_1_1"
+    ],
+    "line": 2574,
+    "audit_output": "'Clock123.walk_lt' depends on axioms: [propext, Classical.choice, Quot.sound, Clock123.stepOK._native.native_decide.ax_1_1]"
+  },
+  "Clock123.walk_add": {
+    "origin": "123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Clock.lean#L38",
+    "group": "LM12-Clock",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Clock",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Clock123.walk_add (a b x : ℕ) : Clock123.walk (a + b) x = Clock123.walk b (Clock123.walk a x)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2579,
+    "audit_output": "'Clock123.walk_add' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Clock123.clockOK": {
+    "origin": "123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Clock.lean#L234",
+    "group": "LM12-Clock",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Clock",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Clock123.clockOK : [false, true].all Clock123.test = true",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Clock123.clockOK._native.native_decide.ax_1_1"
+    ],
+    "line": 2581,
+    "audit_output": "'Clock123.clockOK' depends on axioms: [propext, Classical.choice, Quot.sound, Clock123.clockOK._native.native_decide.ax_1_1]"
+  },
+  "Clock123.orbitOK": {
+    "origin": "123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Clock.lean#L235",
+    "group": "LM12-Clock",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Clock",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Clock123.orbitOK : ((List.range 8192).all fun i => Clock123.orbit (Clock123.walk 4 i) == Clock123.orbit i) = true",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Clock123.orbitOK._native.native_decide.ax_1_1"
+    ],
+    "line": 2586,
+    "audit_output": "'Clock123.orbitOK' depends on axioms: [propext, Classical.choice, Quot.sound, Clock123.orbitOK._native.native_decide.ax_1_1]"
+  },
+  "Clock123.reduceTime": {
+    "origin": "123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Clock.lean#L236",
+    "group": "LM12-Clock",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Clock",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Clock123.reduceTime (x h : ℕ) (hx : x < 8192) :\n  Clock123.orbit (Clock123.walk h x) = Clock123.orbit (Clock123.walk (h % 4) x)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Clock123.orbitOK._native.native_decide.ax_1_1",
+      "Clock123.stepOK._native.native_decide.ax_1_1"
+    ],
+    "line": 2591,
+    "audit_output": "'Clock123.reduceTime' depends on axioms: [propext, Classical.choice, Quot.sound, Clock123.orbitOK._native.native_decide.ax_1_1, Clock123.stepOK._native.native_decide.ax_1_1]"
+  },
+  "Clock123.recover": {
+    "origin": "123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Clock.lean#L249",
+    "group": "LM12-Clock",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Clock",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Clock123.recover (b : Bool) (x h : ℕ) (hx : x < 8192) :\n  (Clock123.inverse b)[Clock123.combined b x h]! = 4 * x + h % 4 ∧ Clock123.report b x h < if b = true then 152 else 150",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Clock123.clockOK._native.native_decide.ax_1_1",
+      "Clock123.orbitOK._native.native_decide.ax_1_1",
+      "Clock123.stepOK._native.native_decide.ax_1_1"
+    ],
+    "line": 2598,
+    "audit_output": "'Clock123.recover' depends on axioms: [propext, Classical.choice, Quot.sound, Clock123.clockOK._native.native_decide.ax_1_1, Clock123.orbitOK._native.native_decide.ax_1_1, Clock123.stepOK._native.native_decide.ax_1_1]"
+  },
+  "Clock123.witness": {
+    "origin": "123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Clock.lean#L266",
+    "group": "LM12-Clock",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.Clock",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Clock123.witness :\n  (List.map Prod.fst Clock123.tight).eraseDups.length = 150 ∧ Clock123.tight.all Clock123.checkTight = true",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Clock123.witness._native.native_decide.ax_1_1"
+    ],
+    "line": 2606,
+    "audit_output": "'Clock123.witness' depends on axioms: [propext, Classical.choice, Quot.sound, Clock123.witness._native.native_decide.ax_1_1]"
+  },
+  "Seven.tiny": {
+    "origin": "123/ONE-036",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/SevenKernel.lean#L25",
+    "group": "LM12-SevenKernel",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.SevenKernel",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Seven.tiny :\n  (Seven.vals.all fun a =>\n      Seven.vals.all fun b => Seven.vals.all fun c => !Seven.passes (a, b, c) || Seven.valid (a, b, c)) =\n    true",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2612,
+    "audit_output": "'Seven.tiny' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Seven.mem": {
+    "origin": "123/ONE-036",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/SevenKernel.lean#L27",
+    "group": "LM12-SevenKernel",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.SevenKernel",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Seven.mem (a : ℤ) (h : Seven.bounded a) : a ∈ Seven.vals",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2617,
+    "audit_output": "'Seven.mem' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Seven.smallStep": {
+    "origin": "123/ONE-036",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/SevenKernel.lean#L32",
+    "group": "LM12-SevenKernel",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.SevenKernel",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Seven.smallStep :\n  (Seven.vals.all fun a =>\n      Seven.vals.all fun b =>\n        Seven.vals.all fun c =>\n          Seven.vals.all fun d =>\n            decide ((-23 * a - 21 * b + 9 * c + 27 * d) % 7 = 0 → Seven.next (a, b, c) = (b, c, d))) =\n    true",
+    "axioms": [],
+    "line": 2619,
+    "audit_output": "'Seven.smallStep' does not depend on any axioms"
+  },
+  "Seven.evolution": {
+    "origin": "123/ONE-036",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/SevenKernel.lean#L35",
+    "group": "LM12-SevenKernel",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.SevenKernel",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Seven.evolution (d : ℕ → ℤ) (hd : ∀ (i : ℕ), Seven.bounded (d i)) (hw : ∀ (i : ℕ), Seven.work d i % 7 = 0) (i : ℕ) :\n  Seven.next (Seven.frame d i) = Seven.frame d (i + 1)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2627,
+    "audit_output": "'Seven.evolution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Seven.trajectory": {
+    "origin": "123/ONE-036",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/SevenKernel.lean#L43",
+    "group": "LM12-SevenKernel",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.SevenKernel",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Seven.trajectory (d : ℕ → ℤ) (hd : ∀ (i : ℕ), Seven.bounded (d i)) (hw : ∀ (i : ℕ), Seven.work d i % 7 = 0) (i : ℕ) :\n  Seven.iter i (Seven.frame d 0) = Seven.frame d i",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2630,
+    "audit_output": "'Seven.trajectory' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Seven.localShape": {
+    "origin": "123/ONE-036",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/SevenKernel.lean#L48",
+    "group": "LM12-SevenKernel",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.SevenKernel",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Seven.localShape (d : ℕ → ℤ) (hd : ∀ (i : ℕ), Seven.bounded (d i)) (hw : ∀ (i : ℕ), Seven.work d i % 7 = 0) :\n  Seven.valid (Seven.frame d 0) = true",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2633,
+    "audit_output": "'Seven.localShape' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Seven.orbit": {
+    "origin": "123/ONE-036",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/SevenKernel.lean#L61",
+    "group": "LM12-SevenKernel",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.SevenKernel",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Seven.orbit (s : Seven.S) (h : Seven.iter 8 s = s) (n : ℕ) : Seven.iter n s = Seven.iter (n % 8) s",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2636,
+    "audit_output": "'Seven.orbit' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Seven.invisible": {
+    "origin": "123/ONE-036",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/SevenKernel.lean#L74",
+    "group": "LM12-SevenKernel",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.SevenKernel",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Seven.invisible (d : ℕ → ℤ) (hd : ∀ (i : ℕ), Seven.bounded (d i)) (hw : ∀ (i : ℕ), Seven.work d i % 7 = 0) (n : ℕ)\n  (hn : ∀ (i : ℕ), d (n + i) = d i) : (∀ (i : ℕ), d i = 0) ∨ n % 8 = 0 ∧ Seven.shape (d 0) (d 2) = true",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2638,
+    "audit_output": "'Seven.invisible' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Seven.separated": {
+    "origin": "123/ONE-036",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/SevenKernel.lean#L111",
+    "group": "LM12-SevenKernel",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.SevenKernel",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Seven.separated (a b c d : ℤ) (ha : Seven.trit a) (hb : Seven.trit b) (hc : Seven.trit c) (hd : Seven.trit d)\n  (h : Seven.shape (a - c) (b - d) = true) : Seven.extra a b ≠ Seven.extra c d",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2641,
+    "audit_output": "'Seven.separated' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Seven.reconstruct": {
+    "origin": "123/ONE-036",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/SevenKernel.lean#L120",
+    "group": "LM12-SevenKernel",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Imported.SevenKernel",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "Seven.reconstruct (x y : ℕ → ℤ) (n : ℕ) (a : ∀ (i : ℕ), Seven.trit (x i)) (b : ∀ (i : ℕ), Seven.trit (y i))\n  (px : ∀ (i : ℕ), x (n + i) = x i) (py : ∀ (i : ℕ), y (n + i) = y i)\n  (same : ∀ (i : ℕ), Seven.work x i % 7 = Seven.work y i % 7)\n  (side : n % 8 ≠ 0 ∨ Seven.extra (x 0) (x 2) = Seven.extra (y 0) (y 2)) : x = y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2644,
+    "audit_output": "'Seven.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Shell.cert_pos": {
+    "origin": "123/TWO-055",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Center.lean#L17",
+    "group": "LM12-Center",
+    "objects": [
+      "Observation",
+      "Calibration",
+      "Stability"
+    ],
+    "module": "Imported.Center",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "Shell.cert_pos {X Y Z : ℝ} (hx : 0 < X) (hy : 0 < Y) (hz : 0 < Z) : 0 < Shell.cert X Y Z",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2649,
+    "audit_output": "'Shell.cert_pos' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Shell.clear_cert": {
+    "origin": "123/TWO-055",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Center.lean#L28",
+    "group": "LM12-Center",
+    "objects": [
+      "Observation",
+      "Calibration",
+      "Stability"
+    ],
+    "module": "Imported.Center",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "Shell.clear_cert (A C d L N T S u : ℝ) (hd : 0 < d) (hL : 0 < L) (hC : 0 < C) (hS : 0 < S) (hCA : A < C)\n  (he : S = 2 * C * L * N)\n  (hp :\n    0 <\n      A * T * L ^ 3 * N ^ 2 * (C - A) + d * A * (S - T) ^ 2 * L ^ 2 +\n        d * (C - A) * (L ^ 2 * T ^ 2 - u * (2 * L * T * S - S ^ 2))) :\n  0 < A / C / 2 * (N / d) * (T / S) + A / (C - A) * (1 - T / S) ^ 2 + (T / S) ^ 2 - u * (2 * (T / S) / L - 1 / L ^ 2)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2651,
+    "audit_output": "'Shell.clear_cert' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Shell.moment_sign": {
+    "origin": "123/TWO-055",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Center.lean#L43",
+    "group": "LM12-Center",
+    "objects": [
+      "Observation",
+      "Calibration",
+      "Stability"
+    ],
+    "module": "Imported.Center",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "Shell.moment_sign (r m u J K W : ℝ) (hm : 0 < m) (hr : r < 1) (hmom : K * m = J) (hi : K = 1 - u / W + 3 * r / 2 * J)\n  (hw : 0 < W)\n  (hpos : 0 < r / 2 * J * (1 / m) + r / (1 - r) * (1 - 1 / m) ^ 2 + (1 / m) ^ 2 - u * (2 * (1 / m) / W - 1 / W ^ 2)) :\n  m ^ 2 * (1 - u / W ^ 2 + 5 * r / 2 * K) - 2 * m * K - (m - 1) ^ 2 / (1 - r) < 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2659,
+    "audit_output": "'Shell.moment_sign' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Shell.tangent_factor": {
+    "origin": "123/TWO-055",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Center.lean#L61",
+    "group": "LM12-Center",
+    "objects": [
+      "Observation",
+      "Calibration",
+      "Stability"
+    ],
+    "module": "Imported.Center",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "Shell.tangent_factor (u v : ℝ) :\n  ((u ^ 3 + v) / 2) ^ 2 * ((1 + v ^ 2) / 2) - v ^ 2 * ((1 + u ^ 2) / 2) ^ 3 =\n    (u - v) ^ 2 * (u ^ 3 * (u + 2 * v) + v * (2 * u + v)) / 8",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2664,
+    "audit_output": "'Shell.tangent_factor' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Shell.triple_bound": {
+    "origin": "123/TWO-055",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Center.lean#L65",
+    "group": "LM12-Center",
+    "objects": [
+      "Observation",
+      "Calibration",
+      "Stability"
+    ],
+    "module": "Imported.Center",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "Shell.triple_bound (y z : ℝ) (hy : 0 < y) (hz : z < 1) (h : y < z) :\n  y * z * (1 + y) * (1 - z) * (z - y) / (1 - (z - y)) ≤ 1 / 16",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2668,
+    "audit_output": "'Shell.triple_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Shell.interp": {
+    "origin": "123/TWO-055",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Center.lean#L81",
+    "group": "LM12-Center",
+    "objects": [
+      "Observation",
+      "Calibration",
+      "Stability"
+    ],
+    "module": "Imported.Center",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "Shell.interp (L u J : ℝ) (hL : 1 < L) (lo : 2 * (u - 1) + 2 * (L - 1) / (L + 1) < J)\n  (hi : J < 2 * (u - 1) + u * (L - 1)) :\n  ∃ Z, 0 < Z ∧ J * ((L + 1) * (1 + Z)) = 2 * (u - 1) * ((L + 1) * (1 + Z)) + (L - 1) * (2 + u * (L + 1) * Z)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2671,
+    "audit_output": "'Shell.interp' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Shell.centered_sign": {
+    "origin": "123/TWO-055",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Center.lean#L98",
+    "group": "LM12-Center",
+    "objects": [
+      "Observation",
+      "Calibration",
+      "Stability"
+    ],
+    "module": "Imported.Center",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "Shell.centered_sign (L u J K m r : ℝ) (hL : 1 < L) (hu : 1 < u) (hm : 0 < m) (hr : r = (u ^ 2 - 1) / (L * u ^ 2 - 1))\n  (lo : 2 * (u - 1) + 2 * (L - 1) / (L + 1) < J) (hi : J < 2 * (u - 1) + u * (L - 1))\n  (hK : K = 1 - u / L + 3 * r / 2 * J) (hmom : K * m = J) :\n  m ^ 2 * (1 - u / L ^ 2 + 5 * r / 2 * K) - 2 * m * K - (m - 1) ^ 2 / (1 - r) < 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2675,
+    "audit_output": "'Shell.centered_sign' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Cumulative.discrete_parts": {
+    "origin": "123/TWO-065",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Dual.lean#L6",
+    "group": "LM12-Dual",
+    "objects": [
+      "Observation",
+      "Calibration",
+      "Stability"
+    ],
+    "module": "Imported.Dual",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "Cumulative.discrete_parts (p x : ℕ → ℝ) (n : ℕ) :\n  ∑ i ∈ Finset.range (n + 1), p i * (x (i + 1) - x i) =\n    p n * x (n + 1) - p 0 * x 0 + ∑ i ∈ Finset.range n, (p i - p (i + 1)) * x (i + 1)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2680,
+    "audit_output": "'Cumulative.discrete_parts' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Cumulative.charge": {
+    "origin": "123/TWO-065",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Dual.lean#L15",
+    "group": "LM12-Dual",
+    "objects": [
+      "Observation",
+      "Calibration",
+      "Stability"
+    ],
+    "module": "Imported.Dual",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "Cumulative.charge {E e : ℝ} (p x : ℕ → ℝ) (n : ℕ) (hx : ∀ i ≤ n, |x (i + 1)| ≤ E) (h0 : |x 0| ≤ e) :\n  ∑ i ∈ Finset.range (n + 1), p i * (x (i + 1) - x i) ≤\n    |p 0| * e + (|p n| + ∑ i ∈ Finset.range n, |p i - p (i + 1)|) * E",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2684,
+    "audit_output": "'Cumulative.charge' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Cumulative.wedge_dual": {
+    "origin": "123/TWO-065",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Dual.lean#L38",
+    "group": "LM12-Dual",
+    "objects": [
+      "Observation",
+      "Calibration",
+      "Stability"
+    ],
+    "module": "Imported.Dual",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "Cumulative.wedge_dual {E e : ℝ} (n : ℕ) (A B U w x y : ℕ → ℝ) (hx : ∀ i ≤ n, |x (i + 1)| ≤ E) (x0 : |x 0| ≤ e)\n  (hy : ∀ i ≤ n, |y (i + 1)| ≤ E) (y0 : |y 0| ≤ e) (hw : ∀ i ≤ n, 0 ≤ w i)\n  (h : ∀ i ≤ n, B (i + 1) + y (i + 1) - (B i + y i) ≤ U i * (A (i + 1) + x (i + 1) - (A i + x i))) :\n  ∑ i ∈ Finset.range (n + 1), w i * (B (i + 1) - B i - U i * (A (i + 1) - A i)) ≤\n    Cumulative.cost (fun i => w i * U i) n E e + Cumulative.cost (fun i => -w i) n E e",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2688,
+    "audit_output": "'Cumulative.wedge_dual' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Cumulative.chord_defect": {
+    "origin": "123/TWO-065",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Dual.lean#L53",
+    "group": "LM12-Dual",
+    "objects": [
+      "Observation",
+      "Calibration",
+      "Stability"
+    ],
+    "module": "Imported.Dual",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "Cumulative.chord_defect (r t b : ℝ) (hb : b ^ 2 = t + (1 - t) * r ^ 2) :\n  ((1 + t * (r - 1)) * b) ^ 2 - r ^ 2 = t * (1 - t) * (r - 1) ^ 2 * ((1 - t) * (2 * r + 1) + t * r * (r + 2))",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2694,
+    "audit_output": "'Cumulative.chord_defect' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Cap123.discrete_parts": {
+    "origin": "123/TWO-077",
+    "description": "../LM15/../LM14/../LM13/../LM12/JoinedCap.lean#L6",
+    "group": "LM12-JoinedCap",
+    "objects": [
+      "Observation",
+      "Calibration",
+      "Stability"
+    ],
+    "module": "JoinedCap",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "Cap123.discrete_parts (p x : ℕ → ℝ) (n : ℕ) :\n  ∑ i ∈ Finset.range (n + 1), p i * (x (i + 1) - x i) =\n    p n * x (n + 1) - p 0 * x 0 + ∑ i ∈ Finset.range n, (p i - p (i + 1)) * x (i + 1)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2697,
+    "audit_output": "'Cap123.discrete_parts' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Cap123.support_penalty": {
+    "origin": "123/TWO-077",
+    "description": "../LM15/../LM14/../LM13/../LM12/JoinedCap.lean#L15",
+    "group": "LM12-JoinedCap",
+    "objects": [
+      "Observation",
+      "Calibration",
+      "Stability"
+    ],
+    "module": "JoinedCap",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "Cap123.support_penalty (n : ℕ) (p x : ℕ → ℝ) (hx : x 0 = 0) (hp : ∀ i < n, p (i + 1) ≤ p i)\n  (hactive : ∀ i < n, p (i + 1) < p i → x (i + 1) ≤ 0) :\n  ∑ i ∈ Finset.range (n + 1), p i * (x (i + 1) - x i) ≤ p n * x (n + 1)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2701,
+    "audit_output": "'Cap123.support_penalty' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Cap123.cap_obstruction": {
+    "origin": "123/TWO-077",
+    "description": "../LM15/../LM14/../LM13/../LM12/JoinedCap.lean#L28",
+    "group": "LM12-JoinedCap",
+    "objects": [
+      "Observation",
+      "Calibration",
+      "Stability"
+    ],
+    "module": "JoinedCap",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "Cap123.cap_obstruction (n : ℕ) (p q x y : ℕ → ℝ) (hx : x 0 = 0) (hy : y 0 = 0) (hp : ∀ i < n, p (i + 1) ≤ p i)\n  (hq : ∀ i < n, q (i + 1) ≤ q i) (hpx : ∀ i < n, p (i + 1) < p i → x (i + 1) ≤ 0)\n  (hqy : ∀ i < n, q (i + 1) < q i → y (i + 1) ≤ 0)\n  (hloc : ∀ i ≤ n, 0 ≤ p i * (x (i + 1) - x i) + q i * (y (i + 1) - y i)) (he : p n * x (n + 1) + q n * y (n + 1) < 0) :\n  False",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2705,
+    "audit_output": "'Cap123.cap_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Cap123.price_cut": {
+    "origin": "123/TWO-077",
+    "description": "../LM15/../LM14/../LM13/../LM12/JoinedCap.lean#L43",
+    "group": "LM12-JoinedCap",
+    "objects": [
+      "Observation",
+      "Calibration",
+      "Stability"
+    ],
+    "module": "JoinedCap",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "Cap123.price_cut (r u v m k : ℝ) (hm : 0 ≤ m) (hM : m ≤ k) :\n  0 ≤ u * (-r * (m - if v - u * r < 0 then k else 0)) + v * (m - if v - u * r < 0 then k else 0)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2711,
+    "audit_output": "'Cap123.price_cut' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "PathReads.astep": {
+    "origin": "123/TWO-070",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Path.lean#L12",
+    "group": "LM12-Path",
+    "objects": [
+      "Observation",
+      "Calibration",
+      "Stability"
+    ],
+    "module": "Imported.Path",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "PathReads.astep (n : ℕ) : PathReads.A (n + 2) = PathReads.A (n + 1) + PathReads.A n",
+    "axioms": [],
+    "line": 2714,
+    "audit_output": "'PathReads.astep' does not depend on any axioms"
+  },
+  "PathReads.tstep": {
+    "origin": "123/TWO-070",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Path.lean#L13",
+    "group": "LM12-Path",
+    "objects": [
+      "Observation",
+      "Calibration",
+      "Stability"
+    ],
+    "module": "Imported.Path",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "PathReads.tstep (n : ℕ) : PathReads.T (n + 2) = PathReads.T (n + 1) + PathReads.T n + PathReads.A (n + 3)",
+    "axioms": [],
+    "line": 2716,
+    "audit_output": "'PathReads.tstep' does not depend on any axioms"
+  },
+  "PathReads.addA": {
+    "origin": "123/TWO-070",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Path.lean#L14",
+    "group": "LM12-Path",
+    "objects": [
+      "Observation",
+      "Calibration",
+      "Stability"
+    ],
+    "module": "Imported.Path",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "PathReads.addA (a b : ℕ) :\n  PathReads.A (a + b + 1) = PathReads.A (a + 1) * PathReads.A (b + 1) + PathReads.A a * PathReads.A b",
+    "axioms": [
+      "propext"
+    ],
+    "line": 2718,
+    "audit_output": "'PathReads.addA' depends on axioms: [propext]"
+  },
+  "PathReads.first_read": {
+    "origin": "123/TWO-070",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Path.lean#L27",
+    "group": "LM12-Path",
+    "objects": [
+      "Observation",
+      "Calibration",
+      "Stability"
+    ],
+    "module": "Imported.Path",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "PathReads.first_read (l r : ℕ) : PathReads.excess l r = PathReads.A l * PathReads.A r",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2721,
+    "audit_output": "'PathReads.first_read' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "PathReads.positive": {
+    "origin": "123/TWO-070",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Path.lean#L53",
+    "group": "LM12-Path",
+    "objects": [
+      "Observation",
+      "Calibration",
+      "Stability"
+    ],
+    "module": "Imported.Path",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "PathReads.positive (l : ℕ) : 0 < PathReads.A (l + 1)",
+    "axioms": [
+      "propext"
+    ],
+    "line": 2723,
+    "audit_output": "'PathReads.positive' depends on axioms: [propext]"
+  },
+  "PathReads.interior": {
+    "origin": "123/TWO-070",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Path.lean#L59",
+    "group": "LM12-Path",
+    "objects": [
+      "Observation",
+      "Calibration",
+      "Stability"
+    ],
+    "module": "Imported.Path",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "PathReads.interior (l r : ℕ) : 0 < PathReads.excess (l + 1) (r + 1)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2725,
+    "audit_output": "'PathReads.interior' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "DRX123.Costs.wheel": {
+    "origin": "123/THREE-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Costs.lean#L5",
+    "group": "LM12-Costs",
+    "objects": [
+      "Strategy",
+      "Complexity",
+      "Reconstruction"
+    ],
+    "module": "Imported.Costs",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/THREE/LEAN_INDEX.md",
+    "signature": "DRX123.Costs.wheel (a b c : ℤ) (ha : -1 ≤ a ∧ a ≤ 1) (hb : -1 ≤ b ∧ b ≤ 1) :\n  (-42 * a + 18 * b + 54 * c) % 54 = 0 ↔ a = 0 ∧ b = 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2727,
+    "audit_output": "'DRX123.Costs.wheel' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "DRX123.Costs.joint": {
+    "origin": "123/THREE-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Costs.lean#L9",
+    "group": "LM12-Costs",
+    "objects": [
+      "Strategy",
+      "Complexity",
+      "Reconstruction"
+    ],
+    "module": "Imported.Costs",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/THREE/LEAN_INDEX.md",
+    "signature": "DRX123.Costs.joint (a b c : ℤ) (ha : -1 ≤ a ∧ a ≤ 1) (hb : -1 ≤ b ∧ b ≤ 1) (hc : -1 ≤ c ∧ c ≤ 1)\n  (hw : (-42 * a + 18 * b + 54 * c) % 54 = 0) (hd : (-42 * a + 18 * b + 54 * c) % 4 = 0) : a = 0 ∧ b = 0 ∧ c = 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2730,
+    "audit_output": "'DRX123.Costs.joint' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "DRX123.Costs.lower": {
+    "origin": "123/THREE-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Costs.lean#L31",
+    "group": "LM12-Costs",
+    "objects": [
+      "Strategy",
+      "Complexity",
+      "Reconstruction"
+    ],
+    "module": "Imported.Costs",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/THREE/LEAN_INDEX.md",
+    "signature": "DRX123.Costs.lower {k b cost Q : ℕ} (h : DRX123.Costs.Counts k b cost Q) : Q ≤ cost + DRX123.Costs.phi b",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2733,
+    "audit_output": "'DRX123.Costs.lower' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "DRX123.Costs.fixed_lower": {
+    "origin": "123/THREE-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Costs.lean#L45",
+    "group": "LM12-Costs",
+    "objects": [
+      "Strategy",
+      "Complexity",
+      "Reconstruction"
+    ],
+    "module": "Imported.Costs",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/THREE/LEAN_INDEX.md",
+    "signature": "DRX123.Costs.fixed_lower {k cost Q : ℕ} (h : DRX123.Costs.Counts k 0 cost Q) : Q ≤ cost",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2735,
+    "audit_output": "'DRX123.Costs.fixed_lower' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "DRX123.Costs.repeat_bound": {
+    "origin": "123/THREE-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Costs.lean#L55",
+    "group": "LM12-Costs",
+    "objects": [
+      "Strategy",
+      "Complexity",
+      "Reconstruction"
+    ],
+    "module": "Imported.Costs",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/THREE/LEAN_INDEX.md",
+    "signature": "DRX123.Costs.repeat_bound {e n c : ℕ} (h : DRX123.Costs.Repeats e n c) : c ≤ n * (e + 1) + e",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2737,
+    "audit_output": "'DRX123.Costs.repeat_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "DRX123.Three.hit_le_one": {
+    "origin": "123/THREE-041",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Density.lean#L14",
+    "group": "LM12-Density",
+    "objects": [
+      "Strategy",
+      "Complexity",
+      "Reconstruction"
+    ],
+    "module": "Imported.Density",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/THREE/LEAN_INDEX.md",
+    "signature": "DRX123.Three.hit_le_one.{u_1} {G : Type u_1} [DecidableEq G] (x y : G) : DRX123.Three.oneHit x y ≤ 1",
+    "axioms": [],
+    "line": 2739,
+    "audit_output": "'DRX123.Three.hit_le_one' does not depend on any axioms"
+  },
+  "DRX123.Three.pair_bound": {
+    "origin": "123/THREE-041",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Density.lean#L18",
+    "group": "LM12-Density",
+    "objects": [
+      "Strategy",
+      "Complexity",
+      "Reconstruction"
+    ],
+    "module": "Imported.Density",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/THREE/LEAN_INDEX.md",
+    "signature": "DRX123.Three.pair_bound.{u_1} {G : Type u_1} [AddCommGroup G] [DecidableEq G] {a b : G} (ha : a + a ≠ 0)\n  (hb : b + b ≠ 0) (t : G) : DRX123.Three.pairHits a b t ≤ 1 + DRX123.Three.oneHit t (DRX123.Three.extra a b)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2741,
+    "audit_output": "'DRX123.Three.pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "DRX123.Three.shift_hit": {
+    "origin": "123/THREE-041",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Density.lean#L34",
+    "group": "LM12-Density",
+    "objects": [
+      "Strategy",
+      "Complexity",
+      "Reconstruction"
+    ],
+    "module": "Imported.Density",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/THREE/LEAN_INDEX.md",
+    "signature": "DRX123.Three.shift_hit.{u_1} {G : Type u_1} [AddCommGroup G] [DecidableEq G] (x y z : G) :\n  DRX123.Three.oneHit (x - y) z = DRX123.Three.oneHit (x - z) y",
+    "axioms": [
+      "propext"
+    ],
+    "line": 2744,
+    "audit_output": "'DRX123.Three.shift_hit' depends on axioms: [propext]"
+  },
+  "DRX123.Three.four_bound": {
+    "origin": "123/THREE-041",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Density.lean#L39",
+    "group": "LM12-Density",
+    "objects": [
+      "Strategy",
+      "Complexity",
+      "Reconstruction"
+    ],
+    "module": "Imported.Density",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/THREE/LEAN_INDEX.md",
+    "signature": "DRX123.Three.four_bound.{u_1} {G : Type u_1} [AddCommGroup G] [DecidableEq G] {a b c d : G} (ha : a + a ≠ 0)\n  (hb : b + b ≠ 0) (hc : c + c ≠ 0) (hd : d + d ≠ 0) (t : G) : DRX123.Three.fourHits a b c d t ≤ 6",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2747,
+    "audit_output": "'DRX123.Three.four_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "DRX123.Three.spectrum": {
+    "origin": "123/THREE-040",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Six.lean#L58",
+    "group": "LM12-Six",
+    "objects": [
+      "Strategy",
+      "Complexity",
+      "Reconstruction"
+    ],
+    "module": "Imported.Six",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/THREE/LEAN_INDEX.md",
+    "signature": "DRX123.Three.spectrum :\n  List.filter (fun d => DRX123.Three.sites.any fun i => DRX123.Three.rows[i]![d]! != 0) DRX123.Three.divisors =\n    DRX123.Three.orders",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "DRX123.Three.spectrum._native.native_decide.ax_1_1"
+    ],
+    "line": 2750,
+    "audit_output": "'DRX123.Three.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound, DRX123.Three.spectrum._native.native_decide.ax_1_1]"
+  },
+  "DRX123.Three.sixMasks": {
+    "origin": "123/THREE-040",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Six.lean#L60",
+    "group": "LM12-Six",
+    "objects": [
+      "Strategy",
+      "Complexity",
+      "Reconstruction"
+    ],
+    "module": "Imported.Six",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/THREE/LEAN_INDEX.md",
+    "signature": "DRX123.Three.sixMasks :\n  List.filter DRX123.Three.legal (List.range 4096) = DRX123.Three.candidates ∧\n    List.filter DRX123.Three.balance (List.range 4096) = DRX123.Three.candidates ∧\n      List.filter DRX123.Three.threeRows (List.range 4096) = DRX123.Three.candidates",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "DRX123.Three.sixMasks._native.native_decide.ax_1_1"
+    ],
+    "line": 2757,
+    "audit_output": "'DRX123.Three.sixMasks' depends on axioms: [propext, Classical.choice, Quot.sound, DRX123.Three.sixMasks._native.native_decide.ax_1_1]"
+  },
+  "DRX123.Three.decoded": {
+    "origin": "123/THREE-040",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Six.lean#L83",
+    "group": "LM12-Six",
+    "objects": [
+      "Strategy",
+      "Complexity",
+      "Reconstruction"
+    ],
+    "module": "Imported.Six",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/THREE/LEAN_INDEX.md",
+    "signature": "DRX123.Three.decoded :\n  (DRX123.Three.candidates.all fun b =>\n        DRX123.Three.binary (DRX123.Three.word b) && DRX123.Three.readAt b [0, 54] == [0, 0]) =\n      true ∧\n    DRX123.Three.separated DRX123.Three.candidates [313, 314, 290] = true ∧\n      DRX123.Three.separated [0, 655, 95] [5, 8] = true ∧ DRX123.Three.separated [4000, 3440, 4095] [5, 8] = true",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "DRX123.Three.decoded._native.native_decide.ax_1_1"
+    ],
+    "line": 2765,
+    "audit_output": "'DRX123.Three.decoded' depends on axioms: [propext, Classical.choice, Quot.sound, DRX123.Three.decoded._native.native_decide.ax_1_1]"
+  },
+  "DRX123.Three.scans": {
+    "origin": "123/THREE-040",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Six.lean#L99",
+    "group": "LM12-Six",
+    "objects": [
+      "Strategy",
+      "Complexity",
+      "Reconstruction"
+    ],
+    "module": "Imported.Six",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/THREE/LEAN_INDEX.md",
+    "signature": "DRX123.Three.scans : DRX123.Three.sameScans = true",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "DRX123.Three.scans._native.native_decide.ax_1_1"
+    ],
+    "line": 2775,
+    "audit_output": "'DRX123.Three.scans' depends on axioms: [propext, Classical.choice, Quot.sound, DRX123.Three.scans._native.native_decide.ax_1_1]"
+  },
+  "Pilot.cachedOK": {
+    "origin": "123/FOUR-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Cyclic19.lean#L24",
+    "group": "LM12-Cyclic19",
+    "objects": [
+      "Reconstruction",
+      "Information"
+    ],
+    "module": "Imported.Cyclic19",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/FOUR/LEAN_INDEX.md",
+    "signature": "Pilot.cachedOK (D : Pilot.Dom) (ps : List Pilot.P) (r : List ℤ) : Pilot.cached (List.map D.get ps) r = Pilot.fits D ps r",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2780,
+    "audit_output": "'Pilot.cachedOK' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Pilot.setOK": {
+    "origin": "123/FOUR-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Cyclic19.lean#L44",
+    "group": "LM12-Cyclic19",
+    "objects": [
+      "Reconstruction",
+      "Information"
+    ],
+    "module": "Imported.Cyclic19",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/FOUR/LEAN_INDEX.md",
+    "signature": "Pilot.setOK {h : Pilot.P → ℤ} {D : Pilot.Dom} (H : Pilot.holds h D) (p : Pilot.P) (vs : List ℤ) (hv : h p ∈ vs) :\n  Pilot.holds h (Pilot.setD D p vs)",
+    "axioms": [
+      "propext"
+    ],
+    "line": 2782,
+    "audit_output": "'Pilot.setOK' depends on axioms: [propext]"
+  },
+  "Pilot.fitsOK": {
+    "origin": "123/FOUR-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Cyclic19.lean#L50",
+    "group": "LM12-Cyclic19",
+    "objects": [
+      "Reconstruction",
+      "Information"
+    ],
+    "module": "Imported.Cyclic19",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/FOUR/LEAN_INDEX.md",
+    "signature": "Pilot.fitsOK {h : Pilot.P → ℤ} {D : Pilot.Dom} (H : Pilot.holds h D) (ps : List Pilot.P) :\n  Pilot.fits D ps (List.map h ps) = true",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2785,
+    "audit_output": "'Pilot.fitsOK' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Pilot.reviseOK": {
+    "origin": "123/FOUR-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Cyclic19.lean#L55",
+    "group": "LM12-Cyclic19",
+    "objects": [
+      "Reconstruction",
+      "Information"
+    ],
+    "module": "Imported.Cyclic19",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/FOUR/LEAN_INDEX.md",
+    "signature": "Pilot.reviseOK {h : Pilot.P → ℤ} (ps : List Pilot.P) (D : Pilot.Dom) (rs : List (List ℤ)) (H : Pilot.holds h D)\n  (M : List.map h ps ∈ rs) : Pilot.holds h (Pilot.revise D ps rs)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2788,
+    "audit_output": "'Pilot.reviseOK' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Pilot.passOK": {
+    "origin": "123/FOUR-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Cyclic19.lean#L81",
+    "group": "LM12-Cyclic19",
+    "objects": [
+      "Reconstruction",
+      "Information"
+    ],
+    "module": "Imported.Cyclic19",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/FOUR/LEAN_INDEX.md",
+    "signature": "Pilot.passOK {h : Pilot.P → ℤ} {L : List (List ℤ)} (V : Pilot.valid h L) (a : Pilot.Acc) (ds : List Pilot.P)\n  (H : Pilot.holds h a.1) : Pilot.holds h (Pilot.pass L a ds).1",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2791,
+    "audit_output": "'Pilot.passOK' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Pilot.runOK": {
+    "origin": "123/FOUR-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Cyclic19.lean#L106",
+    "group": "LM12-Cyclic19",
+    "objects": [
+      "Reconstruction",
+      "Information"
+    ],
+    "module": "Imported.Cyclic19",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/FOUR/LEAN_INDEX.md",
+    "signature": "Pilot.runOK {h : Pilot.P → ℤ} {L : List (List ℤ)} (V : Pilot.valid h L) (G : ∀ (p : Pilot.P), h p ∈ Pilot.tri)\n  (ds : List Pilot.P) (D : Pilot.Dom) (tr : Pilot.Tree) (H : Pilot.holds h D) : Pilot.run L ds D tr = false",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2794,
+    "audit_output": "'Pilot.runOK' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Pilot.table": {
+    "origin": "123/FOUR-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Cyclic19.lean#L180",
+    "group": "LM12-Cyclic19",
+    "objects": [
+      "Reconstruction",
+      "Information"
+    ],
+    "module": "Imported.Cyclic19",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/FOUR/LEAN_INDEX.md",
+    "signature": "Pilot.table : (Pilot.tri.all fun a => Pilot.tri.all fun b => Pilot.tri.all fun c => Pilot.test a b c) = true",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Pilot.table._native.native_decide.ax_1_1"
+    ],
+    "line": 2797,
+    "audit_output": "'Pilot.table' depends on axioms: [propext, Classical.choice, Quot.sound, Pilot.table._native.native_decide.ax_1_1]"
+  },
+  "Pilot.edges": {
+    "origin": "123/FOUR-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Cyclic19.lean#L182",
+    "group": "LM12-Cyclic19",
+    "objects": [
+      "Reconstruction",
+      "Information"
+    ],
+    "module": "Imported.Cyclic19",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/FOUR/LEAN_INDEX.md",
+    "signature": "Pilot.edges : Pilot.edge 1 = true ∧ Pilot.edge (-1) = true",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Pilot.edges._native.native_decide.ax_1_1"
+    ],
+    "line": 2799,
+    "audit_output": "'Pilot.edges' depends on axioms: [propext, Classical.choice, Quot.sound, Pilot.edges._native.native_decide.ax_1_1]"
+  },
+  "Pilot.rowmem": {
+    "origin": "123/FOUR-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Cyclic19.lean#L189",
+    "group": "LM12-Cyclic19",
+    "objects": [
+      "Reconstruction",
+      "Information"
+    ],
+    "module": "Imported.Cyclic19",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/FOUR/LEAN_INDEX.md",
+    "signature": "Pilot.rowmem {a b c d e f t : ℤ} (A : a ∈ Pilot.tri) (B : b ∈ Pilot.tri) (C : c ∈ Pilot.tri) (D : d ∈ Pilot.tri)\n  (E : e ∈ Pilot.tri) (F : f ∈ Pilot.tri) (R : (a + b + 2 * (c + d) + 7 * (e + f) - 2 * t) % 19 = 0) :\n  [a, b, c, d, e, f] ∈ Pilot.rows t",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "line": 2801,
+    "audit_output": "'Pilot.rowmem' depends on axioms: [propext, Quot.sound]"
+  },
+  "Pilot.liftOK": {
+    "origin": "123/FOUR-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Cyclic19.lean#L196",
+    "group": "LM12-Cyclic19",
+    "objects": [
+      "Reconstruction",
+      "Information"
+    ],
+    "module": "Imported.Cyclic19",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/FOUR/LEAN_INDEX.md",
+    "signature": "Pilot.liftOK {h : ℤ → ℤ} {b c : ℤ} (G : Pilot.good h) (R : Pilot.rel h b c) (d : ℤ) :\n  Pilot.valid (Pilot.liftH h b c d) (Pilot.rows (h 0 + 2 * h b + 7 * h c))",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2805,
+    "audit_output": "'Pilot.liftOK' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Pilot.equalSeeds": {
+    "origin": "123/FOUR-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Cyclic19.lean#L209",
+    "group": "LM12-Cyclic19",
+    "objects": [
+      "Reconstruction",
+      "Information"
+    ],
+    "module": "Imported.Cyclic19",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/FOUR/LEAN_INDEX.md",
+    "signature": "Pilot.equalSeeds (Tab : (Pilot.tri.all fun a => Pilot.tri.all fun b => Pilot.tri.all fun c => Pilot.test a b c) = true)\n  {h : ℤ → ℤ} {b c : ℤ} (G : Pilot.good h) (R : Pilot.rel h b c) : h 0 = h b ∧ h b = h c",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2808,
+    "audit_output": "'Pilot.equalSeeds' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Pilot.constEdge": {
+    "origin": "123/FOUR-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Cyclic19.lean#L227",
+    "group": "LM12-Cyclic19",
+    "objects": [
+      "Reconstruction",
+      "Information"
+    ],
+    "module": "Imported.Cyclic19",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/FOUR/LEAN_INDEX.md",
+    "signature": "Pilot.constEdge {a b c : ℤ} (E : Pilot.edge a = true) {h : ℤ → ℤ} (G : Pilot.good h) (R : Pilot.rel h b c) (A : h 0 = a)\n  (B : h b = a) (C : h c = a) (d : ℤ) : h d = a",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2811,
+    "audit_output": "'Pilot.constEdge' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Pilot.bound": {
+    "origin": "123/FOUR-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Cyclic19.lean#L240",
+    "group": "LM12-Cyclic19",
+    "objects": [
+      "Reconstruction",
+      "Information"
+    ],
+    "module": "Imported.Cyclic19",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/FOUR/LEAN_INDEX.md",
+    "signature": "Pilot.bound {h : ℤ → ℤ} (G : Pilot.good h) (x : ℤ) : -1 ≤ h x ∧ h x ≤ 1",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2814,
+    "audit_output": "'Pilot.bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Pilot.moves": {
+    "origin": "123/FOUR-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Cyclic19.lean#L246",
+    "group": "LM12-Cyclic19",
+    "objects": [
+      "Reconstruction",
+      "Information"
+    ],
+    "module": "Imported.Cyclic19",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/FOUR/LEAN_INDEX.md",
+    "signature": "Pilot.moves {h : ℤ → ℤ} {b c : ℤ} (G : Pilot.good h) (R : Pilot.homogen h b c) (x : ℤ) :\n  (h x = 0 → h (b - x) = 0 → h (-x) = 0 ∧ h (b + x) = 0) ∧\n    (h x = 0 → h (b + x) = 0 → h (-x) = 0) ∧ (h (c - x) = 0 → h (c + x) = 0)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2816,
+    "audit_output": "'Pilot.moves' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Pilot.firstOrbit": {
+    "origin": "123/FOUR-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Cyclic19.lean#L270",
+    "group": "LM12-Cyclic19",
+    "objects": [
+      "Reconstruction",
+      "Information"
+    ],
+    "module": "Imported.Cyclic19",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/FOUR/LEAN_INDEX.md",
+    "signature": "Pilot.firstOrbit {h : ℤ → ℤ} {b c : ℤ} (G : Pilot.good h) (R : Pilot.homogen h b c) (U : h 0 = 0) (V : h b = 0)\n  (n : ℕ) : h (-↑n * b) = 0 ∧ h ((↑n + 1) * b) = 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2820,
+    "audit_output": "'Pilot.firstOrbit' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Pilot.orbit": {
+    "origin": "123/FOUR-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Cyclic19.lean#L281",
+    "group": "LM12-Cyclic19",
+    "objects": [
+      "Reconstruction",
+      "Information"
+    ],
+    "module": "Imported.Cyclic19",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/FOUR/LEAN_INDEX.md",
+    "signature": "Pilot.orbit {h : ℤ → ℤ} {b c : ℤ} (G : Pilot.good h) (R : Pilot.homogen h b c) (U : h 0 = 0) (V : h b = 0) (n : ℕ)\n  (i : ℤ) : h (↑n * (c + c) + i * b) = 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2823,
+    "audit_output": "'Pilot.orbit' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Pilot.decode19": {
+    "origin": "123/FOUR-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Cyclic19.lean#L306",
+    "group": "LM12-Cyclic19",
+    "objects": [
+      "Reconstruction",
+      "Information"
+    ],
+    "module": "Imported.Cyclic19",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/FOUR/LEAN_INDEX.md",
+    "signature": "Pilot.decode19 (Tab : (Pilot.tri.all fun a => Pilot.tri.all fun b => Pilot.tri.all fun c => Pilot.test a b c) = true)\n  (Edg : Pilot.edge 1 = true ∧ Pilot.edge (-1) = true) {h : ℤ → ℤ} {b c : ℤ} (G : Pilot.good h) (R : Pilot.rel h b c)\n  (L : Pilot.reachable h b c) (x : ℤ) : h x = h 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2826,
+    "audit_output": "'Pilot.decode19' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Pilot.recovery19": {
+    "origin": "123/FOUR-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Cyclic19.lean#L327",
+    "group": "LM12-Cyclic19",
+    "objects": [
+      "Reconstruction",
+      "Information"
+    ],
+    "module": "Imported.Cyclic19",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/FOUR/LEAN_INDEX.md",
+    "signature": "Pilot.recovery19 {h : ℤ → ℤ} {b c : ℤ} (G : Pilot.good h) (R : Pilot.rel h b c) (L : Pilot.reachable h b c) (x : ℤ) :\n  h x = h 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Pilot.edges._native.native_decide.ax_1_1",
+      "Pilot.table._native.native_decide.ax_1_1"
+    ],
+    "line": 2830,
+    "audit_output": "'Pilot.recovery19' depends on axioms: [propext, Classical.choice, Quot.sound, Pilot.edges._native.native_decide.ax_1_1, Pilot.table._native.native_decide.ax_1_1]"
+  },
+  "Pilot.cyclic19": {
+    "origin": "123/FOUR-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Imported/Cyclic19.lean#L338",
+    "group": "LM12-Cyclic19",
+    "objects": [
+      "Reconstruction",
+      "Information"
+    ],
+    "module": "Imported.Cyclic19",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/FOUR/LEAN_INDEX.md",
+    "signature": "Pilot.cyclic19 {q b c : ℤ} (Q : 0 < q) (gen : ∃ u v w, u * b + v * (c + c) + w * q = 1) {x y : ℤ → ℤ}\n  (X : Pilot.binary x) (Y : Pilot.binary y) (PX : Pilot.circular q x) (PY : Pilot.circular q y)\n  (same : ∀ (j : ℤ), Pilot.read19 b c x j = Pilot.read19 b c y j) (j : ℤ) : x j - y j = x 0 - y 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Pilot.edges._native.native_decide.ax_1_1",
+      "Pilot.table._native.native_decide.ax_1_1"
+    ],
+    "line": 2837,
+    "audit_output": "'Pilot.cyclic19' depends on axioms: [propext, Classical.choice, Quot.sound, Pilot.edges._native.native_decide.ax_1_1, Pilot.table._native.native_decide.ax_1_1]"
+  },
+  "LM12.loopSize": {
+    "origin": "123/ONE-032 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Autonomous.lean#L9",
+    "group": "LM12-Autonomous",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Autonomous",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.loopSize {α : Type} [DecidableEq α] (f : α → α) (x : α) : (LM12.loopSet f x).card = Function.minimalPeriod f x",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2845,
+    "audit_output": "'LM12.loopSize' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.loopSame": {
+    "origin": "123/ONE-032 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Autonomous.lean#L16",
+    "group": "LM12-Autonomous",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Autonomous",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.loopSame {α : Type} [DecidableEq α] {f : α → α} {x y : α}\n  (e : Function.periodicOrbit f x = Function.periodicOrbit f y) : LM12.loopSet f x = LM12.loopSet f y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2847,
+    "audit_output": "'LM12.loopSame' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.cyclePacking": {
+    "origin": "123/ONE-032 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Autonomous.lean#L25",
+    "group": "LM12-Autonomous",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Autonomous",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.cyclePacking {α β : Type} [Fintype α] [Fintype β] (f : α → α) (u : β → α) (inj : Function.Injective u)\n  (per : ∀ (i : β), u i ∈ Function.periodicPts f) (m : ℕ) (multiple : ∀ (i : β), m ∣ Function.minimalPeriod f (u i)) :\n  ∃ k, Fintype.card β ≤ m * k ∧ m * k ≤ Fintype.card α",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2850,
+    "audit_output": "'LM12.cyclePacking' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.advance": {
+    "origin": "123/ONE-032 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Autonomous.lean#L65",
+    "group": "LM12-Autonomous",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Autonomous",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.advance {α : Type} {f : α → α} {L : ℕ → ℕ → α} (hf : LM12.autonomous f L) (w t : ℕ) (ht : 7 ≤ t) (n : ℕ) :\n  L w (t + n) = f^[n] (L w t)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2854,
+    "audit_output": "'LM12.advance' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.lateStop": {
+    "origin": "123/ONE-032 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Autonomous.lean#L72",
+    "group": "LM12-Autonomous",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Autonomous",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.lateStop {α : Type} [Fintype α] {f : α → α} {L : ℕ → ℕ → α} (hf : LM12.autonomous f L) (w t : ℕ) (ht : 7 ≤ t) :\n  ∃ n, L w (t + 36 * n) ∈ Function.periodicPts f",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2857,
+    "audit_output": "'LM12.lateStop' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.forcedPeriod": {
+    "origin": "123/ONE-032 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Autonomous.lean#L87",
+    "group": "LM12-Autonomous",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Autonomous",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.forcedPeriod {α : Type} {f : α → α} {L : ℕ → ℕ → α} (hf : LM12.autonomous f L) (i : Fin 150) (t : ℕ)\n  (ht : 20 ≤ t) : LM12.periodicWord L i (Function.minimalPeriod f (L (LM12.wordOf i) t))",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2860,
+    "audit_output": "'LM12.forcedPeriod' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.time20": {
+    "origin": "123/ONE-032 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Autonomous.lean#L95",
+    "group": "LM12-Autonomous",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Autonomous",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.time20 (i : Fin 150) : 20 ≤ LM12.time i",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2863,
+    "audit_output": "'LM12.time20' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.packedBound": {
+    "origin": "123/ONE-032 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Autonomous.lean#L102",
+    "group": "LM12-Autonomous",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Autonomous",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.packedBound {α : Type} [Fintype α] {f : α → α} {L : ℕ → ℕ → α} (hf : LM12.autonomous f L) (full : Bool)\n  (ok : LM12.correct full L) (r m : ℕ) (size : r ≤ 9) (mode : full = false → r = 1)\n  (div : ∀ (i : Fin 150) (p : ℕ), LM12.periodicWord L i p → m ∣ p) : ∃ k, 150 * r ≤ m * k ∧ m * k ≤ Fintype.card α",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "LM12.clockFiber._native.native_decide.ax_1_1",
+      "LM12.endpoint44._native.native_decide.ax_1_1"
+    ],
+    "line": 2865,
+    "audit_output": "'LM12.packedBound' depends on axioms: [propext, Classical.choice, Quot.sound, LM12.clockFiber._native.native_decide.ax_1_1, LM12.endpoint44._native.native_decide.ax_1_1]"
+  },
+  "LM12.minimumReduced": {
+    "origin": "123/ONE-032 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Autonomous.lean#L139",
+    "group": "LM12-Autonomous",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Autonomous",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.minimumReduced {α : Type} [Fintype α] {f : α → α} {L : ℕ → ℕ → α} (hf : LM12.autonomous f L)\n  (ok : LM12.correct false L) : 152 ≤ Fintype.card α",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "LM12.clockFiber._native.native_decide.ax_1_1",
+      "LM12.endpoint44._native.native_decide.ax_1_1",
+      "LM12.twins._native.native_decide.ax_1_1"
+    ],
+    "line": 2873,
+    "audit_output": "'LM12.minimumReduced' depends on axioms: [propext, Classical.choice, Quot.sound, LM12.clockFiber._native.native_decide.ax_1_1, LM12.endpoint44._native.native_decide.ax_1_1, LM12.twins._native.native_decide.ax_1_1]"
+  },
+  "LM12.minimumFull": {
+    "origin": "123/ONE-032 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Autonomous.lean#L145",
+    "group": "LM12-Autonomous",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Autonomous",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.minimumFull {α : Type} [Fintype α] {f : α → α} {L : ℕ → ℕ → α} (hf : LM12.autonomous f L)\n  (ok : LM12.correct true L) : 1368 ≤ Fintype.card α",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "LM12.clockFiber._native.native_decide.ax_1_1",
+      "LM12.endpoint44._native.native_decide.ax_1_1",
+      "LM12.twins._native.native_decide.ax_1_1"
+    ],
+    "line": 2881,
+    "audit_output": "'LM12.minimumFull' depends on axioms: [propext, Classical.choice, Quot.sound, LM12.clockFiber._native.native_decide.ax_1_1, LM12.endpoint44._native.native_decide.ax_1_1, LM12.twins._native.native_decide.ax_1_1]"
+  },
+  "LM12.fromLag": {
+    "origin": "123/ONE-032 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Autonomous.lean#L153",
+    "group": "LM12-Autonomous",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Autonomous",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.fromLag {α : Type} {L : ℕ → ℕ → α}\n  (ok :\n    ∀ (x y h j l m : ℕ),\n      x < 8192 →\n        y < 8192 →\n          7 ≤ h →\n            7 ≤ j →\n              l < 36 →\n                m < 36 →\n                  (l + h) % 36 = (m + j) % 36 →\n                    Clock123.walk h x = Clock123.walk j y →\n                      L (Clock123.inputs x).2 h = L (Clock123.inputs y).2 j → x = y ∧ l = m) :\n  LM12.correct true L",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2889,
+    "audit_output": "'LM12.fromLag' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.seedTable": {
+    "origin": "123/ONE-032 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Sharp.lean#L14",
+    "group": "LM12-Sharp",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Sharp",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.seedTable : ((List.range 8192).all fun x => LM12.seed7 (Clock123.inputs x).2 == (Clock123.inputs x).1) = true",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "LM12.seedTable._native.native_decide.ax_1_1"
+    ],
+    "line": 2903,
+    "audit_output": "'LM12.seedTable' depends on axioms: [propext, Classical.choice, Quot.sound, LM12.seedTable._native.native_decide.ax_1_1]"
+  },
+  "LM12.seedCorrect": {
+    "origin": "123/ONE-032 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Sharp.lean#L17",
+    "group": "LM12-Sharp",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Sharp",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.seedCorrect {x : ℕ} (hx : x < 8192) : LM12.seed7 (Clock123.inputs x).2 = (Clock123.inputs x).1",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "LM12.seedTable._native.native_decide.ax_1_1"
+    ],
+    "line": 2905,
+    "audit_output": "'LM12.seedCorrect' depends on axioms: [propext, Classical.choice, Quot.sound, LM12.seedTable._native.native_decide.ax_1_1]"
+  },
+  "LM12.seedSmall": {
+    "origin": "123/ONE-032 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Sharp.lean#L21",
+    "group": "LM12-Sharp",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Sharp",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.seedSmall (w : ℕ) : LM12.seed7 w < 152",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2910,
+    "audit_output": "'LM12.seedSmall' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.shortTick": {
+    "origin": "123/ONE-032 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Sharp.lean#L34",
+    "group": "LM12-Sharp",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Sharp",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.shortTick : LM12.autonomous LM12.shortStep LM12.shortLabel",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2912,
+    "audit_output": "'LM12.shortTick' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.longTick": {
+    "origin": "123/ONE-032 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Sharp.lean#L39",
+    "group": "LM12-Sharp",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Sharp",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.longTick : LM12.autonomous LM12.longStep LM12.longLabel",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2914,
+    "audit_output": "'LM12.longTick' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.shortCorrect": {
+    "origin": "123/ONE-032 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Sharp.lean#L45",
+    "group": "LM12-Sharp",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Sharp",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.shortCorrect : LM12.correct false LM12.shortLabel",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Clock123.clockOK._native.native_decide.ax_1_1",
+      "Clock123.orbitOK._native.native_decide.ax_1_1",
+      "Clock123.stepOK._native.native_decide.ax_1_1",
+      "LM12.seedTable._native.native_decide.ax_1_1"
+    ],
+    "line": 2916,
+    "audit_output": "'LM12.shortCorrect' depends on axioms: [propext, Classical.choice, Quot.sound, Clock123.clockOK._native.native_decide.ax_1_1, Clock123.orbitOK._native.native_decide.ax_1_1, Clock123.stepOK._native.native_decide.ax_1_1, LM12.seedTable._native.native_decide.ax_1_1]"
+  },
+  "LM12.longCorrect": {
+    "origin": "123/ONE-032 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Sharp.lean#L53",
+    "group": "LM12-Sharp",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Sharp",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.longCorrect : LM12.correct true LM12.longLabel",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Clock123.clockOK._native.native_decide.ax_1_1",
+      "Clock123.orbitOK._native.native_decide.ax_1_1",
+      "Clock123.stepOK._native.native_decide.ax_1_1",
+      "LM12.seedTable._native.native_decide.ax_1_1"
+    ],
+    "line": 2924,
+    "audit_output": "'LM12.longCorrect' depends on axioms: [propext, Classical.choice, Quot.sound, Clock123.clockOK._native.native_decide.ax_1_1, Clock123.orbitOK._native.native_decide.ax_1_1, Clock123.stepOK._native.native_decide.ax_1_1, LM12.seedTable._native.native_decide.ax_1_1]"
+  },
+  "LM12.sharpReduced": {
+    "origin": "123/ONE-032 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Sharp.lean#L64",
+    "group": "LM12-Sharp",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Sharp",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.sharpReduced : IsLeast (LM12.feasible false) 152",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Clock123.clockOK._native.native_decide.ax_1_1",
+      "Clock123.orbitOK._native.native_decide.ax_1_1",
+      "Clock123.stepOK._native.native_decide.ax_1_1",
+      "LM12.clockFiber._native.native_decide.ax_1_1",
+      "LM12.endpoint44._native.native_decide.ax_1_1",
+      "LM12.seedTable._native.native_decide.ax_1_1",
+      "LM12.twins._native.native_decide.ax_1_1"
+    ],
+    "line": 2932,
+    "audit_output": "'LM12.sharpReduced' depends on axioms: [propext, Classical.choice, Quot.sound, Clock123.clockOK._native.native_decide.ax_1_1, Clock123.orbitOK._native.native_decide.ax_1_1, Clock123.stepOK._native.native_decide.ax_1_1, LM12.clockFiber._native.native_decide.ax_1_1, LM12.endpoint44._native.native_decide.ax_1_1, LM12.seedTable._native.native_decide.ax_1_1, LM12.twins._native.native_decide.ax_1_1]"
+  },
+  "LM12.sharpFull": {
+    "origin": "123/ONE-032 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Sharp.lean#L69",
+    "group": "LM12-Sharp",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Sharp",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.sharpFull : IsLeast (LM12.feasible true) 1368",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Clock123.clockOK._native.native_decide.ax_1_1",
+      "Clock123.orbitOK._native.native_decide.ax_1_1",
+      "Clock123.stepOK._native.native_decide.ax_1_1",
+      "LM12.clockFiber._native.native_decide.ax_1_1",
+      "LM12.endpoint44._native.native_decide.ax_1_1",
+      "LM12.seedTable._native.native_decide.ax_1_1",
+      "LM12.twins._native.native_decide.ax_1_1"
+    ],
+    "line": 2943,
+    "audit_output": "'LM12.sharpFull' depends on axioms: [propext, Classical.choice, Quot.sound, Clock123.clockOK._native.native_decide.ax_1_1, Clock123.orbitOK._native.native_decide.ax_1_1, Clock123.stepOK._native.native_decide.ax_1_1, LM12.clockFiber._native.native_decide.ax_1_1, LM12.endpoint44._native.native_decide.ax_1_1, LM12.seedTable._native.native_decide.ax_1_1, LM12.twins._native.native_decide.ax_1_1]"
+  },
+  "LM12.registerEquiv": {
+    "origin": "123/ONE-032 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Sharp.lean#L81",
+    "group": "LM12-Sharp",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Sharp",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.registerEquiv {α : Type} (L : ℕ → ℕ → α) : LM12.registerRecovery L ↔ LM12.correct true L",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2954,
+    "audit_output": "'LM12.registerEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.sharpRegister": {
+    "origin": "123/ONE-032 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Sharp.lean#L105",
+    "group": "LM12-Sharp",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Sharp",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.sharpRegister : IsLeast LM12.registerSizes 1368",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Clock123.clockOK._native.native_decide.ax_1_1",
+      "Clock123.orbitOK._native.native_decide.ax_1_1",
+      "Clock123.stepOK._native.native_decide.ax_1_1",
+      "LM12.clockFiber._native.native_decide.ax_1_1",
+      "LM12.endpoint44._native.native_decide.ax_1_1",
+      "LM12.seedTable._native.native_decide.ax_1_1",
+      "LM12.twins._native.native_decide.ax_1_1"
+    ],
+    "line": 2956,
+    "audit_output": "'LM12.sharpRegister' depends on axioms: [propext, Classical.choice, Quot.sound, Clock123.clockOK._native.native_decide.ax_1_1, Clock123.orbitOK._native.native_decide.ax_1_1, Clock123.stepOK._native.native_decide.ax_1_1, LM12.clockFiber._native.native_decide.ax_1_1, LM12.endpoint44._native.native_decide.ax_1_1, LM12.seedTable._native.native_decide.ax_1_1, LM12.twins._native.native_decide.ax_1_1]"
+  },
+  "LM12.twins": {
+    "origin": "123/ONE-032 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Period.lean#L8",
+    "group": "LM12-Period",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Period",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.twins (i : Fin 150) :\n  LM12.twinA i < 8192 ∧\n    LM12.twinB i < 8192 ∧\n      LM12.twinA i ≠ LM12.twinB i ∧\n        (Clock123.inputs (LM12.start i)).2 = (Clock123.inputs (LM12.twinA i)).2 ∧\n          (Clock123.inputs (LM12.start i)).2 = (Clock123.inputs (LM12.twinB i)).2 ∧\n            Clock123.walk 20 (LM12.twinA i) = Clock123.walk 22 (LM12.twinB i) ∧\n              Clock123.walk 20 (LM12.twinB i) = Clock123.walk 22 (LM12.twinA i)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "LM12.twins._native.native_decide.ax_1_1"
+    ],
+    "line": 2967,
+    "audit_output": "'LM12.twins' depends on axioms: [propext, Classical.choice, Quot.sound, LM12.twins._native.native_decide.ax_1_1]"
+  },
+  "LM12.twinShift": {
+    "origin": "123/ONE-032 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Period.lean#L14",
+    "group": "LM12-Period",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Period",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.twinShift (i : Fin 150) (n : ℕ) :\n  Clock123.walk (20 + n) (LM12.twinA i) = Clock123.walk (22 + n) (LM12.twinB i) ∧\n    Clock123.walk (20 + n) (LM12.twinB i) = Clock123.walk (22 + n) (LM12.twinA i)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "LM12.twins._native.native_decide.ax_1_1"
+    ],
+    "line": 2976,
+    "audit_output": "'LM12.twinShift' depends on axioms: [propext, Classical.choice, Quot.sound, LM12.twins._native.native_decide.ax_1_1]"
+  },
+  "LM12.twinOrbit": {
+    "origin": "123/ONE-032 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Period.lean#L20",
+    "group": "LM12-Period",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Period",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.twinOrbit (i : Fin 150) (n k : ℕ) :\n  Clock123.walk (20 + n) (LM12.twinA i) = Clock123.walk (20 + n + 4 * k) (LM12.twinA i)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "LM12.twins._native.native_decide.ax_1_1"
+    ],
+    "line": 2980,
+    "audit_output": "'LM12.twinOrbit' depends on axioms: [propext, Classical.choice, Quot.sound, LM12.twins._native.native_decide.ax_1_1]"
+  },
+  "LM12.forceFour": {
+    "origin": "123/ONE-032 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Period.lean#L34",
+    "group": "LM12-Period",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Period",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.forceFour {α : Type} (label : ℕ → ℕ → α)\n  (ok :\n    ∀ (x y h j : ℕ),\n      x < 8192 →\n        y < 8192 →\n          7 ≤ h →\n            7 ≤ j →\n              Clock123.walk h x = Clock123.walk j y →\n                label (Clock123.inputs x).2 h = label (Clock123.inputs y).2 j → x = y)\n  (i : Fin 150) (p : ℕ) (per : LM12.periodicWord label i p) : 4 ∣ p",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "LM12.twins._native.native_decide.ax_1_1"
+    ],
+    "line": 2983,
+    "audit_output": "'LM12.forceFour' depends on axioms: [propext, Classical.choice, Quot.sound, LM12.twins._native.native_decide.ax_1_1]"
+  },
+  "LM12.forceThirtySix": {
+    "origin": "123/ONE-032 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Period.lean#L49",
+    "group": "LM12-Period",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Period",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.forceThirtySix {α : Type} (label : ℕ → ℕ → α)\n  (ok :\n    ∀ (x y h j : ℕ),\n      x < 8192 →\n        y < 8192 →\n          7 ≤ h →\n            7 ≤ j →\n              Clock123.walk h x = Clock123.walk j y →\n                label (Clock123.inputs x).2 h = label (Clock123.inputs y).2 j → x = y ∧ h % 36 = j % 36)\n  (i : Fin 150) (p : ℕ) (per : LM12.periodicWord label i p) : 36 ∣ p",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "LM12.twins._native.native_decide.ax_1_1"
+    ],
+    "line": 2994,
+    "audit_output": "'LM12.forceThirtySix' depends on axioms: [propext, Classical.choice, Quot.sound, LM12.twins._native.native_decide.ax_1_1]"
+  },
+  "LM12.endpoint44": {
+    "origin": "123/ONE-030 123/ONE-031 123/ONE-032",
+    "description": "../LM15/../LM14/../LM13/../LM12/Timing.lean#L4",
+    "group": "LM12-Timing",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Timing",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.endpoint44 (i : Fin 150) (k : ℕ) : Clock123.walk (LM12.time i + 4 * k) (LM12.start i) = 44",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "LM12.clockFiber._native.native_decide.ax_1_1",
+      "LM12.endpoint44._native.native_decide.ax_1_1"
+    ],
+    "line": 3008,
+    "audit_output": "'LM12.endpoint44' depends on axioms: [propext, Classical.choice, Quot.sound, LM12.clockFiber._native.native_decide.ax_1_1, LM12.endpoint44._native.native_decide.ax_1_1]"
+  },
+  "LM12.lower1350": {
+    "origin": "123/ONE-030 123/ONE-031 123/ONE-032",
+    "description": "../LM15/../LM14/../LM13/../LM12/Timing.lean#L14",
+    "group": "LM12-Timing",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Timing",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.lower1350 {s : ℕ} (out : ℕ → ℕ → Fin s)\n  (good :\n    ∀ (x y h j l m : ℕ),\n      x < 8192 →\n        y < 8192 →\n          7 ≤ h →\n            7 ≤ j →\n              l < 36 →\n                m < 36 →\n                  (l + h) % 36 = (m + j) % 36 →\n                    Clock123.walk h x = Clock123.walk j y → out x h = out y j → x = y ∧ l = m) :\n  1350 ≤ s",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "LM12.clockFiber._native.native_decide.ax_1_1",
+      "LM12.endpoint44._native.native_decide.ax_1_1"
+    ],
+    "line": 3014,
+    "audit_output": "'LM12.lower1350' depends on axioms: [propext, Classical.choice, Quot.sound, LM12.clockFiber._native.native_decide.ax_1_1, LM12.endpoint44._native.native_decide.ax_1_1]"
+  },
+  "LM12.packetWidth": {
+    "origin": "123/ONE-030 123/ONE-031 123/ONE-032",
+    "description": "../LM15/../LM14/../LM13/../LM12/Timing.lean#L37",
+    "group": "LM12-Timing",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Timing",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.packetWidth (b : Bool) (x h : ℕ) (hx : x < 8192) : LM12.packet b x h < if b = true then 1368 else 1350",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Clock123.clockOK._native.native_decide.ax_1_1",
+      "Clock123.orbitOK._native.native_decide.ax_1_1",
+      "Clock123.stepOK._native.native_decide.ax_1_1"
+    ],
+    "line": 3031,
+    "audit_output": "'LM12.packetWidth' depends on axioms: [propext, Classical.choice, Quot.sound, Clock123.clockOK._native.native_decide.ax_1_1, Clock123.orbitOK._native.native_decide.ax_1_1, Clock123.stepOK._native.native_decide.ax_1_1]"
+  },
+  "LM12.packetRecovery": {
+    "origin": "123/ONE-030 123/ONE-031 123/ONE-032",
+    "description": "../LM15/../LM14/../LM13/../LM12/Timing.lean#L43",
+    "group": "LM12-Timing",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Timing",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.packetRecovery {x y h j : ℕ} (hx : x < 8192) (hy : y < 8192) (b : Bool)\n  (endpt : Clock123.walk h x = Clock123.walk j y) (eq : LM12.packet b x h = LM12.packet b y j) {u v : ZMod 27}\n  {l m : ZMod 36} (hu : LM12.high h u = LM12.high j v) (hl : l + ↑h = m + ↑j) : x = y ∧ h % 36 = j % 36 ∧ u = v ∧ l = m",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Clock123.clockOK._native.native_decide.ax_1_1",
+      "Clock123.orbitOK._native.native_decide.ax_1_1",
+      "Clock123.stepOK._native.native_decide.ax_1_1"
+    ],
+    "line": 3038,
+    "audit_output": "'LM12.packetRecovery' depends on axioms: [propext, Classical.choice, Quot.sound, Clock123.clockOK._native.native_decide.ax_1_1, Clock123.orbitOK._native.native_decide.ax_1_1, Clock123.stepOK._native.native_decide.ax_1_1]"
+  },
+  "LM12.autonomousReduced": {
+    "origin": "123/ONE-030 123/ONE-031 123/ONE-032",
+    "description": "../LM15/../LM14/../LM13/../LM12/Timing.lean#L51",
+    "group": "LM12-Timing",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Timing",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.autonomousReduced {ι : Type} [Fintype ι] {s : ℕ} (C : Finset ι) (p : ι → ℕ) (separate : 150 ≤ ∑ i ∈ C, p i)\n  (fit : ∑ i ∈ C, p i ≤ s) (safe : ∀ i ∈ C, ∀ (k : ℕ), k * p i % 4 ≠ 2) : 152 ≤ s",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3047,
+    "audit_output": "'LM12.autonomousReduced' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.autonomousFull": {
+    "origin": "123/ONE-030 123/ONE-031 123/ONE-032",
+    "description": "../LM15/../LM14/../LM13/../LM12/Timing.lean#L58",
+    "group": "LM12-Timing",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Timing",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.autonomousFull {ι : Type} [Fintype ι] {s : ℕ} (C : Finset ι) (p : ι → ℕ) (separate : 1350 ≤ ∑ i ∈ C, p i)\n  (fit : ∑ i ∈ C, p i ≤ s) (safe : ∀ i ∈ C, 36 ∣ p i) : 1368 ≤ s",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3050,
+    "audit_output": "'LM12.autonomousFull' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.tickDial": {
+    "origin": "123/ONE-030 123/ONE-031 123/ONE-032",
+    "description": "../LM15/../LM14/../LM13/../LM12/Timing.lean#L68",
+    "group": "LM12-Timing",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Timing",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.tickDial (x h : ℕ) : LM12.dial x (h + 1) = LM12.tick (LM12.dial x h)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3053,
+    "audit_output": "'LM12.tickDial' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.dialWidth": {
+    "origin": "123/ONE-030 123/ONE-031 123/ONE-032",
+    "description": "../LM15/../LM14/../LM13/../LM12/Timing.lean#L72",
+    "group": "LM12-Timing",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Timing",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.dialWidth (x h : ℕ) (hx : x < 8192) : LM12.dial x h < 1368",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Clock123.clockOK._native.native_decide.ax_1_1",
+      "Clock123.orbitOK._native.native_decide.ax_1_1",
+      "Clock123.stepOK._native.native_decide.ax_1_1"
+    ],
+    "line": 3055,
+    "audit_output": "'LM12.dialWidth' depends on axioms: [propext, Classical.choice, Quot.sound, Clock123.clockOK._native.native_decide.ax_1_1, Clock123.orbitOK._native.native_decide.ax_1_1, Clock123.stepOK._native.native_decide.ax_1_1]"
+  },
+  "LM12.dialRecovery": {
+    "origin": "123/ONE-030 123/ONE-031 123/ONE-032",
+    "description": "../LM15/../LM14/../LM13/../LM12/Timing.lean#L78",
+    "group": "LM12-Timing",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Timing",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.dialRecovery {x y h j : ℕ} (hx : x < 8192) (hy : y < 8192) (endpt : Clock123.walk h x = Clock123.walk j y)\n  (eq : LM12.dial x h = LM12.dial y j) {u v : ZMod 27} {l m : ZMod 36} (hu : LM12.high h u = LM12.high j v)\n  (hl : l + ↑h = m + ↑j) : x = y ∧ h % 36 = j % 36 ∧ u = v ∧ l = m",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Clock123.clockOK._native.native_decide.ax_1_1",
+      "Clock123.orbitOK._native.native_decide.ax_1_1",
+      "Clock123.stepOK._native.native_decide.ax_1_1"
+    ],
+    "line": 3062,
+    "audit_output": "'LM12.dialRecovery' depends on axioms: [propext, Classical.choice, Quot.sound, Clock123.clockOK._native.native_decide.ax_1_1, Clock123.orbitOK._native.native_decide.ax_1_1, Clock123.stepOK._native.native_decide.ax_1_1]"
+  },
+  "LM12.tickReduced": {
+    "origin": "123/ONE-030 123/ONE-031 123/ONE-032",
+    "description": "../LM15/../LM14/../LM13/../LM12/Timing.lean#L91",
+    "group": "LM12-Timing",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Timing",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.tickReduced (x h : ℕ) :\n  Clock123.report true x (h + 1) = Clock123.report true x h / 4 * 4 + (Clock123.report true x h + 1) % 4",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3071,
+    "audit_output": "'LM12.tickReduced' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.fiberBound": {
+    "origin": "123/ONE-034",
+    "description": "../LM15/../LM14/../LM13/../LM12/Bounds.lean#L13",
+    "group": "LM12-Bounds",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Bounds",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.fiberBound {s n a : ℕ} {w : Fin n → ℕ} {known : Bool} (f : LM12.fiber n w known a) {out : ℕ → Fin s}\n  (good : LM12.separates known s out) : n ≤ s",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3074,
+    "audit_output": "'LM12.fiberBound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.bound39": {
+    "origin": "123/ONE-034",
+    "description": "../LM15/../LM14/../LM13/../LM12/Bounds.lean#L23",
+    "group": "LM12-Bounds",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Bounds",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.bound39 {s : ℕ} {out : ℕ → Fin s} (ok : LM12.separates false s out) : 39 ≤ s",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "LM12.bound39._native.native_decide.ax_1_1"
+    ],
+    "line": 3077,
+    "audit_output": "'LM12.bound39' depends on axioms: [propext, Classical.choice, Quot.sound, LM12.bound39._native.native_decide.ax_1_1]"
+  },
+  "LM12.bound13": {
+    "origin": "123/ONE-034",
+    "description": "../LM15/../LM14/../LM13/../LM12/Bounds.lean#L30",
+    "group": "LM12-Bounds",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Bounds",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.bound13 {s : ℕ} {out : ℕ → Fin s} (ok : LM12.separates true s out) : 13 ≤ s",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "LM12.bound13._native.native_decide.ax_1_1"
+    ],
+    "line": 3079,
+    "audit_output": "'LM12.bound13' depends on axioms: [propext, Classical.choice, Quot.sound, LM12.bound13._native.native_decide.ax_1_1]"
+  },
+  "LM12.clockFiber": {
+    "origin": "123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Bounds.lean#L38",
+    "group": "LM12-Bounds",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Bounds",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.clockFiber :\n  (∀ (i j : Fin 150), LM12.start i = LM12.start j → i = j) ∧\n    ∀ (i : Fin 150), LM12.start i < 8192 ∧ 7 ≤ LM12.time i ∧ Clock123.walk (LM12.time i) (LM12.start i) = 44",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "LM12.clockFiber._native.native_decide.ax_1_1"
+    ],
+    "line": 3081,
+    "audit_output": "'LM12.clockFiber' depends on axioms: [propext, Classical.choice, Quot.sound, LM12.clockFiber._native.native_decide.ax_1_1]"
+  },
+  "LM12.lower150": {
+    "origin": "123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Bounds.lean#L42",
+    "group": "LM12-Bounds",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Bounds",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.lower150 {s : ℕ} (out : ℕ → ℕ → Fin s)\n  (good :\n    ∀ (x y h j : ℕ),\n      x < 8192 → y < 8192 → 7 ≤ h → 7 ≤ j → Clock123.walk h x = Clock123.walk j y → out x h = out y j → x = y) :\n  150 ≤ s",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "LM12.clockFiber._native.native_decide.ax_1_1"
+    ],
+    "line": 3088,
+    "audit_output": "'LM12.lower150' depends on axioms: [propext, Classical.choice, Quot.sound, LM12.clockFiber._native.native_decide.ax_1_1]"
+  },
+  "LM12.noHalfCollision": {
+    "origin": "123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Bounds.lean#L52",
+    "group": "LM12-Bounds",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Bounds",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.noHalfCollision (p : ℕ) (h : ∀ (k : ℕ), k * p % 4 ≠ 2) : 4 ∣ p",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3094,
+    "audit_output": "'LM12.noHalfCollision' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.cycleBudget": {
+    "origin": "123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Bounds.lean#L57",
+    "group": "LM12-Bounds",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Bounds",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.cycleBudget {α : Type} [Fintype α] {m n s : ℕ} (cycles : Finset α) (period : α → ℕ)\n  (separate : n ≤ ∑ i ∈ cycles, period i) (fit : ∑ i ∈ cycles, period i ≤ s) (tick : ∀ i ∈ cycles, m ∣ period i) :\n  ∃ k, n ≤ m * k ∧ m * k ≤ s",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3096,
+    "audit_output": "'LM12.cycleBudget' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.liftNineLower": {
+    "origin": "123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Bounds.lean#L64",
+    "group": "LM12-Bounds",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Bounds",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.liftNineLower {s : ℕ} (out : Fin 150 → Fin 9 → Fin s)\n  (recover : ∀ (i j : Fin 150) (a b : Fin 9), out i a = out j b → i = j ∧ a = b) : 1350 ≤ s",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3100,
+    "audit_output": "'LM12.liftNineLower' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.undoHigh": {
+    "origin": "123/ONE-034 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Receiver.lean#L7",
+    "group": "LM12-Receiver",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Receiver",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.undoHigh (h : ℕ) (u : ZMod 27) : 5 ^ h * LM12.high h u = u",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3103,
+    "audit_output": "'LM12.undoHigh' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.highCycle": {
+    "origin": "123/ONE-034 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Receiver.lean#L11",
+    "group": "LM12-Receiver",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Receiver",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.highCycle (h : ℕ) (u : ZMod 27) : LM12.high (h + 18) u = LM12.high h u",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3105,
+    "audit_output": "'LM12.highCycle' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.phaseHighCRT": {
+    "origin": "123/ONE-034 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Receiver.lean#L15",
+    "group": "LM12-Receiver",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Receiver",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.phaseHighCRT {a b : ℕ} (ha : a < 108) (hb : b < 108) (hp : a % 4 = b % 4) (hu : a % 27 = b % 27) : a = b",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3107,
+    "audit_output": "'LM12.phaseHighCRT' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.liftCoordinates": {
+    "origin": "123/ONE-034 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Receiver.lean#L18",
+    "group": "LM12-Receiver",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Receiver",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.liftCoordinates (h : ℕ) {u v : ZMod 27} {l m : ZMod 36} (hu : LM12.high h u = LM12.high h v)\n  (hl : l + ↑h = m + ↑h) : u = v ∧ l = m",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3109,
+    "audit_output": "'LM12.liftCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.completeArchive": {
+    "origin": "123/ONE-034 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Receiver.lean#L22",
+    "group": "LM12-Receiver",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Receiver",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.completeArchive {k x y h : ℕ} (hk : k < 3) (hx : x < 8192) (hy : y < 8192)\n  (ph : k = 0 ∨ R123.phase x = R123.phase y) (endpt : R123.walk h x = R123.walk h y)\n  (msg : (R123.run k x h).2 = (R123.run k y h).2) {u v : ZMod 27} {l m : ZMod 36} (hu : LM12.high h u = LM12.high h v)\n  (hl : l + ↑h = m + ↑h) : x = y ∧ u = v ∧ l = m",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "R123.stableOK._native.native_decide.ax_1_1",
+      "R123.stepOK._native.native_decide.ax_1_1",
+      "R123.testOK._native.native_decide.ax_1_1"
+    ],
+    "line": 3112,
+    "audit_output": "'LM12.completeArchive' depends on axioms: [propext, Classical.choice, Quot.sound, R123.stableOK._native.native_decide.ax_1_1, R123.stepOK._native.native_decide.ax_1_1, R123.testOK._native.native_decide.ax_1_1]"
+  },
+  "LM12.freezeSeven": {
+    "origin": "123/ONE-034 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Receiver.lean#L31",
+    "group": "LM12-Receiver",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Receiver",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.freezeSeven (k x n : ℕ) (hk : k = 0 ∨ k = 2) : (R123.run k x (7 + n)).2 = (R123.run k x 7).2",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3122,
+    "audit_output": "'LM12.freezeSeven' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.clockJoint": {
+    "origin": "123/ONE-034 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Receiver.lean#L39",
+    "group": "LM12-Receiver",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Receiver",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.clockJoint {x y h j : ℕ} (hx : x < 8192) (hy : y < 8192) (b : Bool)\n  (same : Clock123.combined b x h = Clock123.combined b y j) : x = y ∧ h % 4 = j % 4",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Clock123.clockOK._native.native_decide.ax_1_1",
+      "Clock123.orbitOK._native.native_decide.ax_1_1",
+      "Clock123.stepOK._native.native_decide.ax_1_1"
+    ],
+    "line": 3124,
+    "audit_output": "'LM12.clockJoint' depends on axioms: [propext, Classical.choice, Quot.sound, Clock123.clockOK._native.native_decide.ax_1_1, Clock123.orbitOK._native.native_decide.ax_1_1, Clock123.stepOK._native.native_decide.ax_1_1]"
+  },
+  "LM12.extraNine": {
+    "origin": "123/ONE-034 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Receiver.lean#L46",
+    "group": "LM12-Receiver",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Receiver",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.extraNine (h j : ℕ) (h4 : h % 4 = j % 4) (h9 : h / 4 % 9 = j / 4 % 9) : h % 36 = j % 36",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3132,
+    "audit_output": "'LM12.extraNine' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.clockLift": {
+    "origin": "123/ONE-034 123/ONE-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/Receiver.lean#L49",
+    "group": "LM12-Receiver",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Receiver",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.clockLift {x y h j : ℕ} (hx : x < 8192) (hy : y < 8192) (b : Bool)\n  (same : Clock123.combined b x h = Clock123.combined b y j) (h9 : h / 4 % 9 = j / 4 % 9) {u v : ZMod 27}\n  {l m : ZMod 36} (hu : LM12.high h u = LM12.high j v) (hl : l + ↑h = m + ↑j) : x = y ∧ h % 36 = j % 36 ∧ u = v ∧ l = m",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "Clock123.clockOK._native.native_decide.ax_1_1",
+      "Clock123.orbitOK._native.native_decide.ax_1_1",
+      "Clock123.stepOK._native.native_decide.ax_1_1"
+    ],
+    "line": 3134,
+    "audit_output": "'LM12.clockLift' depends on axioms: [propext, Classical.choice, Quot.sound, Clock123.clockOK._native.native_decide.ax_1_1, Clock123.orbitOK._native.native_decide.ax_1_1, Clock123.stepOK._native.native_decide.ax_1_1]"
+  },
+  "LM12.momentInverse": {
+    "origin": "123/FOUR-017 123/FOUR-018",
+    "description": "../LM15/../LM14/../LM13/../LM12/Principles.lean#L5",
+    "group": "LM12-Principles",
+    "objects": [
+      "Reconstruction",
+      "Information"
+    ],
+    "module": "Principles",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/FOUR/LEAN_INDEX.md",
+    "signature": "LM12.momentInverse {n shift : ℕ} {q a b : Fin n → ℝ} (hq : Function.Injective q) (nz : ∀ (i : Fin n), q i ≠ 0)\n  (h : ∀ (k : Fin n), ∑ i, a i * q i ^ (shift + ↑k) = ∑ i, b i * q i ^ (shift + ↑k)) : a = b",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3143,
+    "audit_output": "'LM12.momentInverse' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.signedCertificate": {
+    "origin": "123/TWO-038",
+    "description": "../LM15/../LM14/../LM13/../LM12/Principles.lean#L16",
+    "group": "LM12-Principles",
+    "objects": [
+      "Observation",
+      "Calibration",
+      "Stability"
+    ],
+    "module": "Principles",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "LM12.signedCertificate {ι : Type} [Fintype ι] (w gap : ι → ℝ) (hw : ∀ (i : ι), 0 < w i) (hg : ∀ (i : ι), 0 ≤ gap i) :\n  ∑ i, w i * gap i = 0 ↔ ∀ (i : ι), gap i = 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3146,
+    "audit_output": "'LM12.signedCertificate' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.tangentGap": {
+    "origin": "123/TWO-038",
+    "description": "../LM15/../LM14/../LM13/../LM12/Principles.lean#L22",
+    "group": "LM12-Principles",
+    "objects": [
+      "Observation",
+      "Calibration",
+      "Stability"
+    ],
+    "module": "Principles",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "LM12.tangentGap {x y m : ℝ} (h : x < y) (h' : m < 0) : 0 < m * (x - y)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3149,
+    "audit_output": "'LM12.tangentGap' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.weightedRatio": {
+    "origin": "123/TWO-028",
+    "description": "../LM15/../LM14/../LM13/../LM12/Principles.lean#L25",
+    "group": "LM12-Principles",
+    "objects": [
+      "Observation",
+      "Calibration",
+      "Stability"
+    ],
+    "module": "Principles",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "LM12.weightedRatio {ι : Type} [Fintype ι] (w x r : ι → ℝ) (hw : ∀ (i : ι), 0 ≤ w i)\n  (h : ∀ (i j : ι), 0 ≤ (x i - x j) * (r i - r j)) :\n  (∑ i, w i * x i) * ∑ i, w i * r i ≤ (∑ i, w i) * ∑ i, w i * x i * r i",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3151,
+    "audit_output": "'LM12.weightedRatio' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.transcriptBudget": {
+    "origin": "123/THREE-021",
+    "description": "../LM15/../LM14/../LM13/../LM12/Principles.lean#L36",
+    "group": "LM12-Principles",
+    "objects": [
+      "Strategy",
+      "Complexity",
+      "Reconstruction"
+    ],
+    "module": "Principles",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/THREE/LEAN_INDEX.md",
+    "signature": "LM12.transcriptBudget {α : Type} [Fintype α] {k : ℕ} (code : α → Fin k → Bool) (ok : Function.Injective code) :\n  Fintype.card α ≤ 2 ^ k",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3155,
+    "audit_output": "'LM12.transcriptBudget' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.sixAndThree": {
+    "origin": "123/THREE-021",
+    "description": "../LM15/../LM14/../LM13/../LM12/Principles.lean#L41",
+    "group": "LM12-Principles",
+    "objects": [
+      "Strategy",
+      "Complexity",
+      "Reconstruction"
+    ],
+    "module": "Principles",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/THREE/LEAN_INDEX.md",
+    "signature": "LM12.sixAndThree (k : ℕ) : (6 ≤ 2 ^ k ↔ 3 ≤ k) ∧ (3 ≤ 2 ^ k ↔ 2 ≤ k)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3158,
+    "audit_output": "'LM12.sixAndThree' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.clockRounding": {
+    "origin": "123/ONE-030",
+    "description": "../LM15/../LM14/../LM13/../LM12/Principles.lean#L48",
+    "group": "LM12-Principles",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Principles",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.clockRounding (s : ℕ) (n : 150 ≤ s) (d : 4 ∣ s) : 152 ≤ s",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3160,
+    "audit_output": "'LM12.clockRounding' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.fullClockRounding": {
+    "origin": "123/ONE-031",
+    "description": "../LM15/../LM14/../LM13/../LM12/Principles.lean#L49",
+    "group": "LM12-Principles",
+    "objects": [
+      "Information",
+      "Reconstruction",
+      "Complexity"
+    ],
+    "module": "Principles",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM12.fullClockRounding (s : ℕ) (n : 1350 ≤ s) (d : 36 ∣ s) : 1368 ≤ s",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3162,
+    "audit_output": "'LM12.fullClockRounding' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM12.hiddenSuffix": {
+    "origin": "123/TWO-024",
+    "description": "../LM15/../LM14/../LM13/../LM12/Principles.lean#L51",
+    "group": "LM12-Principles",
+    "objects": [
+      "Observation",
+      "Calibration",
+      "Stability"
+    ],
+    "module": "Principles",
+    "original": "../../GEN7/Run_123/duck_run_20261231T080700Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "LM12.hiddenSuffix {α β : Type} (J : α → ℕ) (clock : α → β) (encode : ℕ → β) (decode : β → ℕ) (good : α → Prop)\n  (a : ∀ (x : α), good x → clock x = encode (J x)) (b : ∀ (x : α), good x → decode (clock x) = J x) {x y : α}\n  (hx : good x) (hy : good y) : clock x = clock y ↔ J x = J y",
+    "axioms": [],
+    "line": 3164,
+    "audit_output": "'LM12.hiddenSuffix' does not depend on any axioms"
+  }
+}

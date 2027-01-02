@@ -6,29 +6,35 @@ Find a question, read the evidence and pick up where another investigation left 
 
 [Browse all studies](CATALOG.md) · [Contribute a study](CONTRIBUTING.md) · [Download Duck and SAMcalc](https://github.com/iwtbotiwtwot/samcalc_v3) · [Machine catalog](INDEX.json)
 
+## Reviews and Lean results
+
+Open a study folder to see its review ledgers and Lean results where available. For example, [DRX-000121](studies/DRX-000121/) includes [the full 121R review](studies/DRX-000121/DRX-000121R/README.md) and [55 Lean declarations](studies/DRX-000121/Lean/README.md). The [catalog](CATALOG.md) links directly to each supplement.
+
+Reviewers record what they checked, corrected or left open. Lean results give the exact statement and axioms for each checked declaration. A declaration can cover one lemma or a finite case within a larger investigation. Duck's format-1 import continues to retrieve the original study. The supplemental files have separate checksums.
+
 ## Latest studies and reviews
 
 Browse 24 consecutive studies from DRX-000103 through DRX-000126.
 
-- [DRX-000126 · How many lessons does a computational decision need?](studies/DRX-000126/SUMMARY.md) · [33 review decisions](features/DRX-000126R/README.md)
-- [DRX-000125 · How little evidence does Duck Intelligence need?](studies/DRX-000125/SUMMARY.md) · [49 review decisions and four corrections](features/DRX-000125R/README.md)
+- [DRX-000126 · How many lessons does a computational decision need?](studies/DRX-000126/SUMMARY.md) · [33 review decisions](studies/DRX-000126/DRX-000126R/README.md)
+- [DRX-000125 · How little evidence does Duck Intelligence need?](studies/DRX-000125/SUMMARY.md) · [49 review decisions and four corrections](studies/DRX-000125/DRX-000125R/README.md)
 
 - [DRX-000124 · Which discoveries should become SAMcalc operations?](studies/DRX-000124/SUMMARY.md) compares prototypes across nine prior studies.
-- [DRX-000123 · Which measurement comes next?](studies/DRX-000123/SUMMARY.md) · [Review](features/DRX-000123R/README.md)
-- [DRX-000122 · Recovering a ring from variance](studies/DRX-000122/SUMMARY.md) · [Review](features/DRX-000122R/README.md)
-- [DRX-000121 · Mersenne prime search](studies/DRX-000121/SUMMARY.md) · [Review](features/DRX-000121R/README.md)
-- [DRX-000120 · What must a strategy remember?](studies/DRX-000120/SUMMARY.md) · [First review](features/DRX-000120R/README.md) · [Follow-up and corrections](features/DRX-000120R2/README.md)
+- [DRX-000123 · Which measurement comes next?](studies/DRX-000123/SUMMARY.md) · [Review](studies/DRX-000123/DRX-000123R/README.md)
+- [DRX-000122 · Recovering a ring from variance](studies/DRX-000122/SUMMARY.md) · [Review](studies/DRX-000122/DRX-000122R/README.md)
+- [DRX-000121 · Mersenne prime search](studies/DRX-000121/SUMMARY.md) · [Review](studies/DRX-000121/DRX-000121R/README.md)
+- [DRX-000120 · What must a strategy remember?](studies/DRX-000120/SUMMARY.md) · [First review](studies/DRX-000120/DRX-000120R/README.md) · [Follow-up and corrections](studies/DRX-000120/DRX-000120R2/README.md)
 - [DRX-000119 · How much information does an observation preserve?](studies/DRX-000119/SUMMARY.md) explores binary carries, clock readings and error-tolerant strategies.
 - [DRX-000116S · Synthesis](features/DRX-000116S/README.md) connects the clock and reconstruction studies.
-- Check [DRX-000115R](features/DRX-000115R/README.md) and [DRX-000118R](features/DRX-000118R/README.md) for 1,540 review decisions, including corrections.
+- Check [DRX-000115R](studies/DRX-000115/DRX-000115R/README.md) and [DRX-000118R](studies/DRX-000118/DRX-000118R/README.md) for 1,540 review decisions, including corrections.
 - How much can a single bit tell us about zeta zeros? [Read the RH investigation](studies/DRX-000118/SUMMARY.md).
-- Can six flashes locate a clock? [Explore adaptive observation](studies/DRX-000117/SUMMARY.md) and [check the 282 review decisions](features/DRX-000117R/README.md).
+- Can six flashes locate a clock? [Explore adaptive observation](studies/DRX-000117/SUMMARY.md) and [check the 282 review decisions](studies/DRX-000117/DRX-000117R/README.md).
 - Can another measurement reveal five hidden trits? [Explore SAMcalc](studies/DRX-000115/SUMMARY.md).
 - How much research can run locally? Follow [the first local peer](studies/DRX-000111/SUMMARY.md), [measurement selection](studies/DRX-000112/SUMMARY.md) and [reasoning efficiency](studies/DRX-000113/SUMMARY.md).
 
 ## What Else Can Arithmetic Do?
 
-[Review of DRX-000116](features/DRX-000116R/README.md) · 1,577 ledger entries and six corrections.
+[Review of DRX-000116](studies/DRX-000116/DRX-000116R/README.md) · 1,577 ledger entries and six corrections.
 
 Can a single probability reveal the history that produced it? [Explore DRX-000116](studies/DRX-000116/SUMMARY.md), [try seven calculator experiments](features/DRX-000116/README.md) or [browse all 1,577 entries](studies/DRX-000116/RESULTS_INDEX.md).
 

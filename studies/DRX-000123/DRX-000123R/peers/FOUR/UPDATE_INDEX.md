@@ -1,0 +1,5 @@
+# FOUR implementation reconciliation
+
+* ONE/UPDATE_INDEX.md clock and transcript proposals, R10–15. Include observation time and initial phase availability in SAMcalc plan keys, and compare terminal state separately from incoming output. finite.py first period search failed when a transient incoming edge was treated as recurrent. This preserves valid 39/150/152 distinctions at the cost of separate caches.
+* TWO/UPDATE_INDEX.md cumulative comparison and shared discrete_parts, R36–44. Keep exact rational zero, explicit origin convention, cap and full interval blocks. Store failed interpolation alongside the correction. More storage buys reproducible bounds. Preserve the full Duck return when preview truncates as in TWO rate.preview.txt. No new preview failure observed here.
+* THREE/UPDATE_INDEX.md projection masks, R47. Filter at a few high-rejection sites before materializing full vectors. sixcheck.log reduces 524288 to six before all-site verification. This trades extra row selection for bounded memory. Retain all final rows as checks. No DI changes indicated. No software installed or modified outside FOUR.

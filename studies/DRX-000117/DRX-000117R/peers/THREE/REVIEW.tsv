@@ -1,0 +1,67 @@
+TWO-1	checked	REPORT.md:25–27, scan.py:1–19	Translated overlaps generate cyclic subgroup	REPORT.md §A, replay/census.txt:1–9 matches all maxima
+TWO-2	checked	REPORT.md:29–31	Square and six-cycle exchange components intersect once	REPORT.md §A, replay/joint.txt:1–2 gives 24 pairs
+TWO-3	checked	REPORT.md:33–35, joint.py:22–32	Injective joint labels with neither complete nor constant	replay/census.txt:10–23 exactly 14, all truthful
+TWO-4	checked	REPORT.md:37, joint.py:10–22	Uniform product vs repeated face likelihood ratios 1 and 6	REPORT.md §A, replay/AB.out and replay/AA.out certified 0 and ln6 respectively
+TWO-5	checked	REPORT.md:39–43	TWO-2 exchange graph minimum deficit t forces degree times t surplus	REPORT.md §A, 8b+6/6/7 attained for all b≥0
+TWO-6	checked	REPORT.md:45, repeat.py:5–18	TWO-5 delete one occurrence if present	replay/census.py final loop, census.txt:24 all 216 yield respective 1,1,4, no control_outcome returned
+TWO-7	checked	REPORT.md:47–49, costs.py:1–9, deeper.py:1–12	TWO-2 labels, optimal recurrence and policy verification at b=0..3	REPORT.md §B1, replay/costs.txt and replay/deeper.txt:1–5 return True at 4b+5,4b+5,4b+6 respectively
+TWO-8	context	costs.txt:13–24, deeper.txt:1–8	Default 100000 then 900000 states, b=4 resolved by TWO-10	REPORT.md §B1, replay/costs.txt and replay/deeper.txt, no control_outcome returned
+TWO-9	checked	REPORT.md:51–55, quotient.cpp:12–42	Lives decrease and signed permutations transport policies preserving target equality	REPORT.md §B1, replay/export.py and cube.in give all 48 actions
+TWO-10	checked	quotient.cpp:21–56, quotient.txt:1–33	TWO-9 minimax and valid incumbent pruning	REPORT.md §B1, replay/quotient.txt, depths 4b+5,4b+5,4b+6 through b=9
+TWO-11	context	quotient.cpp:39–56, quotient.txt:11,22,33	Cap at b=10 for direct recurrence, see §§Q,R for subsequent all-budget results	REPORT.md §B1, replay/quotient.cpp, no control_outcome returned
+TWO-12	corrected	REPORT.md:57–61	TWO-2 rows 7,19 share missing diagonal despite different third corners	REPORT.md §B, replay/joint.txt:1, delayed face selection restores ≥4b+5 for diagonal and full
+TWO-13	checked	REPORT.md:63–69, closure.py:1–19	Down-set replacement followed by binary join closure	REPORT.md §C, replay/lattice.py:6–13 checks 23 orbits
+TWO-14	checked	REPORT.md:71–73, parity.py:8–15	TWO-13 incomparable partitions have equal positive cell counts	REPORT.md §C, replay/lattice.txt:25–35 ten pairs
+TWO-15	checked	REPORT.md:73, parity.py:16–20	Without rotations all cells occupied with determinant 15	replay/lattice.txt:36 counts 10,5,5,4, no control_outcome returned
+TWO-16	checked	REPORT.md:75–84	TWO-2 face misses one vertex, color-count bit determines pair membership	REPORT.md §C, replay/lattice.txt:37 six balanced rows and balanced columns
+TWO-17	checked	geometry.md §§Unit moves, Distance-three moves, Reading the gap	Odd triangle enables height flip and column exchange spans parity class	REPORT.md §C, d≥4 incidence connected and information log₂(d/3)
+TWO-18	checked	REPORT.md:90, gap.py:1–16	TWO-17 d=4 occupied cells ratio 4/3	REPORT.md §C, replay/GAP.out THREE_R_GAP certified ln(4/3)
+TWO-19	context	REPORT.md:94, hyper.py:24–28	Five-source sample missed dependence	TWO-21 supersedes sample, REPORT.md §D, no control_outcome returned
+TWO-20	checked	REPORT.md:96	Right multiplication lifts paths, stabilizer included by reflexivity	REPORT.md §D gives intersection and product criterion
+TWO-21	checked	REPORT.md:98, subgroups.py:1–55	TWO-20 compare with direct difference-orbit components	replay/groups.py and groups.txt match 22 and 402 sources with 0 and 536 dependent incomparable pairs
+TWO-22	checked	REPORT.md:100, mixed.py:1–17	TWO-21 source 31 joint constraints have cardinality absent singly	replay/mixed.txt 24 versus five single counts, no control_outcome returned
+TWO-23	checked	fixed.md §Two-site exchange graph	Count degree-weighted neighbors per deficit level, 4b≥2b+1 for b≥1	REPORT.md §E gives n(b+1)−α and Hall-type extension
+TWO-24	checked	fixed.md §§Two-site exchange graph and No exchange edges	TWO-13,23 regular positive cases need separate b=0 test	replay/support_check.py verifies independent sets avoid all supports, replay/exchange.txt 42×3 costs
+TWO-25	checked	fixed.md §Four-site supports	TWO-24 complementary equalities violate pair totals or color divisibility	REPORT.md §E, replay/support_check.txt base allocations lift by scans
+TWO-26	checked	fixed.md §Seven balanced directions	TWO-25 add checkerboard, squared norm parity excludes 2D+1 for b even	REPORT.md §E, replay/support_check.py orthogonality and constructions on 23,29
+TWO-27	checked	fixed.md §Six and eight sites	TWO-24 excluded pair maximizes summed color maxima	REPORT.md §E and replay/support_check.py identify all pairs or single full support
+TWO-28	checked	singleton.md:3–9	All-dark elimination plus pair cancels partially spent lives	REPORT.md §F, independent specialization of TWO-29
+TWO-29	checked	disjoint.md:1–9	Initial equal lives reduce residual formula to total cover less maximum plus b	REPORT.md §F, TWO-31 argument with d=b+1
+TWO-30	checked	disjoint.md:11–17	TWO-29 sorted weights attain d+(m−k)ceil(d/k)	REPORT.md §F and replay/exchange.txt sources 5,95 mask 26
+TWO-31	checked	disjoint.md §Every residual history	Reserve maximum cover minus maximum lives, replace dead reserve using L≤C	REPORT.md §F, both inequalities and nonbinary extension
+TWO-32	checked	regions.py:1–32, residual.py:1–30	TWO-29,31 compare exact demand covers against adaptive verified depths	REPORT.md §F, replay/regions.jsonl and replay/residual.jsonl all 4919 rows reproduced, no control_outcome returned
+TWO-33	checked	ratio.md §One exceptional region	TWO-29 joint minimum distance splits additively, truncate minimum at b	REPORT.md §G gives feasible and necessary demands
+TWO-34	checked	ratio.md §When adaptivity helps	TWO-33 subtract A and apply unit growth per demand	REPORT.md §G universal criterion with r=2 and b=0 exceptions
+TWO-35	checked	ratio.md §Sharp upper bound	TWO-30 double then delete, costly region forbids even unit coverage below bound	REPORT.md §G equality construction for b≥1
+TWO-36	checked	ratios.py:1–26	TWO-32,33 exhaustive demand minimization vs SAMcalc fixed	replay/ratios.txt 3030 matches, REPORT.md §G equality counts, no control_outcome returned
+TWO-37	checked	address.md §Upper bounds	Truthful tree prunes deviations and forced bits	REPORT.md §G ≤2^t paths suffice even with constant branches
+TWO-38	checked	address.md §Upper bounds	TWO-35 simulate known assignments and pin default label if present	REPORT.md §G 2A−D per branch plus tD
+TWO-39	checked	address.md §Matching asymptotic construction	TWO-35,37,38,40 disjoint panels force sum, address overhead stays bounded	REPORT.md §G m→∞ at fixed t,b attains ratio limits
+TWO-40	checked	address.md §Exact address composition	TWO-30 negative path charges each neighbor separately plus terminal pair	REPORT.md §G extends to heterogeneous covers
+TWO-41	context	address.py:1–30, address.txt:1–42	TWO-40 direct equality check on returned depths	replay/address.txt 42 fixed and 36 adaptive agree, six limits, no control_outcome returned
+TWO-42	checked	REPORT.md:143–145, all.cpp:1–60	TWO-9 proper subgroup quotient, zero padding, case-specific memo reset	REPORT.md §H1, replay/reconcile.txt 401 depths, 114 overlaps
+TWO-43	context	all.txt:1–436, policy.txt:1–126	TWO-42 different state caps explain coverage	replay/reconcile.txt:1 confirms 12 and 35, no control_outcome returned
+TWO-44	checked	REPORT.md:147	TWO-29,30 all triples within a color, complement swaps response	REPORT.md §H1, replay/reconcile.txt 26/5 and 91/5
+TWO-45	checked	constrained.md §Separation theorem	Trace all dark panel replies and complete address tree using charge descent	panels.md §Separation includes final address elimination
+TWO-46	checked	constrained.md §One-hot addresses	TWO-45 follow largest or dark, triple ties paid by total lives	panels.md §One-hot extension, replay/onehot.txt general terminal check
+TWO-47	checked	constrained.md §An extra parity site	TWO-46 odd majority leaves one-flip neighbors, two smallest gaps sum d	panels.md §Even parity extension, replay/parity_panels.txt
+TWO-48	checked	constrained.md §Independent recurrence check, even.py:1–26	TWO-47 subset parity determines feasibility and variable gaps	REPORT.md §H, replay/even.txt all 175 match max(nd,column four)
+TWO-49	context	staged.py:1–52, staged.txt:1–126	TWO-45 explicit vs unrestricted recursions	REPORT.md §H, replay/staged.txt 102 agreements, 24 limits, no control_outcome returned
+TWO-50	checked	dual.md §§Lower bound, Upper bound	Penultimate pair pays residual, strict column slack allows ascent	REPORT.md §I gives limiting packing with explicit square-root bound
+TWO-51	checked	dual.md §§Lower bound, Upper bound	TWO-45 lamp terminal pays 2r−1, hence cap two	REPORT.md §I also derives heterogeneous caps
+TWO-52	checked	dual.md §Computing the price	TWO-50,51 unmatched rows capped by one discrepancy	REPORT.md §I max(U,c+R), replay/check_lp.txt
+TWO-53	checked	scaling.md §§Packing actual replies, Spending one reply, Comparing arbitrary budgets, Consequences	Per-sensor remainder bounded in both translations, common multiple yields Cauchy	REPORT.md §I derives bounded errors and fixed rounding
+TWO-54	checked	dual.md §Finite alphabets	TWO-50,51 absent reply implies total live mass ≤1	REPORT.md §I outside-class test handles every reply
+TWO-55	checked	packets.py:1–55, packets.txt:1–36	TWO-53 count credits across visits and check all reachable replies	replay/packets.txt 24 translations match, REPORT.md §I
+TWO-56	checked	packets.txt:1–9, packets.py:1–55	TWO-55 discard loses amortization on repeated sensor	replay/packets.txt:6,9 costs 8>7 and 13>11, no control_outcome returned
+TWO-57	checked	dual.md §Exact W8 values, lp.jsonl:1–483	TWO-52 exact matching dual cover certifies each packing	replay/check_lp.py and check_lp.txt verify 483 programs, REPORT.md §I
+TWO-58	checked	net.md §§Pruning, Induction	TWO-53 pair delay prunes two levels per uniform life	REPORT.md §J handles both terminal pair cases
+TWO-59	checked	net.md §Multiple reply values	TWO-58 losing symbols incur ≥m+u disagreements	REPORT.md §J compression, monotonicity and equality propagation
+TWO-60	checked	net.py:1–37, net.txt:1–30	TWO-59 translate virtual tree directly on live layers	replay/net.txt 30 exact replays, REPORT.md §J
+TWO-61	checked	REPORT.md:185, routed.cpp:21–60, routecheck.txt:1–22	TWO-45,57,59 terminal lamp cost and tight slope propagate to multiples	REPORT.md §J1, replay/routecheck.txt 278 depths and 25 agreements, pairs.md extends 15,60
+TWO-62	context	routed_engine.txt:1–63, routed.txt:1–293	TWO-61 distinct unrestricted and reduced caps	replay/routecheck.txt:1 verifies 38 and 15 limits, no control_outcome returned
+TWO-63	checked	seven.md §§State, A product of two smaller tables, Recursion and memory, seven.txt:1–38	Top-k loss separates tuples, later TWO-82,85,86 certificates verify depths	seven_review.md, replay/seven_check.txt:1–38 and replay/seven_engine.txt:1–3
+TWO-64	context	seven_engine.py:1–12, seven_engine.txt:4–5	Default chosen cap 200000, resolved by TWO-63	replay/seven_engine.txt:4–5 limits, replay/seven_check.txt:4–5 depths 14,17, no control_outcome returned
+TWO-65	context	mapped_issue.txt:1, mapped.cpp:36–49	Empty stratum p=7 at d=1 requires zero-length bypass	seven_review.md §Direct state, no control_outcome returned
+TWO-66	checked	seven.md §Reading the result, mapped.txt:1–45	TWO-63 state counts plus TWO-82,85,86 finite certificates, TWO-58 ratios	replay/seven_check.txt:29,40,45 and seven_review.md verify V(45)=151
+TWO-67	checked	rank.md §§Invariant, Cost before resolution, Finishing after the fourth rank reaches zero	TWO-63 signed votes, cancellation and tail levels, TWO-30 triple cover	seven_review.md §Ranked upper bounds gives 37d/11+9, later TWO-70 sharper

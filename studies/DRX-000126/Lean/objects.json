@@ -1,0 +1,584 @@
+{
+  "LM14.Consensus.one": {
+    "origin": "126R/FOUR reviewing TWO-003/005/006",
+    "description": "../LM15/../LM14/Parent0.lean#L16",
+    "group": "LM14-A",
+    "objects": [
+      "Strategy",
+      "Information"
+    ],
+    "module": "Parent0",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/FOUR/LEAN_INDEX.md",
+    "signature": "LM14.Consensus.one {R : Type} (r : R) (f : R → Bool) (x : R) :\n  LM14.Consensus.agrees (LM14.Consensus.lesson r) f x ↔ f r = true ∧ r = x",
+    "axioms": [
+      "propext"
+    ],
+    "line": 3244,
+    "audit_output": "'LM14.Consensus.one' depends on axioms: [propext]"
+  },
+  "LM14.Consensus.zero": {
+    "origin": "126R/FOUR reviewing TWO-003/005/006",
+    "description": "../LM15/../LM14/Parent0.lean#L30",
+    "group": "LM14-A",
+    "objects": [
+      "Strategy",
+      "Information"
+    ],
+    "module": "Parent0",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/FOUR/LEAN_INDEX.md",
+    "signature": "LM14.Consensus.zero {R : Type} (f : R → Bool) (x : R) : ¬LM14.Consensus.agrees (fun x => True) f x",
+    "axioms": [
+      "propext"
+    ],
+    "line": 3247,
+    "audit_output": "'LM14.Consensus.zero' depends on axioms: [propext]"
+  },
+  "LM14.Consensus.hidden": {
+    "origin": "126R/FOUR reviewing TWO-003/005/006",
+    "description": "../LM15/../LM14/Parent0.lean#L37",
+    "group": "LM14-A",
+    "objects": [
+      "Strategy",
+      "Information"
+    ],
+    "module": "Parent0",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/FOUR/LEAN_INDEX.md",
+    "signature": "LM14.Consensus.hidden {R : Type} (r u : R) (hne : u ≠ r) (g : R → Bool) (h : g u = false) (k : g r = true) :\n  ¬LM14.Consensus.agrees (fun p => LM14.Consensus.pick g p = some r) (fun x => true) r",
+    "axioms": [
+      "propext"
+    ],
+    "line": 3249,
+    "audit_output": "'LM14.Consensus.hidden' depends on axioms: [propext]"
+  },
+  "LM14.Diagnostic.distinguish": {
+    "origin": "126R/THREE reviewing ONE-005/007",
+    "description": "../LM15/../LM14/Parent1.lean#L16",
+    "group": "LM14-B",
+    "objects": [
+      "Strategy",
+      "Observation"
+    ],
+    "module": "Parent1",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/THREE/LEAN_INDEX.md",
+    "signature": "LM14.Diagnostic.distinguish (x y : LM14.Diagnostic.Label) (h : LM14.Diagnostic.probe x = LM14.Diagnostic.probe y) :\n  x = y",
+    "axioms": [],
+    "line": 3252,
+    "audit_output": "'LM14.Diagnostic.distinguish' does not depend on any axioms"
+  },
+  "LM14.Diagnostic.collision": {
+    "origin": "126R/THREE reviewing ONE-005/007",
+    "description": "../LM15/../LM14/Parent1.lean#L19",
+    "group": "LM14-B",
+    "objects": [
+      "Strategy",
+      "Observation"
+    ],
+    "module": "Parent1",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/THREE/LEAN_INDEX.md",
+    "signature": "LM14.Diagnostic.collision (p d e : Bool) :\n  LM14.Diagnostic.action p d e LM14.Diagnostic.Label.pair = LM14.Diagnostic.action p d e LM14.Diagnostic.Label.clarify ∨\n    LM14.Diagnostic.action p d e LM14.Diagnostic.Label.pair = LM14.Diagnostic.action p d e LM14.Diagnostic.Label.loss",
+    "axioms": [],
+    "line": 3255,
+    "audit_output": "'LM14.Diagnostic.collision' does not depend on any axioms"
+  },
+  "LM14.Diagnostic.need_both": {
+    "origin": "126R/THREE reviewing ONE-005/007",
+    "description": "../LM15/../LM14/Parent1.lean#L26",
+    "group": "LM14-B",
+    "objects": [
+      "Strategy",
+      "Observation"
+    ],
+    "module": "Parent1",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/THREE/LEAN_INDEX.md",
+    "signature": "LM14.Diagnostic.need_both (p d e q f g : Bool)\n  (hp :\n    (LM14.Diagnostic.action p d e LM14.Diagnostic.Label.pair, LM14.Diagnostic.action q f g LM14.Diagnostic.Label.pair) ≠\n      (LM14.Diagnostic.action p d e LM14.Diagnostic.Label.clarify,\n        LM14.Diagnostic.action q f g LM14.Diagnostic.Label.clarify))\n  (hl :\n    (LM14.Diagnostic.action p d e LM14.Diagnostic.Label.pair, LM14.Diagnostic.action q f g LM14.Diagnostic.Label.pair) ≠\n      (LM14.Diagnostic.action p d e LM14.Diagnostic.Label.loss,\n        LM14.Diagnostic.action q f g LM14.Diagnostic.Label.loss)) :\n  (p && !q && (f || g) || q && !p && (d || e)) = true",
+    "axioms": [],
+    "line": 3259,
+    "audit_output": "'LM14.Diagnostic.need_both' does not depend on any axioms"
+  },
+  "LM14.Diagnostic.trace_distinguish": {
+    "origin": "126R/THREE reviewing ONE-005/007",
+    "description": "../LM15/../LM14/Parent1.lean#L39",
+    "group": "LM14-B",
+    "objects": [
+      "Strategy",
+      "Observation"
+    ],
+    "module": "Parent1",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/THREE/LEAN_INDEX.md",
+    "signature": "LM14.Diagnostic.trace_distinguish (x y : LM14.Diagnostic.Label)\n  (h : LM14.Diagnostic.trace7 x = LM14.Diagnostic.trace7 y) : x = y",
+    "axioms": [
+      "propext",
+      "Classical.choice"
+    ],
+    "line": 3270,
+    "audit_output": "'LM14.Diagnostic.trace_distinguish' depends on axioms: [propext, Classical.choice]"
+  },
+  "LM14.Fiber.interval": {
+    "origin": "126R/ONE reviewing FOUR-002/004/006",
+    "description": "../LM15/../LM14/Parent2.lean#L8",
+    "group": "LM14-C",
+    "objects": [
+      "Observation",
+      "Information"
+    ],
+    "module": "Parent2",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM14.Fiber.interval (n v s y : ℕ) (hs : s ≤ v) (hv : v ≤ n) (p q : Bool) :\n  LM14.Fiber.possible n v s p q y ↔\n    if (p && q) = true then y = v - s else y ≤ if p = true then v else if q = true then n - s else n",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3273,
+    "audit_output": "'LM14.Fiber.interval' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM14.Fiber.preserve": {
+    "origin": "126R/ONE reviewing FOUR-002/004/006",
+    "description": "../LM15/../LM14/Parent2.lean#L37",
+    "group": "LM14-C",
+    "objects": [
+      "Observation",
+      "Information"
+    ],
+    "module": "Parent2",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM14.Fiber.preserve (p q : Bool) (hp : ¬(p = true ∧ q = true)) (m v s : ℕ) (hs : s ≤ v) (hv : v ≤ m) :\n  LM14.Fiber.collapse q v s ≤ m ∧\n    (p = true → LM14.Fiber.collapse q v s = v) ∧ (q = true → LM14.Fiber.collapse q v s = s)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3277,
+    "audit_output": "'LM14.Fiber.preserve' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM14.Fiber.slice_injective": {
+    "origin": "126R/ONE reviewing FOUR-002/004/006",
+    "description": "../LM15/../LM14/Parent2.lean#L43",
+    "group": "LM14-C",
+    "objects": [
+      "Observation",
+      "Information"
+    ],
+    "module": "Parent2",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM14.Fiber.slice_injective (q : Bool) (v s a b : ℕ) (hs : s ≤ v) (hb : b ≤ a) (hy : v - s = a - b)\n  (he : LM14.Fiber.collapse q v s = LM14.Fiber.collapse q a b) : v = a ∧ s = b",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3281,
+    "audit_output": "'LM14.Fiber.slice_injective' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM14.Erasure.fourSolutions": {
+    "origin": "126R/TWO reviewing THREE-002/005/006",
+    "description": "../LM15/../LM14/Parent3.lean#L19",
+    "group": "LM14-D",
+    "objects": [
+      "Reconstruction",
+      "Information",
+      "Erasures"
+    ],
+    "module": "Parent3",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "LM14.Erasure.fourSolutions : LM14.Erasure.solutions true = [(1, 0, -1, 1)]",
+    "axioms": [],
+    "line": 3284,
+    "audit_output": "'LM14.Erasure.fourSolutions' does not depend on any axioms"
+  },
+  "LM14.Erasure.threeSolutions": {
+    "origin": "126R/TWO reviewing THREE-002/005/006",
+    "description": "../LM15/../LM14/Parent3.lean#L20",
+    "group": "LM14-D",
+    "objects": [
+      "Reconstruction",
+      "Information",
+      "Erasures"
+    ],
+    "module": "Parent3",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "LM14.Erasure.threeSolutions : LM14.Erasure.solutions false = [(1, 0, -1, -1)]",
+    "axioms": [],
+    "line": 3286,
+    "audit_output": "'LM14.Erasure.threeSolutions' does not depend on any axioms"
+  },
+  "LM14.Erasure.fourCounts": {
+    "origin": "126R/TWO reviewing THREE-002/005/006",
+    "description": "../LM15/../LM14/Parent3.lean#L21",
+    "group": "LM14-D",
+    "objects": [
+      "Reconstruction",
+      "Information",
+      "Erasures"
+    ],
+    "module": "Parent3",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "LM14.Erasure.fourCounts : LM14.Erasure.counts true = [0, 1, 4, 76]",
+    "axioms": [],
+    "line": 3288,
+    "audit_output": "'LM14.Erasure.fourCounts' does not depend on any axioms"
+  },
+  "LM14.Erasure.threeCounts": {
+    "origin": "126R/TWO reviewing THREE-002/005/006",
+    "description": "../LM15/../LM14/Parent3.lean#L22",
+    "group": "LM14-D",
+    "objects": [
+      "Reconstruction",
+      "Information",
+      "Erasures"
+    ],
+    "module": "Parent3",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "LM14.Erasure.threeCounts : LM14.Erasure.counts false = [0, 1, 4, 76]",
+    "axioms": [],
+    "line": 3290,
+    "audit_output": "'LM14.Erasure.threeCounts' does not depend on any axioms"
+  },
+  "LM14.Erasure.noDecoder": {
+    "origin": "126R/TWO reviewing THREE-002/005/006",
+    "description": "../LM15/../LM14/Parent3.lean#L23",
+    "group": "LM14-D",
+    "objects": [
+      "Reconstruction",
+      "Information",
+      "Erasures"
+    ],
+    "module": "Parent3",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "LM14.Erasure.noDecoder : ¬∃ f, ∀ (m : Bool), f (LM14.Erasure.counts m) = LM14.Erasure.solutions m",
+    "axioms": [],
+    "line": 3292,
+    "audit_output": "'LM14.Erasure.noDecoder' does not depend on any axioms"
+  },
+  "LM14.consensus_iff": {
+    "origin": "126R/FOUR reviewing TWO-003/005/006",
+    "description": "../LM15/../LM14/LM14.lean#L12",
+    "group": "LM14-A",
+    "objects": [
+      "Strategy",
+      "Information"
+    ],
+    "module": "LM14",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/FOUR/LEAN_INDEX.md",
+    "signature": "LM14.consensus_iff {P M R : Type} (ok : P → Prop) (eval : P → M → Option R) (t : P) (S : Set M) (m : M) {x : R}\n  (h : eval t m = some x) :\n  LM14.agreesOn ok eval t S m x ↔ ∀ (p : P), ok p → eval p m ≠ eval t m → ∃ s ∈ S, eval p s ≠ eval t s",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3294,
+    "audit_output": "'LM14.consensus_iff' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM14.none_blocks": {
+    "origin": "126R/FOUR reviewing TWO-003/005/006",
+    "description": "../LM15/../LM14/LM14.lean#L25",
+    "group": "LM14-A",
+    "objects": [
+      "Strategy",
+      "Information"
+    ],
+    "module": "LM14",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/FOUR/LEAN_INDEX.md",
+    "signature": "LM14.none_blocks {P M R : Type} (ok : P → Prop) (eval : P → M → Option R) (t : P) (S : Set M) (m : M) (ht : ok t)\n  (h : eval t m = none) (x : R) : ¬LM14.agreesOn ok eval t S m x",
+    "axioms": [
+      "propext"
+    ],
+    "line": 3298,
+    "audit_output": "'LM14.none_blocks' depends on axioms: [propext]"
+  },
+  "LM14.coverage_mono": {
+    "origin": "126R/FOUR reviewing TWO-003/005/006",
+    "description": "../LM15/../LM14/LM14.lean#L31",
+    "group": "LM14-A",
+    "objects": [
+      "Strategy",
+      "Information"
+    ],
+    "module": "LM14",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/FOUR/LEAN_INDEX.md",
+    "signature": "LM14.coverage_mono {P M R : Type} (ok : P → Prop) (eval : P → M → Option R) (t : P) (S : Set M) (m : M) {T : Set M}\n  (sub : S ⊆ T) (x : R) (h : LM14.agreesOn ok eval t S m x) : LM14.agreesOn ok eval t T m x",
+    "axioms": [],
+    "line": 3301,
+    "audit_output": "'LM14.coverage_mono' does not depend on any axioms"
+  },
+  "LM14.erase_unseen": {
+    "origin": "126R/THREE reviewing ONE-005/007",
+    "description": "../LM15/../LM14/LM14.lean#L39",
+    "group": "LM14-B",
+    "objects": [
+      "Strategy",
+      "Observation"
+    ],
+    "module": "LM14",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/THREE/LEAN_INDEX.md",
+    "signature": "LM14.erase_unseen {R : Type} [DecidableEq R] (f : R → Bool) (r : R) (p : List R)\n  (h : LM14.Consensus.pick f p ≠ some r) : LM14.Consensus.pick f (p.erase r) = LM14.Consensus.pick f p",
+    "axioms": [
+      "propext"
+    ],
+    "line": 3304,
+    "audit_output": "'LM14.erase_unseen' depends on axioms: [propext]"
+  },
+  "LM14.append_hidden": {
+    "origin": "126R/THREE reviewing ONE-005/007",
+    "description": "../LM15/../LM14/LM14.lean#L51",
+    "group": "LM14-B",
+    "objects": [
+      "Strategy",
+      "Observation"
+    ],
+    "module": "LM14",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/THREE/LEAN_INDEX.md",
+    "signature": "LM14.append_hidden {R : Type} (f : R → Bool) (p q : List R) (h : LM14.Consensus.pick f p ≠ none) :\n  LM14.Consensus.pick f (p ++ q) = LM14.Consensus.pick f p",
+    "axioms": [
+      "propext"
+    ],
+    "line": 3307,
+    "audit_output": "'LM14.append_hidden' depends on axioms: [propext]"
+  },
+  "LM14.trace_stable": {
+    "origin": "126R/THREE reviewing ONE-005/007",
+    "description": "../LM15/../LM14/LM14.lean#L65",
+    "group": "LM14-B",
+    "objects": [
+      "Strategy",
+      "Observation"
+    ],
+    "module": "LM14",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/THREE/LEAN_INDEX.md",
+    "signature": "LM14.trace_stable {R : Type} (ask : List (Option R) → R → Bool) (p q : List R) (n : ℕ) (hist : List (Option R))\n  (h :\n    ∀ (f : R → Bool),\n      LM14.Consensus.pick f p ∈ LM14.trace ask p n hist → LM14.Consensus.pick f q = LM14.Consensus.pick f p) :\n  LM14.trace ask q n hist = LM14.trace ask p n hist",
+    "axioms": [
+      "propext"
+    ],
+    "line": 3310,
+    "audit_output": "'LM14.trace_stable' depends on axioms: [propext]"
+  },
+  "LM14.erase_trace": {
+    "origin": "126R/THREE reviewing ONE-005/007",
+    "description": "../LM15/../LM14/LM14.lean#L76",
+    "group": "LM14-B",
+    "objects": [
+      "Strategy",
+      "Observation"
+    ],
+    "module": "LM14",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/THREE/LEAN_INDEX.md",
+    "signature": "LM14.erase_trace {R : Type} [DecidableEq R] (ask : List (Option R) → R → Bool) (p : List R) (n : ℕ) (r : R)\n  (h : some r ∉ LM14.trace ask p n []) : LM14.trace ask (p.erase r) n [] = LM14.trace ask p n []",
+    "axioms": [
+      "propext"
+    ],
+    "line": 3316,
+    "audit_output": "'LM14.erase_trace' depends on axioms: [propext]"
+  },
+  "LM14.append_trace": {
+    "origin": "126R/THREE reviewing ONE-005/007",
+    "description": "../LM15/../LM14/LM14.lean#L83",
+    "group": "LM14-B",
+    "objects": [
+      "Strategy",
+      "Observation"
+    ],
+    "module": "LM14",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/THREE/LEAN_INDEX.md",
+    "signature": "LM14.append_trace {R : Type} (ask : List (Option R) → R → Bool) (p q : List R) (n : ℕ)\n  (h : none ∉ LM14.trace ask p n []) : LM14.trace ask (p ++ q) n [] = LM14.trace ask p n []",
+    "axioms": [
+      "propext"
+    ],
+    "line": 3319,
+    "audit_output": "'LM14.append_trace' depends on axioms: [propext]"
+  },
+  "LM14.zero_modal": {
+    "origin": "126R/ONE reviewing FOUR-002/004/006",
+    "description": "../LM15/../LM14/LM14.lean#L97",
+    "group": "LM14-C",
+    "objects": [
+      "Observation",
+      "Information"
+    ],
+    "module": "LM14",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/ONE/LEAN_INDEX.md",
+    "signature": "LM14.zero_modal {Y : Type} [DecidableEq Y] (D : Finset LM14.Triple) (view : LM14.Triple → Y) (q : Bool)\n  (ordered : ∀ t ∈ D, t.2.2 ≤ t.2.1) (closed : ∀ t ∈ D, LM14.shrink q t ∈ D)\n  (stable : ∀ t ∈ D, view (LM14.shrink q t) = view t) (y : Y) (k : ℕ) :\n  {t ∈ D | view t = y ∧ LM14.gap t = k}.card ≤ {t ∈ D | view t = y ∧ LM14.gap t = 0}.card",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3322,
+    "audit_output": "'LM14.zero_modal' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM14.no_decoder": {
+    "origin": "126R/TWO reviewing THREE-002/005/006",
+    "description": "../LM15/../LM14/LM14.lean#L116",
+    "group": "LM14-D",
+    "objects": [
+      "Reconstruction",
+      "Information",
+      "Erasures"
+    ],
+    "module": "LM14",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "LM14.no_decoder {X Y Z : Type} (view : X → Y) (target : X → Z) (x y : X) (e : view x = view y)\n  (d : target x ≠ target y) : ¬∃ f, ∀ (u : X), f (view u) = target u",
+    "axioms": [],
+    "line": 3327,
+    "audit_output": "'LM14.no_decoder' does not depend on any axioms"
+  },
+  "LM14.Budget.minimum_one": {
+    "origin": "126R/TWO reviewing THREE-002/005/006",
+    "description": "../LM15/../LM14/LM14.lean#L133",
+    "group": "LM14-D",
+    "objects": [
+      "Reconstruction",
+      "Information",
+      "Erasures"
+    ],
+    "module": "LM14",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "LM14.Budget.minimum_one (t : ℕ) :\n  t ∈ [0, 1] → (LM14.Erasure.words.all fun w => decide (1 ≤ LM14.Budget.misses t w)) = true",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "line": 3330,
+    "audit_output": "'LM14.Budget.minimum_one' depends on axioms: [propext, Quot.sound]"
+  },
+  "LM14.Budget.same_nearest": {
+    "origin": "126R/TWO reviewing THREE-002/005/006",
+    "description": "../LM15/../LM14/LM14.lean#L137",
+    "group": "LM14-D",
+    "objects": [
+      "Reconstruction",
+      "Information",
+      "Erasures"
+    ],
+    "module": "LM14",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "LM14.Budget.same_nearest : LM14.Budget.nearest 0 = [(1, 0, -1, 1)] ∧ LM14.Budget.nearest 1 = [(1, 0, -1, 1)]",
+    "axioms": [],
+    "line": 3333,
+    "audit_output": "'LM14.Budget.same_nearest' does not depend on any axioms"
+  },
+  "LM14.Budget.different_decision": {
+    "origin": "126R/TWO reviewing THREE-002/005/006",
+    "description": "../LM15/../LM14/LM14.lean#L138",
+    "group": "LM14-D",
+    "objects": [
+      "Reconstruction",
+      "Information",
+      "Erasures"
+    ],
+    "module": "LM14",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "LM14.Budget.different_decision : LM14.Budget.feasible false = true ∧ LM14.Budget.feasible true = false",
+    "axioms": [],
+    "line": 3335,
+    "audit_output": "'LM14.Budget.different_decision' does not depend on any axioms"
+  },
+  "LM14.Budget.witness_insufficient": {
+    "origin": "126R/TWO reviewing THREE-002/005/006",
+    "description": "../LM15/../LM14/LM14.lean#L139",
+    "group": "LM14-D",
+    "objects": [
+      "Reconstruction",
+      "Information",
+      "Erasures"
+    ],
+    "module": "LM14",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/TWO/LEAN_INDEX.md",
+    "signature": "LM14.Budget.witness_insufficient :\n  ¬∃ f, ∀ (b : Bool), f (LM14.Budget.nearest (if b = true then 1 else 0)) = LM14.Budget.feasible b",
+    "axioms": [
+      "propext"
+    ],
+    "line": 3337,
+    "audit_output": "'LM14.Budget.witness_insufficient' depends on axioms: [propext]"
+  },
+  "LM14.trace_length": {
+    "origin": "126R/THREE reviewing ONE-005/007",
+    "description": "../LM15/../LM14/LM14.lean#L150",
+    "group": "LM14-B",
+    "objects": [
+      "Strategy",
+      "Observation"
+    ],
+    "module": "LM14",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/THREE/LEAN_INDEX.md",
+    "signature": "LM14.trace_length {R : Type} (ask : List (Option R) → R → Bool) (p : List R) (n : ℕ) (h : List (Option R)) :\n  (LM14.trace ask p n h).length = n",
+    "axioms": [
+      "propext"
+    ],
+    "line": 3340,
+    "audit_output": "'LM14.trace_length' depends on axioms: [propext]"
+  },
+  "LM14.adaptive_lower": {
+    "origin": "126R/THREE reviewing ONE-005/007",
+    "description": "../LM15/../LM14/LM14.lean#L154",
+    "group": "LM14-B",
+    "objects": [
+      "Strategy",
+      "Observation"
+    ],
+    "module": "LM14",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/THREE/LEAN_INDEX.md",
+    "signature": "LM14.adaptive_lower {R : Type} [DecidableEq R] (ask : List (Option R) → R → Bool) (p : List R) (n : ℕ)\n  (distinct : p.Nodup) (separates : ∀ (q : List R), q.Nodup → LM14.trace ask q n [] = LM14.trace ask p n [] → q = p) :\n  p.length ≤ n ∧ ((∃ r, r ∉ p) → p.length + 1 ≤ n)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3343,
+    "audit_output": "'LM14.adaptive_lower' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM14.next_fresh": {
+    "origin": "126R/THREE reviewing ONE-005/007",
+    "description": "../LM15/../LM14/LM14.lean#L187",
+    "group": "LM14-B",
+    "objects": [
+      "Strategy",
+      "Observation"
+    ],
+    "module": "LM14",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/THREE/LEAN_INDEX.md",
+    "signature": "LM14.next_fresh {R : Type} [DecidableEq R] (done rest : List R) (h : (done ++ rest).Nodup) :\n  LM14.Consensus.pick (LM14.fresh (List.map some done.reverse)) (done ++ rest) = rest.head?",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "line": 3347,
+    "audit_output": "'LM14.next_fresh' depends on axioms: [propext, Quot.sound]"
+  },
+  "LM14.adaptive_read": {
+    "origin": "126R/THREE reviewing ONE-005/007",
+    "description": "../LM15/../LM14/LM14.lean#L207",
+    "group": "LM14-B",
+    "objects": [
+      "Strategy",
+      "Observation"
+    ],
+    "module": "LM14",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/THREE/LEAN_INDEX.md",
+    "signature": "LM14.adaptive_read {R : Type} [DecidableEq R] (n : ℕ) (done rest : List R) (h : (done ++ rest).Nodup) :\n  List.filterMap id (LM14.trace LM14.fresh (done ++ rest) n (List.map some done.reverse)) = List.take n rest",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "line": 3350,
+    "audit_output": "'LM14.adaptive_read' depends on axioms: [propext, Quot.sound]"
+  },
+  "LM14.adaptive_upper": {
+    "origin": "126R/THREE reviewing ONE-005/007",
+    "description": "../LM15/../LM14/LM14.lean#L239",
+    "group": "LM14-B",
+    "objects": [
+      "Strategy",
+      "Observation"
+    ],
+    "module": "LM14",
+    "original": "../../GEN7/Run_126R/duck_run_20270102T002158Z/peers/THREE/LEAN_INDEX.md",
+    "signature": "LM14.adaptive_upper {R : Type} [DecidableEq R] (p q : List R) (hp : p.Nodup) (hq : q.Nodup) (n : ℕ)\n  (enough : p.length < n ∨ p.length ≤ n ∧ ∀ (r : R), r ∈ p)\n  (eq : LM14.trace LM14.fresh q n [] = LM14.trace LM14.fresh p n []) : q = p",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3353,
+    "audit_output": "'LM14.adaptive_upper' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  }
+}

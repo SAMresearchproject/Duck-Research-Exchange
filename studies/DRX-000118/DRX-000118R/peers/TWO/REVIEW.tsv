@@ -1,0 +1,197 @@
+ONE-11	checked	REPORT.md §ONE-11; stream.py frontier	ONE-9/10 smallest r retained before aligned zero plus triangular suffix meets concave budget	Proof A.md §11; replay/stream.out 20867 comparisons
+ONE-12	checked	REPORT.md §ONE-12; dual.py layers	ONE-10 complete heap restricted to sizes ≤h evolves autonomously	Last discard saturates floor bound including ties A.md §12
+ONE-13	checked	REPORT.md §ONE-13	ONE-10 deadline LP suffix multipliers and per-class late packing	Monotone simultaneous rounding handles empty input A.md §13
+ONE-14	checked	REPORT.md §ONE-14	ONE-13 aligned bursts at slope 1/128 force one loss per block	Geometric subtraction leaves h before slack A.md §14
+ONE-15	checked	REPORT.md §ONE-15; dual.py; dual.txt	ONE-12–14 integer and fractional comparisons with five slopes	3550 cases and 7-block replay/dual.out plus independent fraction A.md §15
+ONE-16	checked	SPECTRUM.md §ONE-16	Integrated formula then contractive prefix errors uniformly through 2q	A.md §16 includes g=0 tail
+ONE-17	checked	SPECTRUM.md §ONE-17	ONE-16 bounded Vandermonde left inverse preserves each exponent	A.md §17 conjugate blocks split inertia even at tied scores
+ONE-18	checked	SPECTRUM.md §ONE-18	ONE-16/17 recurrence residual isolated per node	A.md §18 denominator error vanishes for every growing mode
+ONE-19	checked	SPECTRUM.md §ONE-19–21; hankel.py depths	127 sites at twelve depths, T=100	A.md §19–20 spectrum.out raw zero so shifts positive
+ONE-20	checked	SPECTRUM.md §ONE-19–21; rank.json; rank.full.json	Rational two-pair model width six, T=100	A.md §19–20 spectrum.out two negatives each, rank20.out
+ONE-41	checked	FINITE.md §ONE-41; acquisition.py	ONE-22 dense lag 1,4 stable fold and telescoping prefix	B.md §41–42 finite/check.out all signs agree
+ONE-42	checked	FINITE.md §ONE-42; order3.py	ONE-22 lag polynomial triple zero, paired rounding	B.md §41–42 finite/check.out states bounded
+ONE-43	checked	FINITE.md §ONE-43; fourier.py; third_peaks.py	ONE-40–42 width ten FFT raw control	B.md §43–45 finite/fourier.out and finite/third_peaks.out 29,42,28,28
+ONE-44	checked	FINITE.md §ONE-44; tones.py	ONE-43 centered Hann response and phase selection	B.md §43–45 finite/tones.out 29,29,37 diagnostics
+ONE-45	checked	FINITE.md §ONE-45; complex_fit.py	ONE-44 complex seed updates and width sensitivity	B.md §43–45 finite/complex_fit.out 49,33 at shorter widths
+ONE-46	checked	MOVING.md §ONE-46; CONTOUR.md §§ONE-35–38	ONE-22 local log product o(L) despite clearance	B.md §46 exponent γ+a−σ negative
+ONE-47	checked	MOVING.md §ONE-47; SPECTRUM.md §ONE-22	Modulated primitive and Abel bound for flips	B.md §47 tail and quadrature subpower
+ONE-48	checked	MOVING.md §ONE-48; CONTOUR.md §§ONE-36–38	ONE-47 shifted interpolation a+u+b<1	B.md §48 error exponent γ−σ
+ONE-49	checked	MOVING.md §ONE-49	ONE-48 symmetry and zero-free region ensure good grid majority	B.md §49 matching triangle gives 15d
+ONE-50	checked	MOVING.md §ONE-50	ONE-47 centered variant and ONE-36 translated log product	B.md §50 negative exponent and median bracket
+ONE-91	checked	SUBSET.md §ONE-91	ONE-62/90 RH even-power kernel rescaling and trivial tail	C.md §91 bracket increasing from >.0047
+ONE-92	checked	SUBSET.md §ONE-92 and Directed rounding	ONE-90 eventual comparison restores powers and cancels pole at one	C.md §92 transform roots require 2^s=1 or 2
+ONE-93	checked	SUBSET.md §ONE-93; subset.py	ONE-90 carries at G=Bn and B=2 startup	C.md §93 products/subset.out 1000 dual comparisons
+ONE-94	checked	HYPER.md §ONE-94	ONE-95/96 right sums and valuation grouping give equivalences	C.md §§94–96 odd quotient exponent ceil(a/2)
+ONE-95	checked	HYPER.md §ONE-95	RH contour bound plus central binomial even-power lower estimate	C.md §§94–96 checked transition at x=2 and 8
+ONE-96	checked	HYPER.md §ONE-96	ONE-94 diagonal to integral, restore powers and apply Landau	C.md §§94–96 K nonzero in open strip
+ONE-97	checked	HYPER.md §ONE-97; hyper.py	ONE-94 cell and prime forms exact comparison	C.md §97 products/hyper.out 32896 pairs
+ONE-98	checked	BARRIER.md §ONE-98	Centered fractional primitive and support split at 5λ/(4a)	C.md §98 constants 8 and 12
+ONE-99	checked	BARRIER.md §ONE-99	ONE-98 tail funds positive dual, ONE-95 ramp K	C.md §99 optimized quadratic gives |K|²/672
+ONE-100	checked	BARRIER.md §ONE-100	ONE-94/99 uniform PNT and sieve for diverging smaller side, m≤Cx	C.md §100 inversion and vanishing price ratio, l=1 exception
+ONE-121	checked	MAXIMUM.md §ONE-121	ONE-120 off RH isolated corner and nonzero slope select fixed rounding	D.md §121 integer periodic multiplier
+ONE-122	checked	MAXIMUM.md §ONE-122	ONE-95/100/120 RH positive square coefficient plus sieve	D.md §122 both optimizer bounds
+ONE-123	checked	MAXIMUM.md §ONE-123	ONE-121/122 boundary derivatives exclude poles on RH	D.md §123 rational tail off RH
+ONE-124	checked	MAXIMUM.md §ONE-124	Vaughan identity and reciprocal phase estimates for N/x comparable to √x	D.md §124 normalized second moment saves power
+ONE-125	checked	MAXIMUM.md §ONE-125	ONE-122/124 RH compact minimization and recurrence	D.md §125 unique lower optimizer forces variation
+ONE-126	checked	MAXIMUM.md §ONE-126	ONE-121–123 Puiseux derivative contradiction and prime interval	D.md §126 prime growth dichotomy
+ONE-127	checked	MAXIMUM.md §ONE-127	ONE-94 reflection preserves v₂ and strictly increases v₃	D.md §127 small N included
+ONE-128	checked	MAXIMUM.md §ONE-128	ONE-121/125 cusp excludes relatively dense intervals on RH	D.md §128 first crossing enforces proportional drop
+ONE-129	checked	MAXIMUM.md §ONE-129; maxima.py	ONE-127 constant quotient runs and strict endpoint bounds	D.md §129 products/maxima.txt 253 exact checks
+ONE-130	checked	MAXIMUM.md §ONE-130–131; jumps.py	ONE-129 crosscheck and corrected inclusive lower endpoint after ONE-131	D.md §130 products/jumps.txt and products/indices.bin identical
+ONE-161	checked	JETS.md §ONE-161; jets.py; jet_roots.py	Delayed Möbius stream, gap 12 reproduces seven moments after gap 10 fails norm	E.md §161 jet/check.out jet/jet_roots.txt full sweep
+ONE-162	checked	JETS.md §ONE-162; jet_proof.py	ONE-161 selected fit and independent eta linear dominance	E.md §162 jet/jet_certificates.json all four matched
+ONE-163	checked	QUARTER.md §ONE-163; quarter.py	W8 phase rotation and alternating inversion	E.md §163 jet/quarter.txt all offsets
+ONE-164	checked	QUARTER.md §ONE-164	ONE-163 nearest axis odd step, FOUR-116/119 and THREE-95 clocks	E.md §164 strict step excludes three quarter turns
+ONE-165	checked	QUARTER.md §ONE-165	ONE-164 continued sign on even closed checkerboard	E.md §165 edge cancellation and winding under clearance
+ONE-166	checked	QUARTER.md §ONE-166	LCM dilation and square trapezoid after three differences	E.md §166 summable k^(−1−2Re s) error
+ONE-167	checked	QUARTER.md §ONE-167	ONE-164/166 PNT small increments then Abel summation	E.md §167 residue minus multiplicity in τ<Re s<1
+ONE-168	checked	QUARTER.md §ONE-168	ONE-167/169 eventual criterion and conditional integrated tail	E.md §168 jet/check.out peak and connected gain interval
+ONE-169	checked	QUARTER.md §ONE-169; quarter.py; phase54.py	ONE-163–165 grids and integer gain comparisons	E.md §169 jet/quarter.txt jet/phase54.txt exact matches
+ONE-170	checked	QUARTER.md §ONE-170	ONE-165/167 Taylor propagation for τ≤1/2 and good path majority	E.md §170 translated error contracts at halved degrees
+ONE-201	checked	CLEARANCE.md §ONE-201; clearance.py; midpoint.py	ONE-195/198–200 distinct signs for coupled and Hermite targets	F.md §201 probes/clearance.json and probes/midpoint.json match
+ONE-202	context	HANDOFF.md §ONE-202; QUARTER.md §ONE-168	Gain-three independent perpetual bound open	F.md §202 and E.md strict quadrant sufficient
+ONE-203	context	HANDOFF.md §ONE-203; RESOLUTION.md §ONE-189	Eventual no-trigger proof open	F.md §203 fixed right zero eventually clears both cutoffs
+ONE-204	context	HANDOFF.md §ONE-204; CUBE.md §§ONE-133,135	ONE-94/128 integer criteria and cubic bounds open independently	F.md §204 distinguishes endpoint omissions
+ONE-205	context	HANDOFF.md §ONE-205; outbox.jsonl L1–2	ONE-1/6 complete projection versus clipped majority	F.md §205 overlapping probes still open
+ONE-206	context	HANDOFF.md §ONE-206; outbox.jsonl L12	Superseded by ONE-17 inertia; separate ONE-16 deduction	F.md §206 sparse adjacent pairs give exponent
+ONE-207	context	HANDOFF.md §ONE-207; outbox.jsonl L20–21	Preliminary evaluation norm replaced by ONE-35–38	F.md §207 witness identity distinct from sublevel claim
+ONE-208	checked	HANDOFF.md §ONE-208; outbox.jsonl L33	Real affine chord with nonzero endpoint derivatives	F.md §208 interval length two needs normalization
+ONE-209	context	HANDOFF.md §ONE-209; outbox.jsonl L34,38–42	General damping proposal replaced by ONE-54–57/60	F.md §209 exponential clearance outside arcsine regime
+ONE-210	context	HANDOFF.md §ONE-210; outbox.jsonl L43–44; INTEGER.md §ONE-62	Repeated-window radius superseded by split kernel	F.md §210 differentiated inverse explains logarithm
+THREE-1	checked	REPORT.md §THREE-1	Unit walk forces all lower thresholds since lowbit(d) divides h−d	G.md §1 clipped endpoint 11
+THREE-2	checked	REPORT.md §THREE-2	THREE-1 complete horizon triangular root matrix	G.md §2 distinct tent degrees and histogram differences
+THREE-3	checked	REPORT.md §THREE-3; spectrum.json; THREE_SPECTRUM.json	THREE-2 triangular solve at −1,i,1	G.md §3 words/seven.out TWO_SEVEN zero residual
+THREE-4	checked	REPORT.md §THREE-4; ../../reading/11_paper.tex L288–331	THREE-1 L¹ and arc lower bound with supplied moment exponents	G.md §4 endpoints p=1 and infinity
+THREE-5	context	REPORT.md §THREE-4 paragraph THREE-5	Independent arithmetic norm bound remains open	G.md §5 fixed p>1 subsequence implication
+THREE-6	checked	REPORT.md §THREE-6; check.py	THREE-1 ternary walk enumeration and arithmetic replay	G.md §6 words/check.log 131 length-eleven words
+THREE-7	checked	REPORT.md §THREE-7; check.py	01 incompatible with forced tent	G.md §7 words/check.log score 2 versus 1
+THREE-8	checked	REPORT.md §THREE-8	Any word, disk projections with common phase	G.md §8 stronger lower constant 2−√3
+THREE-9	checked	REPORT.md §THREE-9; ../../reading/11_paper.tex L288–331	THREE-8 sandwich by S₂ and longest run	G.md §9 exponent 1+min(a,I)
+THREE-10	checked	REPORT.md §THREE-10	THREE-8 normalized circle integral and fixed subunit p	G.md §10 integrable angular majorant
+THREE-21	checked	REPORT.md §THREE-21; sharp.py	THREE-17/18 scaled Mahler cutoff and 48/47 tail	H.md §21 jets9/sharp.log 181 sign classes
+THREE-22	checked	REPORT.md §THREE-22; exact.py	THREE-18/21 coefficient lifts with remaining cost	H.md §22 jets9/exact.log three transitions
+THREE-23	checked	REPORT.md §THREE-23; subsets.py	THREE-17/21 arbitrary orders on A and normalized 192/191 tail	H.md §23 jets9/subsets.log 32 bases
+THREE-24	checked	REPORT.md §THREE-24	THREE-23 fixed pair and cheap-set common adversary	H.md §24 tail sum below 35a and all initial branches
+THREE-25	checked	REPORT.md §THREE-25; adaptive.py	THREE-24 finite truthful policy replay	H.md §25 jets9/adaptive.log costs B+1
+THREE-26	checked	REPORT.md §THREE-26	THREE-23 scaled quotient and transcript replacement	H.md §26 gap (1−4b)_+ including b=0
+THREE-27	checked	REPORT.md §THREE-27	THREE-26 staged packet exchange with both old inventories	H.md §27 aligned packing and all-prefix bounds
+THREE-28	checked	REPORT.md §THREE-28	THREE-26 U coefficient lowering for l≥5	H.md §28 negative slots odd through nine
+THREE-29	checked	REPORT.md §THREE-29; packets.py	THREE-28 support and replies at q=13+max S	H.md §29 jets9/packets.log 255 cases
+THREE-30	checked	REPORT.md §THREE-30	THREE-27/28 repeated plateaus and zero padding	H.md §30 cumulative energy ratio below 1/128
+THREE-31	checked	BRANCH.md §THREE-31	Totient expansion and noncancelling pole ladders	I.md §31 natural boundary via logarithmic derivative
+THREE-32	checked	BRANCH.md §THREE-32	THREE-31 reflected witness isolates prime denominator	I.md §32 strict p<XΘ_p and real ladder distinction
+THREE-33	checked	BRANCH.md §THREE-33	THREE-32 PNT with fixed zero first	I.md §33 finite cost log ν
+THREE-34	checked	BRANCH.md §THREE-34	THREE-32 phase component at w/p	I.md §34 higher multiples excluded even at β=1/2
+THREE-35	checked	BRANCH.md §THREE-35	THREE-32 fixed C needs all k multiples	I.md §35 and bounded discrepancy deduction
+THREE-36	checked	BRANCH.md §THREE-36	THREE-31 edit series normally converges	I.md §36 dyadic exponent δ/2
+THREE-37	checked	BRANCH.md §THREE-37; jumps.py; branch.json	THREE-31–34 ladder and synthetic projections	I.md §37 branch/jumps.log and branch/task.out TWO_BRANCH40
+THREE-38	context	BRANCH.md §THREE-33	Independent upper degree bound open	I.md §33 PNT equivalence
+THREE-39	checked	REPORT.md §THREE-39; contours.py	THREE-34 finite Dirichlet inverse after projection	I.md §39 branch/contours.log 880 cases
+THREE-40	checked	loop.md §THREE-40; contours.py; ../../reading/11_paper.tex L957–959	THREE-35 fixed C=32 finite reconstruction	I.md §40 branch/contours.log D=113505
+THREE-41	checked	loop.md §THREE-41; contours.py	THREE-39/40 inversion and thin strip degrees	J.md §41 branch/contours.log 880 cases
+THREE-42	checked	analytic.md §THREE-42; certify.py	THREE-31 four eta scales and Rouché	J.md §42 half/certify.log shifted circle excludes all
+THREE-43	checked	analytic.md §THREE-43	Truncated graph Hardy tail and transverse bound	J.md §43 simple pole profile by two test polynomials
+THREE-44	checked	analytic.md §THREE-44	THREE-43/45 rescaled graph error and rational rounding	J.md §44 entire edit integral zero
+THREE-45	checked	analytic.md §THREE-44 correction paragraph	Early flip survives zeroth coefficient	J.md §45 n=2 witness and repaired scaling
+THREE-46	checked	analytic.md §THREE-46; graph.py	THREE-43 empirical scan depends on unit tail correction	J.md §46 half/graph.log degree 16 and 24 differ
+THREE-47	corrected	half.md §THREE-47 On the critical line	THREE-31 scale two gives −1/[2(1−z)] not positive	J.md §47 use |C+1/2| in predicates, growth intact
+THREE-48	corrected	half.md §THREE-48	THREE-47 convergence under γ<1/2 to negative half	J.md §48 exponent and endpoint floor intact
+THREE-49	corrected	gate.md §§THREE-49–51	THREE-47 sign requires −1 offset for original D	J.md §49 half/repair.log sharper V restores original maximum
+THREE-50	checked	gate.md §THREE-50; smallk.py	THREE-49 first two blocks and filled mask	J.md §50 half/smallk.log 43579 events 39 missed
+THREE-61	checked	REPORT.md §THREE-61; rotate.py; pulse.py	THREE-58/59 QR and pulse comparisons, mask worsens at 24	K.md §61 radial/rotate.log and radial/pulse.log
+THREE-62	checked	waves.md §THREE-62	THREE-59 VDE projection stability and cubic corrections	K.md §62 independent derivation includes empty groups
+THREE-63	checked	waves.md §THREE-63	THREE-62 invert gains then fixed Vandermonde window	K.md §63 t/R<α; separate scheduled gain deduction
+THREE-64	checked	waves.md §THREE-64; waves.py	THREE-63 one-gain cancellation at common ratio 5/8	K.md §64 radial/waves.log exact normalized 675/128 at gain two in limit
+THREE-65	checked	waves.md §THREE-65	THREE-62 edge gains 1/d suppress quadratic input correction	K.md §65 correlation isolates angle
+THREE-66	checked	waves.md §THREE-66; waves.py	THREE-65 conjugate trial at .7	K.md §66 radial/waves.log error .00046699974 at 144
+THREE-67	checked	pressure.md §THREE-67	THREE-58 normalized graph minimum and inner return equivalence	K.md §67 constant term saturates norm
+THREE-68	checked	pressure.md §THREE-68	THREE-67 bounded type and common radial subsequence exclude singular atom	K.md §68 excess uses reduced ξ′+aξ divisor
+THREE-69	checked	pressure.md §THREE-69	THREE-68 coprime inner factors force common H² multiplier	K.md §69 one pole gives three bits
+THREE-70	checked	returns.md §THREE-70	THREE-67 on RH Poisson transfer to x₁ and radial defect	K.md §70 two-sided tails and critical moment
+THREE-100	checked	jumpwords.md §THREE-100	THREE-99/97 thinning, Möbius tails and local scaled monomial	L.md §100 spurious mass lower M²/2
+THREE-101	checked	jumpwords.md §THREE-101; dirspin.py	THREE-100/99 exact convolution at 3/4	L.md §101 power/dirspin.log all three intervals
+THREE-102	checked	tilt.md §THREE-102	THREE-96/99 Taylor cutoff under signed prefix error	L.md §102 two exponential tail estimates
+THREE-103	checked	tilt.md §THREE-103	THREE-102 normalized floor discrepancy and square pulses	L.md §103 bounded backlog and partial block
+THREE-104	checked	tilt.md §THREE-104	THREE-102 T1 Mellin Gaussian shift	L.md §104 quadratic tail absorbs vertical growth
+THREE-105	checked	powercode.md §THREE-105	Interpolation and feedback transfer P1, THREE-31 phases	L.md §105 causal timing and grouping
+THREE-106	checked	powercode.md §THREE-106; powerspin.py	THREE-102/105 perfect power support and decoder cost	L.md §106 power/powerspin.log root versus spread equality
+THREE-106a	checked	powercode.md §THREE-106; powerspin.py	THREE-105 first stencil finite latency and feedback removal	L.md §106a power/powerspin.log 111/17/0 versus 0/0/0
+THREE-107	checked	floor.md §THREE-107	THREE-105/108 positive half from negative derivative at d=2	L.md §107 N² cutoff and 1/N precision
+THREE-108	checked	floor.md §THREE-108	THREE-31/105 Mellin shift, Landau and integer transfer	L.md §108 edge law covers unattained supremum
+THREE-136	checked	slow.md §THREE-136	THREE-124/128/133–135 Gaussian perturbation and pending-bin bound	M.md §136 d⁴ h^−.75 vanishes
+THREE-137	checked	side.md §THREE-137; side.py	THREE-126 distance four and truthful plus lie transcripts	M.md §137 code/side.log 20 histories 144 cases
+THREE-138	checked	side.md §THREE-138; side.py; sparse.py	THREE-126/133 interpolation with pending mass masks unstable state	M.md §138 code/side.bits and code/side.log
+THREE-139	checked	typical.md §THREE-139	THREE-116/132 partial sums suffice for Gaussian localization	M.md §139 eventual path-specific K
+THREE-140	checked	typical.md §THREE-140	THREE-139 nested binomial counts and Parseval box bound	M.md §140 fixed dictionaries before sampling
+THREE-141	checked	typical.md §THREE-141	THREE-140 open boundary centered maximal inequality	M.md §141 dyadic summability
+THREE-142	checked	randomjump.md §THREE-142	THREE-31/141 prime variance and smooth derivative cancellation	M.md §142 boundary and threshold
+THREE-143	checked	randomjump.md §THREE-143	THREE-140/142 independent flags and perturbed grid	M.md §143 positive lower frame bound
+THREE-144	checked	endpoint.md §THREE-144	THREE-31 harmonic retention dyadic gap sum	M.md §144 integrated diagonal diverges
+THREE-145	checked	endpoint.md §THREE-145	THREE-139/140/144 Gaussian localization, rare cells and leading digits	M.md §145 exact nats constant plus interior-band deduction
+THREE-156	context	outbox.jsonl L98–100; powercode.md THREE-105	nearest to feedback	N.md §156 summability boundary
+THREE-157	context	outbox.jsonl L108–112; rankthree.md THREE-113–115	fourth generator superseded	N.md §157 integral inverse
+THREE-158	context	outbox.jsonl L116–119; sparse.md THREE-124	ordinary placement superseded	N.md §158 first moment
+THREE-159	context	outbox.jsonl L120–124; protected.md THREE-128	triple replaced by balanced groups	N.md §159 rate comparison
+THREE-160	checked	GUIDE.md L42–44; replay.log; index_entries.py end	staged version and strategy verification	N.md §160 code/jet.log True 7 0
+THREE-161	context	spectrum.return end; THREE_SPECTRUM.json	launcher and truncated display	N.md §161 retained full file separate
+THREE-162	checked	closeout.md THREE-162; fortyone.md L45–61; floor.md THREE-107–108	restored interval implies eventual floor	N.md §162 residual margins .013 and .971, premise open
+FOUR-41	checked	ACQUISITION.md §FOUR-41; padded.py; consensus.py	FOUR-40 rank agreement across fitted rows	O.md §41 wave/consensus.json 29 triples
+FOUR-42	checked	ACQUISITION.md §FOUR-42; injection.py	FOUR-41 post-smoothing injections	O.md §42 wave/injection.json both displaced
+FOUR-43	context	ACQUISITION.md §FOUR-43; pencil.py	NumPy extension and certification gap	O.md §43 binary64 replay only
+FOUR-44	checked	DYADIC.md §FOUR-44; forecast.py; rebuild.py	FOUR-41 fixed estimates, support gap	O.md §44 wave/forecast.json relative .0022430663
+FOUR-45	checked	DYADIC.md §FOUR-45	FOUR-16 dilation, cutoff and Abel error	O.md §45 derivative transform cancels denominator
+FOUR-46	checked	DYADIC.md §FOUR-46	FOUR-13/45 Jensen and elimination	O.md §46 geometric ratio below .015
+FOUR-47	checked	DYADIC.md §FOUR-47	FOUR-45/46 radius averaging	O.md §47 coefficient norm subexponential
+FOUR-48	checked	DYADIC.md §FOUR-48	FOUR-47 bounded predictions	O.md §48 subsequence implication, bound open
+FOUR-49	checked	DYADIC.md §FOUR-49	FOUR-45–48 common multiplier	O.md §49 scaled spacing and log bound
+FOUR-50	context	REPORT.md §FOUR-50; outbox.jsonl L33–36	unsmoothed accumulation tail open	O.md §50 cutoff obstruction
+FOUR-61	checked	FRONT.md §FOUR-61	FOUR-57 PNT escape and fractional shift	P.md §61 sign and uniform telescope
+FOUR-62	checked	FRONT.md §FOUR-62	FOUR-61,13 trace and fixed Vandermonde	P.md §62 floor margin
+FOUR-63	checked	FRONT.md §FOUR-63	FOUR-62 carry telescoping	P.md §63 inverse power propagation
+FOUR-64	checked	FRONT.md §FOUR-64	FOUR-57,62,63 signed row mass	P.md §64 paired cost and slope
+FOUR-65	checked	FRONT.md §FOUR-65	FOUR-64,66 shortened bank	P.md §65 dyadic jumps and .481
+FOUR-66	checked	FRONT.md §FOUR-66; carry.py	rebuild.py digit sweep and rational controls	P.md §66 wave/carry.json unique 17
+FOUR-67	checked	FRONT.md §FOUR-67	FOUR-65 one-sided Landau test	P.md §67 and review deduction signed counts
+FOUR-68	checked	RECORDS.md §FOUR-68	FOUR-57,69 bridge and Mellin converse	P.md §68 unique record iff RH
+FOUR-69	checked	RECORDS.md §FOUR-69; twentyone.py	rebuild.py versus direct lcm	P.md §69 wave/twentyone.json first jump 5
+FOUR-70	checked	RECORDS.md §FOUR-70	FOUR-16,30 exposed pair and convexity	P.md §70 via FOUR-61
+FOUR-111	checked	ORBIT.md §FOUR-111; orbit.py; blocks.py	FOUR-108 monotone composition	Q.md §111 wave/orbit.json direct small clocks
+FOUR-112	checked	FOURTH.md §FOUR-112; record_orbit.py	FOUR-68,114 induction plus startup	Q.md §112 unique ratio 5/8
+FOUR-113	checked	FOURTH.md §FOUR-113; ORBIT.md §FOUR-108	FOUR-70,97 eventual order and traps	Q.md §113 fixed point
+FOUR-114	checked	FOURTH.md §FOUR-114	FOUR-113 peak interval inversion	Q.md §114 repeated starts included
+FOUR-115	checked	FOURTH.md §FOUR-115; record_orbit.py	signed truncation and g replay	Q.md §115 wave/record_orbit.json
+FOUR-116	checked	BITS.md §FOUR-116; bitsquare.py	FOUR-57,68 endpoint and linear cancellation	Q.md §116 wave/bitsquare.json
+FOUR-117	checked	BITS.md §FOUR-117	FOUR-70 peak to square and slope	Q.md §117 snapping error
+FOUR-118	checked	BITS.md §FOUR-118	FOUR-116,117 floor crossings	Q.md §118 exact gap endpoints
+FOUR-119	checked	BITS.md §FOUR-119	FOUR-116,120 binary and ternary increments	Q.md §119 both directions
+FOUR-120	checked	BITS.md §FOUR-120	FOUR-117 disjoint slope crossings	Q.md §120 edit budget and affine extension
+FOUR-151	checked	PAIRS.md §FOUR-151	FOUR-150 largest pair induction	R.md §151 fifth-entry tie analysis
+FOUR-152	checked	PAIRS.md §FOUR-152; PRICE.md §FOUR-148	exchange graph mass dichotomy	R.md §152 both lower witnesses
+FOUR-153	checked	PAIRS.md §FOUR-153; group_scan.py; pair_law.py	symmetric minimax census	R.md §153 wave/group_scan.txt wave/pair_law.txt
+FOUR-154	checked	EDGE.md §FOUR-154	FOUR-119 and THREE-95 phase orientation	R.md §154 transported ties
+FOUR-155	checked	EDGE.md §FOUR-155; edgeclock.py	FOUR-154 incident faces	R.md §155 ring totals and inverse
+FOUR-156	checked	EDGE.md §FOUR-156; edgegain.py	FOUR-116,117 first flip	R.md §156 asymmetric ties
+FOUR-157	checked	EDGE.md §FOUR-157	FOUR-70,117 exposed pair and telescope	R.md §157 signed peaks
+FOUR-158	checked	EDGE.md §FOUR-158	FOUR-157 integrable normalized count	R.md §158 rational interval search
+FOUR-159	checked	EDGE.md §FOUR-159	FOUR-125,157 ordered defect sign	R.md §159 Mellin multiplier
+FOUR-160	checked	EDGE.md §FOUR-160; edgeclock.py; edgegain.py	SAMcalc tile actions and rational gains	R.md §160 wave/edgeclock.json wave/edgegain.json
+FOUR-181	checked	FAREYWORD.md §FOUR-181; SWEEP.md §FOUR-175	FOUR-180 comparison order and fractional cancellation	S.md §181 endpoint ties
+FOUR-182	checked	FAREYWORD.md §FOUR-182	FOUR-180 local rational barrier	S.md §182 denominator times variation
+FOUR-183	checked	FAREYWORD.md §FOUR-183	FOUR-180 cut births and convexity	S.md §183 reduced fraction asymptotic
+FOUR-184	checked	FAREYWORD.md §FOUR-184; fareyword.py	guard versus nearest alone	S.md §184 wave/fareyword.json and txt
+FOUR-185	checked	BALANCE.md §FOUR-185	FOUR-116,172 cumulative rounding and log mean	S.md §185 multiplicity survives sublinear edits
+FOUR-186	checked	BALANCE.md §FOUR-186	FOUR-117 balanced inequalities and PNT	S.md §186 denominator restriction
+FOUR-187	checked	BALANCE.md §FOUR-187	FOUR-117,186 compact rotation cover	S.md §187 signed slope passages
+FOUR-188	checked	BALANCE.md §FOUR-188	FOUR-187 ordered variation cost	S.md §188 and multiscale deduction
+FOUR-189	checked	BALANCE.md §FOUR-189	FOUR-172,180,183,186,187 captured trace extremes	S.md §189 arithmetic recurrence before length limit
+FOUR-190	checked	BALANCE.md §FOUR-190; balance.py; balance_initial.json	C=1 erased arithmetic	S.md §190 wave/balance.json and txt
+FOUR-191	checked	MIXTURE.md §FOUR-191; ../TWO/EQUIDISTRIBUTION.md §§137–140	uniform folded slope and slow variation	T.md §191 block averaging from TWO inputs
+FOUR-192	checked	MIXTURE.md §FOUR-192	peak grid and derivative jumps	T.md §192 small lengths via §195
+FOUR-193	checked	MIXTURE.md §FOUR-193	FOUR-183,192 small denominators and mesh	T.md §193 residual moment and finite-part deduction
+FOUR-194	checked	MIXTURE.md §FOUR-194	FOUR-193 Jensen and independent collision	T.md §194 independence scope
+FOUR-195	checked	MIXTURE.md §FOUR-195; mixture.py	Farey midpoint area	T.md §195 wave/mixture.json wave/law8.json
+FOUR-196	checked	PEAKS.md §FOUR-196	FOUR-192 residue inversion	T.md §196 envelope Jacobian
+FOUR-197	checked	PEAKS.md §FOUR-197	FOUR-196 coprime grid convergence	T.md §197 absolute continuity by x rescaling
+FOUR-198	checked	PEAKS.md §FOUR-198	FOUR-193,197 higher moment control	T.md §198 entropy and subcritical passage
+FOUR-199	checked	PEAKS.md §FOUR-199	FOUR-193,197 area cutoff	T.md §199 residual O(n³/R²)
+FOUR-200	checked	PEAKS.md §FOUR-200	FOUR-196,197 both extreme repeats	T.md §200 coprime progression count

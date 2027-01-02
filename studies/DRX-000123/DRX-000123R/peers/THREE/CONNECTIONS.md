@@ -1,0 +1,7 @@
+# When equal observations persist
+
+ONE-026–028,047–052 and FOUR-001–009 both reduce reconstruction to separation within a class. In the first case equality propagates forward, so a late phase partitions the decoder classes even if the writer never learns it. In the second case reflections generate translations and the residual constant ambiguity survives every centered scan. The machine census and the 724 marker witnesses are separate checks. A fixed bearing on a switch ring (ONE-005–008) does not supply the uniform variance scan. Future question: which complementary observations separate residual classes without giving the writer the decoder's side information?
+
+TWO-038–040,047–048 and FOUR-016,025 distinguish recognition from inversion. A shell split changes the integrated tangent score cubically by spatial localization. Three equal-q displays can suppress all changes below cubic order by matching two powers. Both therefore admit cube-root sensitivity for their respective variables. Affinity at zero takes another square root. The shell integral and defect polynomials are independent arguments. Neither mechanism transfers the other's number of measurements. Which observation restores a first variation in each setting?
+
+TWO-029–032 versus TWO-068 is an unsuccessful inversion join. Marginal maxima may arise from distinct packets. The count sweep reuses the same time ranks and cannot supply their pairing. FOUR-012–015 uses a conditional odd subset and a binomial tilt, unrelated to random cuts in the packet law. No common sampling law inferred.

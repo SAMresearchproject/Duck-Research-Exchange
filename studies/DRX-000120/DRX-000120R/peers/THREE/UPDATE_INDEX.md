@@ -1,0 +1,6 @@
+# Implementation opportunities
+
+1. SAMcalc Strategy could accept a sorted score certificate with a relabeling witness. cert.log checks 487 profiles for 111 identities while tern.log materializes 33,160 nodes at b=3. Reuse across budgets would require verifying the pair-dominance relation on each transition and retaining the identity permutation.
+2. SAMcalc residual could batch feasibility by prefix and remaining depth. FOUR/depth.log records 2,082,188 cached states at (14,4,6,1). Sharing equal residual states across prefixes saves search. Cache keys must identify the allowed query set and history equivalence.
+3. Duck replay should retain producer and comparator exits separately. ONE/pairedge.status gives 1 0 0 through tee, with the expected mathematical counterexample in ONE/pairedge.err. This distinguishes a reproduced negative witness from changed stdout at the cost of storing stderr and declared expectations.
+4. Declare grid inputs as dependencies in an export. ONE/gain.py needs lives.log and test3.log via omit.grid. The first invocation stopped for missing lives.log. Restoring both inputs produced a match, and both grids subsequently reproduced. Explicit dependency metadata adds maintenance but avoids hidden read-order dependencies.

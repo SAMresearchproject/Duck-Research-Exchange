@@ -1,0 +1,51 @@
+{
+  "LM119.relative_frame": {
+    "origin": "117R/TWO",
+    "description": "Relative coordinates characterize common left translation in groups.",
+    "group": "Observation",
+    "objects": [
+      "Geometry",
+      "Observation",
+      "Reconstruction"
+    ],
+    "module": "LM10",
+    "signature": "LM119.relative_frame.{u_1, u_2} {I : Type u_1} {G : Type u_2} [Group G] (x y : I → G) (r : I) :\n  (∀ (i : I), (x r)⁻¹ * x i = (y r)⁻¹ * y i) ↔ ∃ g, ∀ (i : I), y i = g * x i",
+    "axioms": [
+      "propext"
+    ],
+    "line": 101,
+    "audit_output": "'LM119.relative_frame' depends on axioms: [propext]"
+  },
+  "Catchup.translate": {
+    "origin": "117/ONE-24 117R/R-TWO-008",
+    "description": "Equality of edge ratios propagates along paths in arbitrary groups. Minimax cost separate.",
+    "group": "Projection",
+    "objects": [
+      "Geometry",
+      "Reconstruction"
+    ],
+    "module": "LM10",
+    "signature": "Catchup.translate {I G : Type} [Group G] (x y : I → G) (i j : I) :\n  (x i)⁻¹ * x j = (y i)⁻¹ * y j ↔ y i * (x i)⁻¹ = y j * (x j)⁻¹",
+    "axioms": [
+      "propext"
+    ],
+    "line": 168,
+    "audit_output": "'Catchup.translate' depends on axioms: [propext]"
+  },
+  "Catchup.connected": {
+    "origin": "117/ONE-24 117R/R-TWO-008",
+    "description": "Equality of edge ratios propagates along paths in arbitrary groups. Minimax cost separate.",
+    "group": "Projection",
+    "objects": [
+      "Geometry",
+      "Reconstruction"
+    ],
+    "module": "LM10",
+    "signature": "Catchup.connected {I G : Type} [Group G] (x y : I → G) (E : I → I → Prop)\n  (h : ∀ (i j : I), E i j → (x i)⁻¹ * x j = (y i)⁻¹ * y j) (i j : I) (p : Relation.ReflTransGen E i j) :\n  (x i)⁻¹ * x j = (y i)⁻¹ * y j",
+    "axioms": [
+      "propext"
+    ],
+    "line": 171,
+    "audit_output": "'Catchup.connected' depends on axioms: [propext]"
+  }
+}

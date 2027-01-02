@@ -1,0 +1,115 @@
+{
+  "curvature_small": {
+    "origin": "118R/R-THREE-220",
+    "description": "Arithmetic corollary only. Classifies p/gcd(p,2) <= 3 for positive naturals. The signal reconstruction theorem is outside this proof.",
+    "group": "Clock",
+    "objects": [
+      "Arithmetic",
+      "Geometry"
+    ],
+    "module": "LM10",
+    "signature": "curvature_small (p : ℕ) (h : 0 < p) : p / p.gcd 2 ≤ 3 ↔ p = 1 ∨ p = 2 ∨ p = 3 ∨ p = 4 ∨ p = 6",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 6,
+    "audit_output": "'curvature_small' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM119.first_diff": {
+    "origin": "118/TWO-24",
+    "description": "Discrete integral first difference.",
+    "group": "Observation",
+    "objects": [
+      "Geometry",
+      "Observation",
+      "Reconstruction"
+    ],
+    "module": "LM10",
+    "signature": "LM119.first_diff (q : ℕ → ℤ) (n : ℕ) : LM119.area q (n + 1) - LM119.area q n = ∑ i ∈ Finset.range (n + 1), q i",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 107,
+    "audit_output": "'LM119.first_diff' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM119.second_diff": {
+    "origin": "118/TWO-24",
+    "description": "Second difference returns the input with shifted indexing.",
+    "group": "Observation",
+    "objects": [
+      "Geometry",
+      "Observation",
+      "Reconstruction"
+    ],
+    "module": "LM10",
+    "signature": "LM119.second_diff (q : ℕ → ℤ) (n : ℕ) : LM119.area q (n + 2) - 2 * LM119.area q (n + 1) + LM119.area q n = q (n + 1)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 109,
+    "audit_output": "'LM119.second_diff' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM119.recover": {
+    "origin": "118/TWO-24",
+    "description": "Injectivity of area on integer sequences.",
+    "group": "Observation",
+    "objects": [
+      "Geometry",
+      "Observation",
+      "Reconstruction"
+    ],
+    "module": "LM10",
+    "signature": "LM119.recover (q r : ℕ → ℤ) (h : LM119.area q = LM119.area r) : q = r",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 111,
+    "audit_output": "'LM119.recover' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM119.period": {
+    "origin": "118R/R-THREE-220",
+    "description": "Divisibility for reduced second differences.",
+    "group": "Observation",
+    "objects": [
+      "Geometry",
+      "Observation",
+      "Reconstruction"
+    ],
+    "module": "LM10",
+    "signature": "LM119.period (a p k : ℕ) (hp : 0 < p) (ha : p.Coprime a) : p ∣ 2 * a * k ↔ p / p.gcd 2 ∣ k",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 113,
+    "audit_output": "'LM119.period' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM119.short_period": {
+    "origin": "118R/R-THREE-220",
+    "description": "Classification of short periods.",
+    "group": "Observation",
+    "objects": [
+      "Geometry",
+      "Observation",
+      "Reconstruction"
+    ],
+    "module": "LM10",
+    "signature": "LM119.short_period (a p : ℕ) (hp : 0 < p) (ha : p.Coprime a) :\n  (∃ k, 0 < k ∧ k ≤ 3 ∧ p ∣ 2 * a * k) ↔ p = 1 ∨ p = 2 ∨ p = 3 ∨ p = 4 ∨ p = 6",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 115,
+    "audit_output": "'LM119.short_period' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  }
+}

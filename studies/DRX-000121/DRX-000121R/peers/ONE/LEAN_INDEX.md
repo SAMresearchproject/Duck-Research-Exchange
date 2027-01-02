@@ -1,0 +1,10 @@
+Numbers refer to R-ONE serials and corresponding source peer LEAN_INDEX.md IDs. Retained Lean logs only. A denotes propext, Classical.choice, Quot.sound.
+
+01 TWO-001 TWO/Lemma.lean and Lemma.log Endpoint.twoRoots A. Commutative domain, 2k=p+1 and 2^p=1 imply x²−2=0 iff x=±2^k. LL and canonical conversion external. failed.lean factor order corrected. 02 TWO-002 proposed prefix adversary lemma for n≥2 and b lies, then suffix ledger. 03–04 TWO-003/004 empirical and counting applications.
+
+05–08 THREE-005–008 proposed clean interval recurrence, clipped Pareto join and H path cap under S≤L. First formalize necessity of b+1 separating reports against each opposite truthful row, then interval induction. 006 timing external.
+
+09 THREE-013 THREE/Residual.lean and Residual.log MP.cleanPrice A. LM09.Table.Can b B with constant left score h≤b and right y, all left outputs false, live z with y z≤b whose hits are universal, full q, h≤y_i+hits_i(pos) everywhere with equality on selected rows, natural row weights pricing hits below each query cost with equality on q and pos. Equivalent to B≥bill(pos)+(2b+1−2h)price(q). MP.fixed, MP.extract, MP.extras A supply separation, anchor path and list arithmetic. MP.priceSum and MP.tightSum use propext and Quot.sound. Nested weights and interpreter external. 10–12 THREE-014–016 proposed interpreter induction, label bijection via own-column count and linear box minimum. 
+
+13 FOUR-017 FOUR/Budget.lean and Budget.log Threshold.richLower A gives m+h≥2b+1 if m=b,h>b. tailMiss A bounds bill at m=b+1,h≤b. tailHit A bounds bill including shallow majority if m≤b,h+e=b+1,b−m+e≥1. exactLast A under same first two and zero residual plus e gives m=b,e=0,m+h=2b+1. No oracle logic in these declarations.
+14 FOUR-018 proposed pair deficit after t≥1 singleton agreements and one conflict ≥t+1, then deepest recovery. 15–18 FOUR-019–022 measured or executable. 19–20 FOUR-023/024 proposed cumulative separator inequality and integer transition lemma under smallest-mask ties. No additional checked declarations inferred.

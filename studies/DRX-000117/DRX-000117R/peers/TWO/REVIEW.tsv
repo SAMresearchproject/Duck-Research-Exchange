@@ -1,0 +1,60 @@
+ONE-18	checked	theorem.md L1–53	Cut credits and endpoint split yield (2m+1)D at positive budget	checks.md §18, cube uses ONE-08
+ONE-19	checked	onefault.md L1–20	Each internal query i protects at most 2^(t−i)−1 bridges	checks.md §19, attained by path blocks
+ONE-20	checked	path.py L1–52, onefault.md L21–23	Ordered prefix cancellation and all single changes n=2…69	replay/path.txt identical, checks.md §20–23a
+ONE-21	checked	reserve.py L23–133	Seed 117, 13000 trials, bank paths and record asserted	replay/reserve.txt identical, checks.md §20–23a
+ONE-22	context	truncated_attempt.py L20–25	break loses tuples at b=3, fixed in ONE-23	replay/bug.txt reproduced, checks.md §20–23a
+ONE-23	checked	exhaustive.py L6–28	Continue preserves later substitutions, padding identity	checks.md §20–23a, replay/exhaustive.txt identical
+ONE-23a	checked	fullfive.py L5–29	Prefix recursion bijective	checks.md §23a final replay, replay/pad.py combines replay/a.txt and replay/b.txt into replay/combined.txt
+ONE-24	checked	graph.md L1–20	Free offsets absorb joins, normalized interval tests separate jumps	checks.md §24–26 verifies both branches
+ONE-25	checked	graph.md L21–25, restricted.py L7–103, six.py L1–8	Orbit census and verified binary depths	replay/restricted.txt and replay/six.txt identical, checks.md §24–26
+ONE-25a	context	seven.txt last line, graph.md L17–25	Joining order beyond seven remains open	checks.md §24–26, replay/cacti.txt, mixed class settled in odd_mixed.md §One substitution
+ONE-26	checked	cactus.md L1–19	Repeat cost cancels reduced repair cost	checks.md §24–26 and replay/cacti.txt 102 matches
+ONE-27	checked	cactus_budget.md L1–34	Last success controls loop count even before later failures	checks.md §27, stronger dominant cycle law
+ONE-28	checked	slope.md L1–21	Cut delay and seam lives combine with ONE-29–30	checks.md §28 and 28a, §30
+ONE-28a	checked	slope.md L72–74	Strict loop union bound requires consistency-forcing family	checks.md §28 and 28a, equality boundary
+ONE-29	checked	slope.md L22–47 and slope.md L58–61	Overlap obstruction via q+h≤l	checks.md §29 verifies ordered transport and integer extension
+ONE-30	checked	slope.md L48–57	Packet cancellation preserves threshold deficit	checks.md §30 obtains smaller stock bound
+ONE-31	checked	slope.md L62–71	Binary separator above 1+T invokes ONE-29	checks.md §31–33a, replay/cert.py
+ONE-32	checked	price.py L7–97, prices.jsonl and prices7.jsonl all rows, slope.md L62–71	Complete orbit census, cut duality and cycle span	replay/cert.txt and replay/orbit.txt, checks.md §31–33a
+ONE-33	checked	packets.py L8–98	Rooted potentials find shortest inconsistent cycle	replay/packet_trials.txt 23880 matches, checks.md §31–33a
+ONE-33a	context	packet_fix.txt L1, packets.py L27–30	Missing slice bracket fixed before execution	replay/packets.py parses, checks.md §31–33a
+ONE-34	checked	diamond.md L1–26	Retained two-edge path pays three per failed triangle	checks.md §34–36c verifies six types using 18,27,36
+ONE-35	checked	diamond.md L27–39	Odd regular perimeter has deficient opposite cut	checks.md §34–36c derives parity surcharge
+ONE-35a	checked	diamond.py L5–74	Missing pair excluded, seeded face trials	replay/diamond.txt identical, checks.md §34–36c
+ONE-36	checked	diamond.md L40–46	At least one bridge absorbs triangle charges	checks.md §34–36c verifies 2F compensation
+ONE-36a	checked	alphabets.py L1–14	All rooted cyclic rows and policy verification	replay/alphabets.txt identical, checks.md §34–36c
+ONE-36b	context	case_bug.py L1–10, restricted.py L88–103	Third argument cap, always one error	checks.md §34–36c links replacement ONE-36c
+ONE-36c	context	cases.py L1–16, cases.txt all rows	Budget passed correctly, three caps	replay/cases.txt identical, checks.md §34–36c, K5 cap covered by all_sizes.md, final two series by cactus_all.md
+ONE-37	checked	shortcut.md L1–28	Half incidence minimization and binary spanning threshold	checks.md §37–40, replay/spoke_verify.txt
+ONE-38	corrected	shortcut.md L29–56	Last qth reading may never occur, deficient edge alone forces overhead	checks.md §38 lower bound repair preserves both coefficients
+ONE-38a	checked	shortcut.md L57–63	Packet with two rim edges has distance two	checks.md §38 lower bound repair, paragraph 2 verifies packet bound
+ONE-39	context	spokes.py L1–18, spokes.txt all rows	Caps preserved, all fixed words meet cut threshold	replay/spoke_verify.txt, checks.md §37–40
+ONE-40	checked	shortcut.py L9–100	Ordered products and source equality across 4320 trials	replay/shortcut.txt identical, checks.md §37–40
+ONE-01	checked	REPORT.md L51–62	Small sides generate block algebra by submodularity	checks.md §01–06 gives kernel and incidence dimensions
+ONE-02	context	REPORT.md L45–50, demo.py L4–15	Repetition threshold >2b	replay/demo.txt identical
+ONE-03	checked	REPORT.md L63–66, bit.return.json returned.result.output	Uniform cosets and entropy ln 2	checks.md §01–06, entropy.return.json TWO_03_UNIFORM
+ONE-04	checked	REPORT.md L67–76	Integer span, independent cell commutators and abelian vertex differences	checks.md §01–06 checks torsion and multiplicities
+ONE-05	checked	REPORT.md L77–82	Third matching adds 2A shifts	checks.md §01–06 and replay/groups.txt identical
+ONE-06	context	REPORT.md L77–82, groups.py L7–22, groups.txt final two lines	S3 one fault requires three copies	replay/groups.txt identical
+ONE-07	checked	REPORT.md L83–96	Union commutator filtration and triangular factor recovery	checks.md §07–09 including positive-index induction
+ONE-08	checked	REPORT.md L97–100, cube.py L6–48	Even half-turn residual on pinned slice	checks.md §07–09 and replay/cube.txt identical
+ONE-09	checked	REPORT.md L101–104, dimension.py L1–5	Orbit exponent 15+6	checks.md §07–09 and replay/dimension.txt identical
+ONE-10	checked	REPORT.md L105–114	Central carry plus intersection commutators	checks.md §10–13 gives exact orbit dimension
+ONE-11	checked	REPORT.md L115–118	Self-orthogonality and distinct affine columns	checks.md §10–13 extends rigidity through eleven, replay/witness12.txt
+ONE-12	checked	REPORT.md L119–122, geometry.py L5–32	Self-duality excludes any nonaffine new block	checks.md §10–13, replay/geometry.txt all 4140
+ONE-13	checked	REPORT.md L123–128, geometry.py L18–32	Proper face splits destroy central choice	checks.md §10–13, replay/geometry.txt graph counts
+ONE-14	checked	REPORT.md L129–132, decode.py L11–61	Radius-one disjoint balls and normalized orbit size	checks.md §14–17, replay/decode.txt identical
+ONE-15	checked	REPORT.md L133–140, adaptive.py L4–37	Interval tests cannot separate alternating central classes	checks.md §14–17, replay/adaptive.txt identical
+ONE-16	context	REPORT.md L141–144, binary.py L4–15	Direct two-face cap at b=2 superseded by 16a and 18	checks.md §14–17
+ONE-16a	checked	REPORT.md L145–148, symmetry.py L8–55	Additive minima and orbit reduction preserve feasible children	checks.md §14–17, replay/symmetry.txt identical
+ONE-16b	corrected	REPORT.md L149–152, game.py L9–48 especially game.py L34, bounded.py L7–26	Canonicalization between deletion and addition changes endpoints	replay/witness.txt, replay/repair/game.py, checks.md §14–17 ranges recovered
+ONE-17	context	superseded.md L1–17, REPORT.md L153–156	Same matching leaves pair cut four at D=5	checks.md §14–17 and §18
+ONE-41	checked	large.md L1–37	Endpoint split for n≥3, short cuts forced local by translate gap	checks.md §41–42, n=2 exception in 27
+ONE-42	checked	odd.md L1–31	Three low sites, split-product projection at D=3	checks.md §41–42 verifies residual cases
+ONE-43	checked	two.md L1–28	Disjoint four-cut binary supports, projection exceptions	checks.md §43–44 and replay/cubic.txt
+ONE-44	context	two.md L29–31, cubic_attempt.py L27–28	Quarter-turn reversed, half-turn fixes alphabet but ten-site gap remains	replay/cubic_error.txt, replay/cubic_scan.txt and replay/cubic.txt
+ONE-45	checked	recovery.md L1–11, localcuts.py L4–41	Tree gauge bijection, cut pruning	checks.md §45–46 and replay/localcuts.txt identical
+ONE-46	checked	recovery.md L5–16, gauges.py L10–66, small.py main	History layers reproduce individual costs with no synthetic probes	checks.md §45–46 and replay/gauges.txt, replay/small.txt identical
+ONE-47	checked	linear.md L1–37, threshold.py main	Stabilizer bounds and clique residual analysis	checks.md §47 verifies ranges and decoder, replay/threshold.txt
+ONE-48	checked	threefault.md L1–9, fourdegree.py L1–17	Half-boundary support filters and truthful final multiplier	checks.md §48 and replay/fourdegree.txt identical
+ONE-49	checked	dense.md L1–17, dense.py main	Reflection compression, exceptional antipodes, clique recovery	checks.md §49, replay/dense.txt all 60 cases

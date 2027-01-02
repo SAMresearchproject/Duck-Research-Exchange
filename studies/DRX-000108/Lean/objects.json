@@ -1,0 +1,776 @@
+{
+  "BinaryRH.subval": {
+    "origin": "Companion 9",
+    "description": "../LMRH02/Impulse.lean",
+    "group": "LMRH02",
+    "objects": [
+      "Arithmetic",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "BinaryRH.subval (f g : BinaryRH.AF) (n : ℕ) : (f - g) n = f n - g n",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1219,
+    "audit_output": "'BinaryRH.subval' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BinaryRH.shift": {
+    "origin": "Companion 9",
+    "description": "../LMRH02/Impulse.lean",
+    "group": "LMRH02",
+    "objects": [
+      "Arithmetic",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "BinaryRH.shift (Y : ℕ) (p : 0 < Y) (g : BinaryRH.AF) (n : ℕ) : (BinaryRH.spike Y * g) n = if Y ∣ n then g (n / Y) else 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1221,
+    "audit_output": "'BinaryRH.shift' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BinaryRH.move": {
+    "origin": "Companion 9",
+    "description": "../LMRH02/Impulse.lean",
+    "group": "LMRH02",
+    "objects": [
+      "Arithmetic",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "BinaryRH.move (Y : ℕ) (p : 0 < Y) (g : BinaryRH.AF) (x : ℝ) :\n  BinaryRH.M (BinaryRH.spike Y * g) x = BinaryRH.M g (x / ↑Y)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1223,
+    "audit_output": "'BinaryRH.move' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BinaryRH.effect": {
+    "origin": "Companion 9",
+    "description": "../LMRH02/Impulse.lean",
+    "group": "LMRH02",
+    "objects": [
+      "Arithmetic",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "BinaryRH.effect (Y : ℕ) (p : 0 < Y) (g : BinaryRH.AF) (x : ℝ) :\n  BinaryRH.M (BinaryRH.delta Y * g) x = BinaryRH.M g (x / ↑Y) - 2 * BinaryRH.M g (x / ↑Y / 2)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1226,
+    "audit_output": "'BinaryRH.effect' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BinaryRH.count": {
+    "origin": "Companion 9",
+    "description": "../LMRH02/Inverse.lean",
+    "group": "LMRH02",
+    "objects": [
+      "Arithmetic",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "BinaryRH.count (Y : ℕ) (p : 1 < Y) (n : ℕ) (h : 0 < n) :\n  (BinaryRH.plus Y) n = 1 + ((if Y ∣ n then 1 else 0) - 2 * if 2 * Y ∣ n then 1 else 0) ∧\n    (BinaryRH.minus Y) n = 1 - ((if Y ∣ n then 1 else 0) - 2 * if 2 * Y ∣ n then 1 else 0)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1229,
+    "audit_output": "'BinaryRH.count' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BinaryRH.exist": {
+    "origin": "Companion 9",
+    "description": "../LMRH02/Inverse.lean",
+    "group": "LMRH02",
+    "objects": [
+      "Arithmetic",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "BinaryRH.exist (Y : ℕ) (p : 1 < Y) : (∃ f, BinaryRH.plus Y * f = 1) ∧ ∃ g, BinaryRH.minus Y * g = 1",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1233,
+    "audit_output": "'BinaryRH.exist' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BinaryRH.small": {
+    "origin": "Companion 9",
+    "description": "../LMRH02/Inverse.lean",
+    "group": "LMRH02",
+    "objects": [
+      "Arithmetic",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "BinaryRH.small (g : BinaryRH.AF) {x : ℝ} (h : x < 1) : BinaryRH.M g x = 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1235,
+    "audit_output": "'BinaryRH.small' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BinaryRH.vanish": {
+    "origin": "Companion 9",
+    "description": "../LMRH02/Inverse.lean",
+    "group": "LMRH02",
+    "objects": [
+      "Arithmetic",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "BinaryRH.vanish (g : BinaryRH.AF) {Y : ℕ} (p : 0 < Y) {x : ℝ} (h : x < ↑Y) : BinaryRH.M (BinaryRH.delta Y * g) x = 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1237,
+    "audit_output": "'BinaryRH.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BinaryRH.before": {
+    "origin": "Companion 9",
+    "description": "../LMRH02/Inverse.lean",
+    "group": "LMRH02",
+    "objects": [
+      "Arithmetic",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "BinaryRH.before {Y : ℕ} (p : 1 < Y) {f g : BinaryRH.AF} (hf : BinaryRH.plus Y * f = 1) (hg : BinaryRH.minus Y * g = 1)\n  {x : ℝ} (h : x < ↑Y ^ 2) :\n  BinaryRH.M f x =\n      BinaryRH.M BinaryRH.base x - (BinaryRH.M BinaryRH.base (x / ↑Y) - 2 * BinaryRH.M BinaryRH.base (x / ↑Y / 2)) ∧\n    BinaryRH.M g x =\n      BinaryRH.M BinaryRH.base x + (BinaryRH.M BinaryRH.base (x / ↑Y) - 2 * BinaryRH.M BinaryRH.base (x / ↑Y / 2))",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1239,
+    "audit_output": "'BinaryRH.before' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BinaryRH.finiteEnergy": {
+    "origin": "Companion 9",
+    "description": "../LMRH02/Energy.lean",
+    "group": "LMRH02",
+    "objects": [
+      "Arithmetic",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "BinaryRH.finiteEnergy (f : BinaryRH.AF) {X : ℝ} (p : 1 ≤ X) :\n  IntervalIntegrable (BinaryRH.den f) MeasureTheory.volume 1 X",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1246,
+    "audit_output": "'BinaryRH.finiteEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BinaryRH.perturbation": {
+    "origin": "Companion 9",
+    "description": "../LMRH02/Energy.lean",
+    "group": "LMRH02",
+    "objects": [
+      "Arithmetic",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "BinaryRH.perturbation {Y : ℕ} (p : 1 < Y) {f g : BinaryRH.AF} (hf : BinaryRH.plus Y * f = 1)\n  (hg : BinaryRH.minus Y * g = 1) :\n  ↑Y / 2 * (BinaryRH.E f (↑Y ^ 2) + BinaryRH.E g (↑Y ^ 2) - 2 * BinaryRH.E BinaryRH.base (↑Y ^ 2)) =\n    ∫ (v : ℝ) in 1..↑Y, BinaryRH.signal v",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1249,
+    "audit_output": "'BinaryRH.perturbation' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BinaryRH.moments": {
+    "origin": "Companion 3–4",
+    "description": "../LMRH02/Registers.lean",
+    "group": "LMRH02",
+    "objects": [
+      "Arithmetic",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "BinaryRH.moments (runs : List ℕ) : 2 * BinaryRH.W runs = BinaryRH.Sp runs 2 + BinaryRH.Sp runs 1",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1254,
+    "audit_output": "'BinaryRH.moments' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BinaryRH.persistence": {
+    "origin": "Companion 3–4",
+    "description": "../LMRH02/Registers.lean",
+    "group": "LMRH02",
+    "objects": [
+      "Arithmetic",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "BinaryRH.persistence (runs : List ℕ) (n : ℕ) (h : 128 * BinaryRH.W runs ≤ n) : 64 * BinaryRH.Sp runs 2 ≤ n",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1256,
+    "audit_output": "'BinaryRH.persistence' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BinaryRH.cap": {
+    "origin": "Companion 5",
+    "description": "../LMRH02/Registers.lean",
+    "group": "LMRH02",
+    "objects": [
+      "Arithmetic",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "BinaryRH.cap (x : ℕ → ℕ) (N B L : ℕ) (h : ∀ i < N, x i ≤ L) :\n  min B L * ∑ i ∈ Finset.range N, x i ≤ L * ∑ i ∈ Finset.range N, min (x i) B",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1258,
+    "audit_output": "'BinaryRH.cap' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BinaryRH.crossover": {
+    "origin": "Companion 10",
+    "description": "../LMRH02/Registers.lean",
+    "group": "LMRH02",
+    "objects": [
+      "Arithmetic",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "BinaryRH.crossover (v q : ℝ) (p : 0 ≤ v) (a : |q| < 1) :\n  (v * (v + q) / (1 + 2 * q * v + v ^ 2) = 1 / 2 ↔ v = 1) ∧ (v * (v + q) / (1 + 2 * q * v + v ^ 2) < 1 / 2 ↔ v < 1)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1261,
+    "audit_output": "'BinaryRH.crossover' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BinaryRH.terminal": {
+    "origin": "Companion 10",
+    "description": "../LMRH02/Registers.lean",
+    "group": "LMRH02",
+    "objects": [
+      "Arithmetic",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "BinaryRH.terminal (r e w c : ℝ) (hr : 0 ≤ r) (he : 0 < e) (hw : 0 < w) (angle : c ^ 2 < e * w ^ 2) :\n  (r * (c + r * w ^ 2) / (e + 2 * r * c + r ^ 2 * w ^ 2) = 1 / 2 ↔ r = √e / w) ∧\n    (r * (c + r * w ^ 2) / (e + 2 * r * c + r ^ 2 * w ^ 2) < 1 / 2 ↔ r < √e / w)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1264,
+    "audit_output": "'BinaryRH.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Radial.symmetry": {
+    "origin": "Companion 15",
+    "description": "../LMRH03/Radial.lean",
+    "group": "LMRH03",
+    "objects": [
+      "Arithmetic",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Radial.symmetry {s : ℂ} (z : Radial.Z s) : Radial.Z (1 - s)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1268,
+    "audit_output": "'Radial.symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Radial.right": {
+    "origin": "Companion 15",
+    "description": "../LMRH03/Radial.lean",
+    "group": "LMRH03",
+    "objects": [
+      "Arithmetic",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Radial.right : RiemannHypothesis ↔ ∀ (s : ℂ), Radial.Z s → Radial.d s ≤ 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1270,
+    "audit_output": "'Radial.right' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Radial.normalized": {
+    "origin": "Companion 15",
+    "description": "../LMRH03/Radial.lean",
+    "group": "LMRH03",
+    "objects": [
+      "Arithmetic",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Radial.normalized {A : ℝ} (p : 0 < A) (s : ℂ) : Radial.score A s = A * (1 - ‖1 - (s - 1 / 2) / ↑A‖)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1272,
+    "audit_output": "'Radial.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Radial.upper": {
+    "origin": "Companion 15",
+    "description": "../LMRH03/Radial.lean",
+    "group": "LMRH03",
+    "objects": [
+      "Arithmetic",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Radial.upper (A : ℝ) (s : ℂ) : Radial.score A s ≤ Radial.d s",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1274,
+    "audit_output": "'Radial.upper' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Radial.window": {
+    "origin": "Companion 15",
+    "description": "../LMRH03/Radial.lean",
+    "group": "LMRH03",
+    "objects": [
+      "Arithmetic",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Radial.window (A u : ℝ) (s : ℂ) (p : u < A) :\n  u < Radial.score A s ↔ Radial.d s ^ 2 + s.im ^ 2 - u ^ 2 < 2 * A * (Radial.d s - u)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1276,
+    "audit_output": "'Radial.window' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Radial.first": {
+    "origin": "Companion 15",
+    "description": "../LMRH03/Radial.lean",
+    "group": "LMRH03",
+    "objects": [
+      "Arithmetic",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Radial.first (s : ℂ) (A : ℝ) (p : 0 < A) :\n  0 < Radial.score A s ↔ 0 < Radial.d s ∧ (Radial.d s ^ 2 + s.im ^ 2) / (2 * Radial.d s) < A",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1279,
+    "audit_output": "'Radial.first' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Radial.bounded": {
+    "origin": "Companion 15",
+    "description": "../LMRH03/Radial.lean",
+    "group": "LMRH03",
+    "objects": [
+      "Arithmetic",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Radial.bounded {f : ℂ → ℝ} (h : ∀ (s : ℂ), f s ≤ Radial.d s) : BddAbove (Radial.pool f)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1282,
+    "audit_output": "'Radial.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Radial.nonneg": {
+    "origin": "Companion 15",
+    "description": "../LMRH03/Radial.lean",
+    "group": "LMRH03",
+    "objects": [
+      "Arithmetic",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Radial.nonneg (A : ℝ) : 0 ≤ Radial.D A",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1284,
+    "audit_output": "'Radial.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Radial.sample": {
+    "origin": "Companion 15",
+    "description": "../LMRH03/Radial.lean",
+    "group": "LMRH03",
+    "objects": [
+      "Arithmetic",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Radial.sample (A : ℝ) {s : ℂ} (z : Radial.Z s) : Radial.score A s ≤ Radial.D A",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1286,
+    "audit_output": "'Radial.sample' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Radial.cap": {
+    "origin": "Companion 15",
+    "description": "../LMRH03/Radial.lean",
+    "group": "LMRH03",
+    "objects": [
+      "Arithmetic",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Radial.cap (A : ℝ) : Radial.D A ≤ Radial.excess",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1288,
+    "audit_output": "'Radial.cap' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Radial.limit": {
+    "origin": "Companion 15",
+    "description": "../LMRH03/Radial.lean",
+    "group": "LMRH03",
+    "objects": [
+      "Arithmetic",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Radial.limit : Filter.Tendsto Radial.D Filter.atTop (nhds Radial.excess)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1290,
+    "audit_output": "'Radial.limit' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Radial.iff_excess": {
+    "origin": "Companion 15",
+    "description": "../LMRH03/Radial.lean",
+    "group": "LMRH03",
+    "objects": [
+      "Arithmetic",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Radial.iff_excess : RiemannHypothesis ↔ Radial.excess = 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1292,
+    "audit_output": "'Radial.iff_excess' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Radial.iff_limit": {
+    "origin": "Companion 15",
+    "description": "../LMRH03/Radial.lean",
+    "group": "LMRH03",
+    "objects": [
+      "Arithmetic",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Radial.iff_limit : RiemannHypothesis ↔ Filter.Tendsto Radial.D Filter.atTop (nhds 0)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1294,
+    "audit_output": "'Radial.iff_limit' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Radial.visible": {
+    "origin": "Companion 15",
+    "description": "../LMRH03/Windows.lean",
+    "group": "LMRH03",
+    "objects": [
+      "Arithmetic",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Radial.visible {A : ℝ} (p : 0 < A) {s : ℂ} (z : Radial.Z s) (h : 0 < Radial.score A s) : s.im ^ 2 < A",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1296,
+    "audit_output": "'Radial.visible' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Radial.localized": {
+    "origin": "Companion 15",
+    "description": "../LMRH03/Windows.lean",
+    "group": "LMRH03",
+    "objects": [
+      "Arithmetic",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Radial.localized {A : ℝ} (p : 0 < A) : Radial.D A = sSup (insert 0 (Radial.score A '' {s | Radial.Z s ∧ s.im ^ 2 < A}))",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1298,
+    "audit_output": "'Radial.localized' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Radial.zero_all": {
+    "origin": "Companion 15",
+    "description": "../LMRH03/Windows.lean",
+    "group": "LMRH03",
+    "objects": [
+      "Arithmetic",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Radial.zero_all (rh : RiemannHypothesis) (A : ℝ) : Radial.D A = 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1300,
+    "audit_output": "'Radial.zero_all' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Radial.sparse": {
+    "origin": "Companion 15",
+    "description": "../LMRH03/Windows.lean",
+    "group": "LMRH03",
+    "objects": [
+      "Arithmetic",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Radial.sparse {A ε : ℕ → ℝ} (ha : Filter.Tendsto A Filter.atTop Filter.atTop)\n  (he : Filter.Tendsto ε Filter.atTop (nhds 0)) (hp : ∀ᶠ (n : ℕ) in Filter.atTop, 0 ≤ ε n) :\n  RiemannHypothesis ↔ ∃ᶠ (n : ℕ) in Filter.atTop, Radial.D (A n) ≤ ε n",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1302,
+    "audit_output": "'Radial.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Radial.disks": {
+    "origin": "Companion 15",
+    "description": "../LMRH03/Windows.lean",
+    "group": "LMRH03",
+    "objects": [
+      "Arithmetic",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Radial.disks {A : ℕ → ℝ} (ha : Filter.Tendsto A Filter.atTop Filter.atTop) (p : ∀ (n : ℕ), 0 < A n) :\n  RiemannHypothesis ↔ ∃ᶠ (n : ℕ) in Filter.atTop, ∀ (s : ℂ), Radial.Z s → s.im ^ 2 < A n → A n ≤ ‖↑(A n) - (s - 1 / 2)‖",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1306,
+    "audit_output": "'Radial.disks' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Radial.growth": {
+    "origin": "Companion 15",
+    "description": "../LMRH04/Bridges.lean",
+    "group": "LMRH04",
+    "objects": [
+      "Arithmetic",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Radial.growth : Filter.Tendsto Radial.A Filter.atTop Filter.atTop",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1309,
+    "audit_output": "'Radial.growth' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Radial.resolution": {
+    "origin": "Companion 15",
+    "description": "../LMRH04/Bridges.lean",
+    "group": "LMRH04",
+    "objects": [
+      "Arithmetic",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Radial.resolution (n : ℕ) : Radial.allowance n = 1 / 2 / (↑n + 1) + 2 / 16 ^ n",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1311,
+    "audit_output": "'Radial.resolution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Radial.vanishes": {
+    "origin": "Companion 15",
+    "description": "../LMRH04/Bridges.lean",
+    "group": "LMRH04",
+    "objects": [
+      "Arithmetic",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Radial.vanishes : Filter.Tendsto Radial.allowance Filter.atTop (nhds 0)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1313,
+    "audit_output": "'Radial.vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Radial.dyadic": {
+    "origin": "Companion 15",
+    "description": "../LMRH04/Bridges.lean",
+    "group": "LMRH04",
+    "objects": [
+      "Arithmetic",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Radial.dyadic : RiemannHypothesis ↔ ∃ᶠ (n : ℕ) in Filter.atTop, Radial.D (Radial.A n) ≤ Radial.allowance n",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1315,
+    "audit_output": "'Radial.dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Radial.transfer": {
+    "origin": "Companion 15",
+    "description": "../LMRH04/Bridges.lean",
+    "group": "LMRH04",
+    "objects": [
+      "Arithmetic",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Radial.transfer (pass : ℕ → Prop) (h : Radial.guarantee pass) : RiemannHypothesis ↔ ∃ᶠ (n : ℕ) in Filter.atTop, pass n",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1317,
+    "audit_output": "'Radial.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Radial.detection": {
+    "origin": "Companion 15",
+    "description": "../LMRH04/Bridges.lean",
+    "group": "LMRH04",
+    "objects": [
+      "Arithmetic",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Radial.detection (pass : ℕ → Prop) (h : Radial.guarantee pass) :\n  ¬RiemannHypothesis ↔ ∀ᶠ (n : ℕ) in Filter.atTop, ¬pass n",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1319,
+    "audit_output": "'Radial.detection' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Radial.pass_only": {
+    "origin": "Companion 15",
+    "description": "../LMRH04/Bridges.lean",
+    "group": "LMRH04",
+    "objects": [
+      "Arithmetic",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Radial.pass_only (pass : ℕ → Prop)\n  (upperBound : ∀ᶠ (n : ℕ) in Filter.atTop, pass n → Radial.D (Radial.A n) ≤ Radial.allowance n)\n  (hits : ∃ᶠ (n : ℕ) in Filter.atTop, pass n) : RiemannHypothesis",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1322,
+    "audit_output": "'Radial.pass_only' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Radial.shared": {
+    "origin": "Companion 11,13,15",
+    "description": "../LMRH04/Bridges.lean",
+    "group": "LMRH04",
+    "objects": [
+      "Arithmetic",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Radial.shared {r : ℕ → ℝ} (limit_r : Filter.Tendsto r Filter.atTop (nhds Radial.excess)) :\n  RiemannHypothesis ↔ Filter.Tendsto r Filter.atTop (nhds 0)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1326,
+    "audit_output": "'Radial.shared' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Radial.run_route": {
+    "origin": "Companion 3–4,15",
+    "description": "../LMRH04/Bridges.lean",
+    "group": "LMRH04",
+    "objects": [
+      "Arithmetic",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Radial.run_route (runs : ℕ → List ℕ)\n  (lower : 0 < Radial.excess → ∀ᶠ (n : ℕ) in Filter.atTop, n < 64 * BinaryRH.Sp (runs n) 2)\n  (hits : ∃ᶠ (n : ℕ) in Filter.atTop, 128 * BinaryRH.W (runs n) ≤ n) : RiemannHypothesis",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1329,
+    "audit_output": "'Radial.run_route' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  }
+}

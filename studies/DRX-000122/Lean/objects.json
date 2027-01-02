@@ -1,0 +1,4280 @@
+{
+  "RingRecovery.descent": {
+    "origin": "122/ONE-017 122/ONE-021",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/MarkedRing.lean#L5",
+    "group": "LM11A-MarkedRing",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Calibration"
+    ],
+    "module": "Objects.MarkedRing",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/ONE/Unique.lean#L5",
+    "replayed": [
+      "../LM11A/Replay/ONE_Ring.lean#L5",
+      "../LM11A/Replay/ONE_Unique.lean#L5"
+    ],
+    "signature": "RingRecovery.descent (S D L : ℤ) (hS : 2 * L < S) (f : ℕ → ℤ) (hf : ∀ (n : ℕ), -L ≤ f n ∧ f n ≤ L)\n  (hp : ∀ (n : ℕ), S ∣ f n - ↑n * D) (j : ℕ) (hj : S ∣ 2 ^ j * D) : S ∣ D",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1730,
+    "audit_output": "'RingRecovery.descent' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "RingRecovery.mirror": {
+    "origin": "122/ONE-017 122/ONE-021",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/MarkedRing.lean#L25",
+    "group": "LM11A-MarkedRing",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Calibration"
+    ],
+    "module": "Objects.MarkedRing",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/ONE/Unique.lean#L25",
+    "replayed": [
+      "../LM11A/Replay/ONE_Ring.lean#L25",
+      "../LM11A/Replay/ONE_Unique.lean#L25"
+    ],
+    "signature": "RingRecovery.mirror (L S M : ℤ) (pos : 0 ≤ L) (hm : 4 * L < M) (hs : 2 * L < S) (pow : ∃ j, S = 2 ^ j) (h : ℤ → ℤ)\n  (bound : ∀ (i : ℤ), -L ≤ h i ∧ h i ≤ L)\n  (data : ∀ (i : ℤ), M * S ∣ h i + h (-i) - 2 * h 0 + M * (h (1 + i) + h (1 - i) - 2 * h 1)) (i : ℤ) : h i = h 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1733,
+    "audit_output": "'RingRecovery.mirror' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "RingRecovery.expand": {
+    "origin": "122/ONE-017 122/ONE-021",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/MarkedRing.lean#L94",
+    "group": "LM11A-MarkedRing",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Calibration"
+    ],
+    "module": "Objects.MarkedRing",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/ONE/Unique.lean#L94",
+    "replayed": [
+      "../LM11A/Replay/ONE_Binary.lean#L159",
+      "../LM11A/Replay/ONE_Pulse.lean#L8",
+      "../LM11A/Replay/ONE_Unique.lean#L94"
+    ],
+    "signature": "RingRecovery.expand {G : Type} [AddCommGroup G] [Fintype G] [DecidableEq G] (a : G) (M K : ℤ) (x : G → ℤ) (d : G) :\n  RingRecovery.corr (RingRecovery.mark a M K x) d =\n    K ^ 2 * RingRecovery.corr x d + RingRecovery.corr (RingRecovery.pilot a M) d +\n      K * (x d + x (-d) + M * (x (a + d) + x (a - d)))",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1737,
+    "audit_output": "'RingRecovery.expand' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "RingRecovery.unique": {
+    "origin": "122/ONE-017 122/ONE-021",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/MarkedRing.lean#L113",
+    "group": "LM11A-MarkedRing",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Calibration"
+    ],
+    "module": "Objects.MarkedRing",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/ONE/Unique.lean#L113",
+    "replayed": [
+      "../LM11A/Replay/ONE_Unique.lean#L113"
+    ],
+    "signature": "RingRecovery.unique {G : Type} [AddCommGroup G] [Fintype G] [DecidableEq G] (a : G) (cyc : ∀ (i : G), ∃ n, n • a = i)\n  (L S M : ℤ) (pos : 0 ≤ L) (hm : 4 * L < M) (hs : 2 * L < S) (pow : ∃ j, S = 2 ^ j) (x y : G → ℤ)\n  (bx : ∀ (i : G), 0 ≤ x i ∧ x i ≤ L) (byy : ∀ (i : G), 0 ≤ y i ∧ y i ≤ L)\n  (obs :\n    ∀ (i : G),\n      (M * S) ^ 2 ∣\n        RingRecovery.delta (RingRecovery.mark a M (M * S) x) i - RingRecovery.delta (RingRecovery.mark a M (M * S) y) i)\n  (i : G) : x i - y i = x 0 - y 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1742,
+    "audit_output": "'RingRecovery.unique' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Pilot8.finiteCheck": {
+    "origin": "122/ONE-010 122/ONE-033",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/BinaryPilot.lean#L21",
+    "group": "LM11A-BinaryPilot",
+    "objects": [
+      "Calibration",
+      "Observation",
+      "Reconstruction"
+    ],
+    "module": "Objects.BinaryPilot",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/ONE/Binary.lean#L21",
+    "replayed": [
+      "../LM11A/Replay/ONE_Pilot.lean#L21",
+      "../LM11A/Replay/ONE_Binary.lean#L21",
+      "../LM11A/Replay/ONE_State.lean#L21"
+    ],
+    "signature": "Pilot8.finiteCheck (a b i j l m : Fin 3) :\n  Pilot8.valid (Pilot8.num a) (Pilot8.num b) (Pilot8.num i) (Pilot8.num j) →\n    8 ∣ Pilot8.num i + Pilot8.num m + 3 * (Pilot8.num j + Pilot8.num l) - 2 * (Pilot8.num a + 3 * Pilot8.num b) →\n      Pilot8.valid (Pilot8.num a) (Pilot8.num b) (Pilot8.num l) (Pilot8.num m) ∧\n        (Pilot8.num a ≠ Pilot8.num b →\n          Pilot8.phi (Pilot8.num a) (Pilot8.num b) (Pilot8.num l) -\n              Pilot8.phi (Pilot8.num a) (Pilot8.num b) (Pilot8.num i) =\n            2 * Pilot8.num i)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1751,
+    "audit_output": "'Pilot8.finiteCheck' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Pilot8.repr": {
+    "origin": "122/ONE-010 122/ONE-033",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/BinaryPilot.lean#L29",
+    "group": "LM11A-BinaryPilot",
+    "objects": [
+      "Calibration",
+      "Observation",
+      "Reconstruction"
+    ],
+    "module": "Objects.BinaryPilot",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/ONE/Binary.lean#L29",
+    "replayed": [
+      "../LM11A/Replay/ONE_Pilot.lean#L29",
+      "../LM11A/Replay/ONE_Binary.lean#L29",
+      "../LM11A/Replay/ONE_State.lean#L29"
+    ],
+    "signature": "Pilot8.repr {i : ℤ} (h : Pilot8.small i) : ∃ a, i = Pilot8.num a",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1760,
+    "audit_output": "'Pilot8.repr' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Pilot8.keep": {
+    "origin": "122/ONE-010 122/ONE-033",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/BinaryPilot.lean#L33",
+    "group": "LM11A-BinaryPilot",
+    "objects": [
+      "Calibration",
+      "Observation",
+      "Reconstruction"
+    ],
+    "module": "Objects.BinaryPilot",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/ONE/Binary.lean#L33",
+    "replayed": [
+      "../LM11A/Replay/ONE_Pilot.lean#L33",
+      "../LM11A/Replay/ONE_Binary.lean#L33",
+      "../LM11A/Replay/ONE_State.lean#L33"
+    ],
+    "signature": "Pilot8.keep {c d u v w z : ℤ} (hc : Pilot8.small c) (hd : Pilot8.small d) (hu : Pilot8.small u) (hv : Pilot8.small v)\n  (h : Pilot8.valid c d u v) (hs : Pilot8.step c d u v w z) :\n  Pilot8.valid c d w z ∧ (c ≠ d → Pilot8.phi c d w - Pilot8.phi c d u = 2 * u)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1762,
+    "audit_output": "'Pilot8.keep' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Pilot8.high": {
+    "origin": "122/ONE-010 122/ONE-033",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/BinaryPilot.lean#L52",
+    "group": "LM11A-BinaryPilot",
+    "objects": [
+      "Calibration",
+      "Observation",
+      "Reconstruction"
+    ],
+    "module": "Objects.BinaryPilot",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/ONE/Binary.lean#L52",
+    "replayed": [
+      "../LM11A/Replay/ONE_Pilot.lean#L52",
+      "../LM11A/Replay/ONE_Binary.lean#L52"
+    ],
+    "signature": "Pilot8.high {G : Type} [AddCommGroup G] [Fintype G] (a : G) (cyc : ∀ (i : G), ∃ n, n • a = i) (h : G → ℤ)\n  (hb : ∀ (i : G), Pilot8.small (h i))\n  (data : ∀ (i : G), 8 ∣ h i + h (-i) + 3 * (h (a + i) + h (a - i)) - 2 * (h 0 + 3 * h a)) :\n  (h 0 = h a → ∀ (i : G), h i = 0 ↔ h 0 = 0) ∧ (h 0 ≠ h a → Pilot8.tot h = 0)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1766,
+    "audit_output": "'Pilot8.high' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Pilot8.flat": {
+    "origin": "122/ONE-010 122/ONE-033",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/BinaryPilot.lean#L91",
+    "group": "LM11A-BinaryPilot",
+    "objects": [
+      "Calibration",
+      "Observation",
+      "Reconstruction"
+    ],
+    "module": "Objects.BinaryPilot",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/ONE/Binary.lean#L91",
+    "replayed": [
+      "../LM11A/Replay/ONE_Pilot.lean#L91",
+      "../LM11A/Replay/ONE_Binary.lean#L91"
+    ],
+    "signature": "Pilot8.flat {G : Type} [Fintype G] (f : G → ℤ) (h : ∀ (i : G), 0 ≤ f i) (s : Pilot8.tot f = 0) (i : G) : f i = 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1771,
+    "audit_output": "'Pilot8.flat' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Pilot8.binary": {
+    "origin": "122/ONE-010 122/ONE-033",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/BinaryPilot.lean#L94",
+    "group": "LM11A-BinaryPilot",
+    "objects": [
+      "Calibration",
+      "Observation",
+      "Reconstruction"
+    ],
+    "module": "Objects.BinaryPilot",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/ONE/Binary.lean#L94",
+    "replayed": [
+      "../LM11A/Replay/ONE_Pilot.lean#L94",
+      "../LM11A/Replay/ONE_Binary.lean#L94"
+    ],
+    "signature": "Pilot8.binary {G : Type} [AddCommGroup G] [Fintype G] (a : G) (cyc : ∀ (i : G), ∃ n, n • a = i) (x y : G → ℤ)\n  (bx : ∀ (i : G), 0 ≤ x i ∧ x i ≤ 1) (byy : ∀ (i : G), 0 ≤ y i ∧ y i ≤ 1) (h : G → ℤ) (eh : ∀ (i : G), h i = x i - y i)\n  (data : ∀ (i : G), 8 ∣ h i + h (-i) + 3 * (h (a + i) + h (a - i)) - 2 * (h 0 + 3 * h a))\n  (obs : Pilot8.score a x = Pilot8.score a y) (i : G) : h i = h 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1773,
+    "audit_output": "'Pilot8.binary' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Pilot8.totals": {
+    "origin": "122/ONE-010 122/ONE-033",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/BinaryPilot.lean#L162",
+    "group": "LM11A-BinaryPilot",
+    "objects": [
+      "Calibration",
+      "Observation",
+      "Reconstruction"
+    ],
+    "module": "Objects.BinaryPilot",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/ONE/Binary.lean#L184",
+    "replayed": [
+      "../LM11A/Replay/ONE_Binary.lean#L184"
+    ],
+    "signature": "Pilot8.totals {G : Type} [AddCommGroup G] [Fintype G] (x : G → ℤ) :\n  ∑ i, Pilot8.centered x i = Pilot8.tot x ^ 2 - ↑(Fintype.card G) * RingRecovery.corr x 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1778,
+    "audit_output": "'Pilot8.totals' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Pilot8.scored": {
+    "origin": "122/ONE-010 122/ONE-033",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/BinaryPilot.lean#L176",
+    "group": "LM11A-BinaryPilot",
+    "objects": [
+      "Calibration",
+      "Observation",
+      "Reconstruction"
+    ],
+    "module": "Objects.BinaryPilot",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/ONE/Binary.lean#L198",
+    "replayed": [
+      "../LM11A/Replay/ONE_Binary.lean#L198"
+    ],
+    "signature": "Pilot8.scored {G : Type} [AddCommGroup G] [Fintype G] [DecidableEq G] (a : G) (x : G → ℤ)\n  (bx : ∀ (i : G), 0 ≤ x i ∧ x i ≤ 1) :\n  ∑ i, Pilot8.centered (RingRecovery.mark a 3 8 x) i =\n    8 * Pilot8.score a x + 16 - ↑(Fintype.card G) * RingRecovery.corr (RingRecovery.pilot a 3) 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1781,
+    "audit_output": "'Pilot8.scored' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Pilot8.measured": {
+    "origin": "122/ONE-010 122/ONE-033",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/BinaryPilot.lean#L195",
+    "group": "LM11A-BinaryPilot",
+    "objects": [
+      "Calibration",
+      "Observation",
+      "Reconstruction"
+    ],
+    "module": "Objects.BinaryPilot",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/ONE/Binary.lean#L217",
+    "replayed": [
+      "../LM11A/Replay/ONE_Binary.lean#L217"
+    ],
+    "signature": "Pilot8.measured {G : Type} [AddCommGroup G] [Fintype G] [DecidableEq G] (a : G) (cyc : ∀ (i : G), ∃ n, n • a = i)\n  (x y : G → ℤ) (bx : ∀ (i : G), 0 ≤ x i ∧ x i ≤ 1) (byy : ∀ (i : G), 0 ≤ y i ∧ y i ≤ 1)\n  (data : ∀ (i : G), Pilot8.centered (RingRecovery.mark a 3 8 x) i = Pilot8.centered (RingRecovery.mark a 3 8 y) i)\n  (i : G) : x i - y i = x 0 - y 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1786,
+    "audit_output": "'Pilot8.measured' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Frame122.propagate": {
+    "origin": "122/TWO-050",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Period.lean#L8",
+    "group": "LM11A-Period",
+    "objects": [
+      "Geometry",
+      "Reconstruction"
+    ],
+    "module": "Objects.Period",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/Propagate.lean#L8",
+    "replayed": [
+      "../LM11A/Replay/TWO_Propagate.lean#L8"
+    ],
+    "signature": "Frame122.propagate (n : ℕ) (h w : ℕ → ℝ) (eqn : ∀ (j : ℕ), ∑ i ∈ Finset.range n, h i * w (j + i) = 0)\n  (init : ∀ (i : ℕ), i + 1 < n → w i = 0) (nontrivial : ∃ i < n, h i ≠ 0) (j : ℕ) : w j = 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1791,
+    "audit_output": "'Frame122.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Frame122.periodShift": {
+    "origin": "122/TWO-050",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Period.lean#L45",
+    "group": "LM11A-Period",
+    "objects": [
+      "Geometry",
+      "Reconstruction"
+    ],
+    "module": "Objects.Period",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/Propagate.lean#L45",
+    "replayed": [
+      "../LM11A/Replay/TWO_Propagate.lean#L45"
+    ],
+    "signature": "Frame122.periodShift (n p : ℕ) (h w : ℕ → ℝ) (c : ℝ) (eqn : ∀ (j : ℕ), ∑ i ∈ Finset.range n, h i * w (j + i) = c)\n  (init : ∀ (i : ℕ), i + 1 < n → w (i + p) = w i) (nontrivial : ∃ i < n, h i ≠ 0) (j : ℕ) : w (j + p) = w j",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1794,
+    "audit_output": "'Frame122.periodShift' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Frame122.comb": {
+    "origin": "122/TWO-050",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Period.lean#L65",
+    "group": "LM11A-Period",
+    "objects": [
+      "Geometry",
+      "Reconstruction"
+    ],
+    "module": "Objects.Period",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/Propagate.lean#L65",
+    "replayed": [
+      "../LM11A/Replay/TWO_Propagate.lean#L65"
+    ],
+    "signature": "Frame122.comb (n p m : ℕ) (h w : ℕ → ℝ) (c : ℝ) (eqn : ∀ (j : ℕ), ∑ i ∈ Finset.range n, h i * w (j + i) = c)\n  (init : ∀ (i : ℕ), i + 1 < n → w (i + p) = w i) (ringPeriod : ∀ (i : ℕ), w (i + m * p + 1) = w i)\n  (edge : ∃ i, w (i + 1) ≠ w i) (i : ℕ) : i < n → h i = 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1797,
+    "audit_output": "'Frame122.comb' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Frame122.zeroPair": {
+    "origin": "122/TWO-034 122/TWO-035 122/TWO-050",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Radix.lean#L6",
+    "group": "LM11A-Radix",
+    "objects": [
+      "Reconstruction",
+      "Arithmetic",
+      "Calibration"
+    ],
+    "module": "Objects.Radix",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/RadixFull.lean#L6",
+    "replayed": [
+      "../LM11A/Replay/TWO_Radix.lean#L6",
+      "../LM11A/Replay/TWO_RadixFull.lean#L6"
+    ],
+    "signature": "Frame122.zeroPair {B m x y : ℤ} (b : 1 < B) (mx : B * B ≤ m) (hx : Frame122.Bound B x) (hy : Frame122.Bound B y)\n  (d : m ∣ x + B * y) : x = 0 ∧ y = 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1801,
+    "audit_output": "'Frame122.zeroPair' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Frame122.carryPair": {
+    "origin": "122/TWO-034 122/TWO-035 122/TWO-050",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Radix.lean#L20",
+    "group": "LM11A-Radix",
+    "objects": [
+      "Reconstruction",
+      "Arithmetic",
+      "Calibration"
+    ],
+    "module": "Objects.Radix",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/RadixFull.lean#L20",
+    "replayed": [
+      "../LM11A/Replay/TWO_Radix.lean#L20",
+      "../LM11A/Replay/TWO_RadixFull.lean#L20"
+    ],
+    "signature": "Frame122.carryPair {B x y : ℤ} (b : 1 < B) (hx : Frame122.Bound B x) (hy : Frame122.Bound B y)\n  (d : B * B - 1 ∣ x + B * y) : x = y ∧ B - 1 ∣ x",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1804,
+    "audit_output": "'Frame122.carryPair' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Frame122.decode": {
+    "origin": "122/TWO-034 122/TWO-035 122/TWO-050",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Radix.lean#L48",
+    "group": "LM11A-Radix",
+    "objects": [
+      "Reconstruction",
+      "Arithmetic",
+      "Calibration"
+    ],
+    "module": "Objects.Radix",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/RadixFull.lean#L48",
+    "replayed": [
+      "../LM11A/Replay/TWO_Radix.lean#L48",
+      "../LM11A/Replay/TWO_RadixFull.lean#L48"
+    ],
+    "signature": "Frame122.decode {B m : ℤ} (b : 1 < B) (mx : B * B ≤ m) (x y : ℕ → ℤ) (hx : ∀ (i : ℕ), Frame122.Bound B (x i))\n  (hy : ∀ (i : ℕ), Frame122.Bound B (y i)) (init : x 0 = 0 ∧ y 0 = 0) (d : Frame122.Sweep B m x y) (i : ℕ) :\n  x i = 0 ∧ y i = 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1807,
+    "audit_output": "'Frame122.decode' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Frame122.twoSweep": {
+    "origin": "122/TWO-034 122/TWO-035 122/TWO-050",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Radix.lean#L59",
+    "group": "LM11A-Radix",
+    "objects": [
+      "Reconstruction",
+      "Arithmetic",
+      "Calibration"
+    ],
+    "module": "Objects.Radix",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/RadixFull.lean#L59",
+    "replayed": [
+      "../LM11A/Replay/TWO_Radix.lean#L59",
+      "../LM11A/Replay/TWO_RadixFull.lean#L59"
+    ],
+    "signature": "Frame122.twoSweep {B : ℤ} (b : 2 < B) (x y : ℕ → ℤ) (hx : ∀ (i : ℕ), Frame122.Bound B (x i))\n  (hy : ∀ (i : ℕ), Frame122.Bound B (y i)) (init : x 0 = 0 ∧ y 0 = 0) (d : Frame122.Sweep B (B * B - 1) x y)\n  (lift : (∀ (i : ℕ), B - 1 ∣ x i ∧ B - 1 ∣ y i) → Frame122.Sweep B ((B - 1) * (B * B - 1)) x y) (i : ℕ) :\n  x i = 0 ∧ y i = 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1811,
+    "audit_output": "'Frame122.twoSweep' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Frame122.congruence": {
+    "origin": "122/TWO-034 122/TWO-035 122/TWO-050",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Radix.lean#L89",
+    "group": "LM11A-Radix",
+    "objects": [
+      "Reconstruction",
+      "Arithmetic",
+      "Calibration"
+    ],
+    "module": "Objects.Radix",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/RadixFull.lean#L89",
+    "replayed": [
+      "../LM11A/Replay/TWO_RadixFull.lean#L89"
+    ],
+    "signature": "Frame122.congruence (q : ℕ) (x y : ℤ → ℤ) (m d : ℤ) (h : ∀ (i : ℤ), m ∣ x i - y i) :\n  m ∣ Frame122.variogram q x d - Frame122.variogram q y d",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1816,
+    "audit_output": "'Frame122.congruence' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Frame122.calibrated": {
+    "origin": "122/TWO-034 122/TWO-035 122/TWO-050",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Radix.lean#L103",
+    "group": "LM11A-Radix",
+    "objects": [
+      "Reconstruction",
+      "Arithmetic",
+      "Calibration"
+    ],
+    "module": "Objects.Radix",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/RadixFull.lean#L103",
+    "replayed": [
+      "../LM11A/Replay/TWO_RadixFull.lean#L103"
+    ],
+    "signature": "Frame122.calibrated (q : ℕ) (B : ℤ) (hb : 2 < B) (x y : ℤ → ℤ) (h : ∀ (i : ℤ), Frame122.Bound B (x i - y i))\n  (hz : x 0 = y 0) (ho : x 1 = y 1)\n  (obs :\n    ∀ (d : ℤ),\n      1 ≤ d →\n        x (-d) - y (-d) + B * (x (1 + d) - y (1 + d)) + (x d - y d + B * (x (1 - d) - y (1 - d))) =\n          (B * B - 1) * (Frame122.variogram q x d - Frame122.variogram q y d)) :\n  x = y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1819,
+    "audit_output": "'Frame122.calibrated' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "SignedSensor.decode_correct": {
+    "origin": "122/THREE-017 122/THREE-018",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Wiring.lean#L16",
+    "group": "LM11A-Wiring",
+    "objects": [
+      "Calibration",
+      "Erasures",
+      "Information"
+    ],
+    "module": "Objects.Wiring",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/THREE/Wiring.lean#L16",
+    "replayed": [
+      "../LM11A/Replay/THREE_Core.lean#L16",
+      "../LM11A/Replay/THREE_WiringInit.lean#L16",
+      "../LM11A/Replay/THREE_Wiring.lean#L16"
+    ],
+    "signature": "SignedSensor.decode_correct {n : ℕ} (a : Fin n) (s : SignedSensor.Wiring n) (diag : ∀ (i : Fin n), s i i = false) :\n  SignedSensor.decode a (SignedSensor.pair s) (SignedSensor.tri s a) = SignedSensor.normalized s a",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1828,
+    "audit_output": "'SignedSensor.decode_correct' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "SignedSensor.code_injective": {
+    "origin": "122/THREE-017 122/THREE-018",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Wiring.lean#L40",
+    "group": "LM11A-Wiring",
+    "objects": [
+      "Calibration",
+      "Erasures",
+      "Information"
+    ],
+    "module": "Objects.Wiring",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/THREE/Wiring.lean#L40",
+    "replayed": [
+      "../LM11A/Replay/THREE_Core.lean#L40",
+      "../LM11A/Replay/THREE_Wiring.lean#L40"
+    ],
+    "signature": "SignedSensor.code_injective (xs ys : List Bool) (hlen : xs.length = ys.length)\n  (h : SignedSensor.code xs = SignedSensor.code ys) : xs = ys",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1831,
+    "audit_output": "'SignedSensor.code_injective' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "SignedSensor.shifted_mask_unique": {
+    "origin": "122/THREE-017 122/THREE-018",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Wiring.lean#L54",
+    "group": "LM11A-Wiring",
+    "objects": [
+      "Calibration",
+      "Erasures",
+      "Information"
+    ],
+    "module": "Objects.Wiring",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/THREE/Wiring.lean#L54",
+    "replayed": [
+      "../LM11A/Replay/THREE_Core.lean#L54",
+      "../LM11A/Replay/THREE_Wiring.lean#L54"
+    ],
+    "signature": "SignedSensor.shifted_mask_unique (xs ys : List Bool) (m : ℕ) (hlen : xs.length = ys.length)\n  (h : 2 * m + 12 * SignedSensor.code xs = 2 * m + 12 * SignedSensor.code ys) : xs = ys",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1834,
+    "audit_output": "'SignedSensor.shifted_mask_unique' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BinarySensor.assoc": {
+    "origin": "122/THREE-028",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Trace.lean#L16",
+    "group": "LM11A-Trace",
+    "objects": [
+      "Geometry",
+      "Observation"
+    ],
+    "module": "Objects.Trace",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/THREE/Trace.lean#L16",
+    "replayed": [
+      "../LM11A/Replay/THREE_Trace.lean#L16"
+    ],
+    "signature": "BinarySensor.assoc (x y z : BinarySensor.Mat) :\n  BinarySensor.mul (BinarySensor.mul x y) z = BinarySensor.mul x (BinarySensor.mul y z)",
+    "axioms": [
+      "propext"
+    ],
+    "line": 1837,
+    "audit_output": "'BinarySensor.assoc' depends on axioms: [propext]"
+  },
+  "BinarySensor.cyc": {
+    "origin": "122/THREE-028",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Trace.lean#L19",
+    "group": "LM11A-Trace",
+    "objects": [
+      "Geometry",
+      "Observation"
+    ],
+    "module": "Objects.Trace",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/THREE/Trace.lean#L19",
+    "replayed": [
+      "../LM11A/Replay/THREE_Trace.lean#L19"
+    ],
+    "signature": "BinarySensor.cyc (x y : BinarySensor.Mat) :\n  BinarySensor.tr (BinarySensor.mul x y) = BinarySensor.tr (BinarySensor.mul y x)",
+    "axioms": [
+      "propext"
+    ],
+    "line": 1840,
+    "audit_output": "'BinarySensor.cyc' depends on axioms: [propext]"
+  },
+  "BinarySensor.rightOne": {
+    "origin": "122/THREE-028",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Trace.lean#L22",
+    "group": "LM11A-Trace",
+    "objects": [
+      "Geometry",
+      "Observation"
+    ],
+    "module": "Objects.Trace",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/THREE/Trace.lean#L22",
+    "replayed": [
+      "../LM11A/Replay/THREE_Trace.lean#L22"
+    ],
+    "signature": "BinarySensor.rightOne (x : BinarySensor.Mat) : BinarySensor.mul x BinarySensor.one = x",
+    "axioms": [
+      "propext"
+    ],
+    "line": 1843,
+    "audit_output": "'BinarySensor.rightOne' depends on axioms: [propext]"
+  },
+  "BinarySensor.sq": {
+    "origin": "122/THREE-028",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Trace.lean#L25",
+    "group": "LM11A-Trace",
+    "objects": [
+      "Geometry",
+      "Observation"
+    ],
+    "module": "Objects.Trace",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/THREE/Trace.lean#L25",
+    "replayed": [
+      "../LM11A/Replay/THREE_Trace.lean#L25"
+    ],
+    "signature": "BinarySensor.sq (x w : BinarySensor.Mat) :\n  BinarySensor.tr (BinarySensor.mul x (BinarySensor.mul x w)) =\n    BinarySensor.tr x * BinarySensor.tr (BinarySensor.mul x w) - BinarySensor.det x * BinarySensor.tr w",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "line": 1845,
+    "audit_output": "'BinarySensor.sq' depends on axioms: [propext, Quot.sound]"
+  },
+  "BinarySensor.sand": {
+    "origin": "122/THREE-028",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Trace.lean#L29",
+    "group": "LM11A-Trace",
+    "objects": [
+      "Geometry",
+      "Observation"
+    ],
+    "module": "Objects.Trace",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/THREE/Trace.lean#L29",
+    "replayed": [
+      "../LM11A/Replay/THREE_Trace.lean#L29"
+    ],
+    "signature": "BinarySensor.sand (x y w : BinarySensor.Mat) :\n  BinarySensor.tr (BinarySensor.mul x (BinarySensor.mul y (BinarySensor.mul x w))) =\n    BinarySensor.tr (BinarySensor.mul x y) * BinarySensor.tr (BinarySensor.mul x w) +\n      BinarySensor.det x * (BinarySensor.tr (BinarySensor.mul y w) - BinarySensor.tr y * BinarySensor.tr w)",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "line": 1849,
+    "audit_output": "'BinarySensor.sand' depends on axioms: [propext, Quot.sound]"
+  },
+  "BinarySensor.rotate": {
+    "origin": "122/THREE-028",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Trace.lean#L41",
+    "group": "LM11A-Trace",
+    "objects": [
+      "Geometry",
+      "Observation"
+    ],
+    "module": "Objects.Trace",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/THREE/Trace.lean#L41",
+    "replayed": [
+      "../LM11A/Replay/THREE_Trace.lean#L41"
+    ],
+    "signature": "BinarySensor.rotate (x u y : BinarySensor.Mat) :\n  BinarySensor.tr (BinarySensor.mul x (BinarySensor.mul u y)) =\n    BinarySensor.tr (BinarySensor.mul y (BinarySensor.mul x u))",
+    "axioms": [
+      "propext"
+    ],
+    "line": 1854,
+    "audit_output": "'BinarySensor.rotate' depends on axioms: [propext]"
+  },
+  "BinarySensor.extend": {
+    "origin": "122/THREE-028",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Trace.lean#L43",
+    "group": "LM11A-Trace",
+    "objects": [
+      "Geometry",
+      "Observation"
+    ],
+    "module": "Objects.Trace",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/THREE/Trace.lean#L43",
+    "replayed": [
+      "../LM11A/Replay/THREE_Trace.lean#L43"
+    ],
+    "signature": "BinarySensor.extend {x y u v : BinarySensor.Mat} (h : BinarySensor.Match x y u v) :\n  BinarySensor.Match x y (BinarySensor.mul x u) (BinarySensor.mul v x)",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "line": 1858,
+    "audit_output": "'BinarySensor.extend' depends on axioms: [propext, Quot.sound]"
+  },
+  "BinarySensor.exchange": {
+    "origin": "122/THREE-028",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Trace.lean#L53",
+    "group": "LM11A-Trace",
+    "objects": [
+      "Geometry",
+      "Observation"
+    ],
+    "module": "Objects.Trace",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/THREE/Trace.lean#L53",
+    "replayed": [
+      "../LM11A/Replay/THREE_Trace.lean#L53"
+    ],
+    "signature": "BinarySensor.exchange {x y u v : BinarySensor.Mat} (h : BinarySensor.Match x y u v) : BinarySensor.Match y x u v",
+    "axioms": [],
+    "line": 1861,
+    "audit_output": "'BinarySensor.exchange' does not depend on any axioms"
+  },
+  "BinarySensor.snoc": {
+    "origin": "122/THREE-028",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Trace.lean#L58",
+    "group": "LM11A-Trace",
+    "objects": [
+      "Geometry",
+      "Observation"
+    ],
+    "module": "Objects.Trace",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/THREE/Trace.lean#L58",
+    "replayed": [
+      "../LM11A/Replay/THREE_Trace.lean#L58"
+    ],
+    "signature": "BinarySensor.snoc (x y : BinarySensor.Mat) (l : List Bool) (b : Bool) :\n  BinarySensor.word x y (l ++ [b]) = BinarySensor.mul (BinarySensor.word x y l) (if b = true then x else y)",
+    "axioms": [
+      "propext"
+    ],
+    "line": 1863,
+    "audit_output": "'BinarySensor.snoc' depends on axioms: [propext]"
+  },
+  "BinarySensor.mirror": {
+    "origin": "122/THREE-028",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Trace.lean#L66",
+    "group": "LM11A-Trace",
+    "objects": [
+      "Geometry",
+      "Observation"
+    ],
+    "module": "Objects.Trace",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/THREE/Trace.lean#L66",
+    "replayed": [
+      "../LM11A/Replay/THREE_Trace.lean#L66"
+    ],
+    "signature": "BinarySensor.mirror (x y : BinarySensor.Mat) (l : List Bool) :\n  BinarySensor.Match x y (BinarySensor.word x y l) (BinarySensor.word x y l.reverse)",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "line": 1866,
+    "audit_output": "'BinarySensor.mirror' depends on axioms: [propext, Quot.sound]"
+  },
+  "BinarySensor.binaryTrace": {
+    "origin": "122/THREE-028",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Trace.lean#L83",
+    "group": "LM11A-Trace",
+    "objects": [
+      "Geometry",
+      "Observation"
+    ],
+    "module": "Objects.Trace",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/THREE/Trace.lean#L83",
+    "replayed": [
+      "../LM11A/Replay/THREE_Trace.lean#L83"
+    ],
+    "signature": "BinarySensor.binaryTrace (x y : BinarySensor.Mat) (l : List Bool) :\n  BinarySensor.tr (BinarySensor.word x y l) = BinarySensor.tr (BinarySensor.word x y l.reverse)",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "line": 1869,
+    "audit_output": "'BinarySensor.binaryTrace' depends on axioms: [propext, Quot.sound]"
+  },
+  "GapSense.vandermonde16": {
+    "origin": "122/THREE-034",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Orientation.lean#L19",
+    "group": "LM11A-Orientation",
+    "objects": [
+      "Geometry",
+      "Reconstruction"
+    ],
+    "module": "Objects.Orientation",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/THREE/Orientation.lean#L19",
+    "replayed": [
+      "../LM11A/Replay/THREE_Orientation.lean#L19"
+    ],
+    "signature": "GapSense.vandermonde16 (x y z : ℤ) : GapSense.skew GapSense.even16 x y z = -384 * (x - y) * (y - z) * (z - x)",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "line": 1872,
+    "audit_output": "'GapSense.vandermonde16' depends on axioms: [propext, Quot.sound]"
+  },
+  "GapSense.vandermonde49": {
+    "origin": "122/THREE-034",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Orientation.lean#L23",
+    "group": "LM11A-Orientation",
+    "objects": [
+      "Geometry",
+      "Reconstruction"
+    ],
+    "module": "Objects.Orientation",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/THREE/Orientation.lean#L23",
+    "replayed": [
+      "../LM11A/Replay/THREE_Orientation.lean#L23"
+    ],
+    "signature": "GapSense.vandermonde49 (x y z : ℤ) : GapSense.skew GapSense.even49 x y z = -10976 * (x - y) * (y - z) * (z - x)",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "line": 1874,
+    "audit_output": "'GapSense.vandermonde49' depends on axioms: [propext, Quot.sound]"
+  },
+  "GapSense.triangular": {
+    "origin": "122/THREE-034",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Orientation.lean#L27",
+    "group": "LM11A-Orientation",
+    "objects": [
+      "Geometry",
+      "Reconstruction"
+    ],
+    "module": "Objects.Orientation",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/THREE/Orientation.lean#L27",
+    "replayed": [
+      "../LM11A/Replay/THREE_Orientation.lean#L27"
+    ],
+    "signature": "GapSense.triangular (a b c d e f g h i : ℤ) :\n  GapSense.tr\n      (GapSense.mul (GapSense.mul { a := a, b := b, c := 0, d := c } { a := d, b := e, c := 0, d := f })\n        { a := g, b := h, c := 0, d := i }) =\n    GapSense.tr\n      (GapSense.mul (GapSense.mul { a := g, b := h, c := 0, d := i } { a := d, b := e, c := 0, d := f })\n        { a := a, b := b, c := 0, d := c })",
+    "axioms": [
+      "propext"
+    ],
+    "line": 1876,
+    "audit_output": "'GapSense.triangular' depends on axioms: [propext]"
+  },
+  "GapSense.correction": {
+    "origin": "122/THREE-034",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Orientation.lean#L32",
+    "group": "LM11A-Orientation",
+    "objects": [
+      "Geometry",
+      "Reconstruction"
+    ],
+    "module": "Objects.Orientation",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/THREE/Orientation.lean#L32",
+    "replayed": [
+      "../LM11A/Replay/THREE_Orientation.lean#L32"
+    ],
+    "signature": "GapSense.correction (a b c : ℤ) : (c - 3) * (a + 1) * (b + 3) - (a - 3) * (c + 1) * (b + 3) = 4 * (c - a) * (b + 3)",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "line": 1884,
+    "audit_output": "'GapSense.correction' depends on axioms: [propext, Quot.sound]"
+  },
+  "GapSense.strictGap": {
+    "origin": "122/THREE-034",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Orientation.lean#L34",
+    "group": "LM11A-Orientation",
+    "objects": [
+      "Geometry",
+      "Reconstruction"
+    ],
+    "module": "Objects.Orientation",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/THREE/Orientation.lean#L34",
+    "replayed": [
+      "../LM11A/Replay/THREE_Orientation.lean#L34"
+    ],
+    "signature": "GapSense.strictGap (a b c : ℤ) (ha : 3 ≤ a) (hb : 9 ≤ b) (hc : 3 ≤ c) : 8 * (b + 3) < 3 * (a + b) * (c + b)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1886,
+    "audit_output": "'GapSense.strictGap' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "GapSense.oriented": {
+    "origin": "122/THREE-034",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Orientation.lean#L39",
+    "group": "LM11A-Orientation",
+    "objects": [
+      "Geometry",
+      "Reconstruction"
+    ],
+    "module": "Objects.Orientation",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/THREE/Orientation.lean#L39",
+    "replayed": [
+      "../LM11A/Replay/THREE_Orientation.lean#L39"
+    ],
+    "signature": "GapSense.oriented (a b c : ℤ) (ha : 3 ≤ a) (hb : 9 ≤ b) (hc : 3 ≤ c) (hne : a ≠ c) :\n  GapSense.skew GapSense.even16 (-a) b (-c) + 256 * ((c - 3) * (a + 1) * (b + 3) - (a - 3) * (c + 1) * (b + 3)) ≠ 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1888,
+    "audit_output": "'GapSense.oriented' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Narrow122.rot": {
+    "origin": "122/FOUR-011 122/FOUR-029",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Narrow.lean#L21",
+    "group": "LM11A-Narrow",
+    "objects": [
+      "Erasures",
+      "Stability",
+      "Geometry"
+    ],
+    "module": "Objects.Narrow",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/FOUR/Narrow.lean#L21",
+    "replayed": [
+      "../LM11A/Replay/FOUR_Narrow.lean#L21"
+    ],
+    "signature": "Narrow122.rot {x y z : ℤ} (h : Narrow122.cyclic x y z) : Narrow122.cyclic z x y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1891,
+    "audit_output": "'Narrow122.rot' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Narrow122.bounds": {
+    "origin": "122/FOUR-011 122/FOUR-029",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Narrow.lean#L25",
+    "group": "LM11A-Narrow",
+    "objects": [
+      "Erasures",
+      "Stability",
+      "Geometry"
+    ],
+    "module": "Objects.Narrow",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/FOUR/Narrow.lean#L25",
+    "replayed": [
+      "../LM11A/Replay/FOUR_Narrow.lean#L25"
+    ],
+    "signature": "Narrow122.bounds {N x y q r L : ℤ} (hn : 0 < N) (hx : |2 * x| < N) (hy : |2 * y| < N) (lt : x < y) (h1 : L ≤ N * q - x)\n  (h2 : N * q - x < L + N) (h3 : L ≤ N * r - y) (h4 : N * r - y < L + N) : q ≤ r ∧ r ≤ q + 1",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1893,
+    "audit_output": "'Narrow122.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Narrow122.jump": {
+    "origin": "122/FOUR-011 122/FOUR-029",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Narrow.lean#L39",
+    "group": "LM11A-Narrow",
+    "objects": [
+      "Erasures",
+      "Stability",
+      "Geometry"
+    ],
+    "module": "Objects.Narrow",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/FOUR/Narrow.lean#L39",
+    "replayed": [
+      "../LM11A/Replay/FOUR_Narrow.lean#L39"
+    ],
+    "signature": "Narrow122.jump {N B x y a b p r : ℤ} (hn : 0 < N) (hb : 0 < B) (hx : |2 * x| < N) (hy : |2 * y| < N)\n  (ha : B * a = x + (N + 1) * p) (hc : B * b = y + (N + 1) * r) (h : p < r ∨ p = r ∧ x < y) : a < b",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1896,
+    "audit_output": "'Narrow122.jump' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Narrow122.ordered": {
+    "origin": "122/FOUR-011 122/FOUR-029",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Narrow.lean#L51",
+    "group": "LM11A-Narrow",
+    "objects": [
+      "Erasures",
+      "Stability",
+      "Geometry"
+    ],
+    "module": "Objects.Narrow",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/FOUR/Narrow.lean#L51",
+    "replayed": [
+      "../LM11A/Replay/FOUR_Narrow.lean#L51"
+    ],
+    "signature": "Narrow122.ordered (s : Narrow122.View) {x y z a b c : ℤ} (ha : s.step x a) (hb : s.step y b) (hc : s.step z c)\n  (l : x < y) (r : y < z) : Narrow122.cyclic a b c",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1899,
+    "audit_output": "'Narrow122.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Narrow122.preserve": {
+    "origin": "122/FOUR-011 122/FOUR-029",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Narrow.lean#L82",
+    "group": "LM11A-Narrow",
+    "objects": [
+      "Erasures",
+      "Stability",
+      "Geometry"
+    ],
+    "module": "Objects.Narrow",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/FOUR/Narrow.lean#L82",
+    "replayed": [
+      "../LM11A/Replay/FOUR_Narrow.lean#L82"
+    ],
+    "signature": "Narrow122.preserve (ss : List Narrow122.View) {a b c x y z : ℤ} (ha : Narrow122.path ss a x)\n  (hb : Narrow122.path ss b y) (hc : Narrow122.path ss c z) (h : Narrow122.cyclic x y z) : Narrow122.cyclic a b c",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1902,
+    "audit_output": "'Narrow122.preserve' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Narrow122.noThree": {
+    "origin": "122/FOUR-011 122/FOUR-029",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Narrow.lean#L97",
+    "group": "LM11A-Narrow",
+    "objects": [
+      "Erasures",
+      "Stability",
+      "Geometry"
+    ],
+    "module": "Objects.Narrow",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/FOUR/Narrow.lean#L97",
+    "replayed": [
+      "../LM11A/Replay/FOUR_Narrow.lean#L97"
+    ],
+    "signature": "Narrow122.noThree (ss : List Narrow122.View) {a b c : ℤ} (ha : Narrow122.path ss a (-a)) (hb : Narrow122.path ss b (-b))\n  (hc : Narrow122.path ss c (-c)) (l : a < b) (r : b < c) : False",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1905,
+    "audit_output": "'Narrow122.noThree' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Narrow122.admit": {
+    "origin": "122/FOUR-011 122/FOUR-029",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Narrow.lean#L106",
+    "group": "LM11A-Narrow",
+    "objects": [
+      "Erasures",
+      "Stability",
+      "Geometry"
+    ],
+    "module": "Objects.Narrow",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/FOUR/Narrow.lean#L106",
+    "replayed": [
+      "../LM11A/Replay/FOUR_Narrow.lean#L106"
+    ],
+    "signature": "Narrow122.admit (s : Narrow122.View) {x a q lo hi t m : ℤ} (hx : |2 * x| < s.N) (hm : s.B = 2 * m + 1)\n  (hband : lo ≤ t ∧ t ≤ hi) (width : s.B * (hi - lo + 1) ≤ s.N) (start : s.L = s.B * lo - m) (hu : |s.u q| ≤ m)\n  (obs : s.N * q - x = s.B * t + s.u q) (state : s.B * a = x + (s.N + 1) * s.u q) : s.step x a",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1908,
+    "audit_output": "'Narrow122.admit' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Scores122.recover": {
+    "origin": "122/FOUR-041 122/FOUR-047",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Scores.lean#L7",
+    "group": "LM11A-Scores",
+    "objects": [
+      "Erasures",
+      "Information",
+      "Calibration"
+    ],
+    "module": "Objects.Scores",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/FOUR/Scores.lean#L7",
+    "replayed": [
+      "../LM11A/Replay/FOUR_Scores.lean#L7"
+    ],
+    "signature": "Scores122.recover (B : ℕ) (K : ℕ → ℕ) (mono : Monotone K) {h j x y : ℕ} (hx : x < B) (hy : y < B) (ph : 0 < K h)\n  (pj : 0 < K j) (eq : Scores122.score B K h x = Scores122.score B K j y) : h = j ∧ x = y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1912,
+    "audit_output": "'Scores122.recover' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Scores122.monotoneExposure": {
+    "origin": "122/FOUR-041 122/FOUR-047",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Scores.lean#L28",
+    "group": "LM11A-Scores",
+    "objects": [
+      "Erasures",
+      "Information",
+      "Calibration"
+    ],
+    "module": "Objects.Scores",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/FOUR/Scores.lean#L28",
+    "replayed": [
+      "../LM11A/Replay/FOUR_Scores.lean#L28"
+    ],
+    "signature": "Scores122.monotoneExposure (n : ℕ) : Monotone fun i => Scores122.exposure n (i + 1)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1915,
+    "audit_output": "'Scores122.monotoneExposure' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Scores122.extreme": {
+    "origin": "122/FOUR-041 122/FOUR-047",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11A/Objects/Scores.lean#L38",
+    "group": "LM11A-Scores",
+    "objects": [
+      "Erasures",
+      "Information",
+      "Calibration"
+    ],
+    "module": "Objects.Scores",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/FOUR/Scores.lean#L38",
+    "replayed": [
+      "../LM11A/Replay/FOUR_Scores.lean#L38"
+    ],
+    "signature": "Scores122.extreme (n B i j x y : ℕ) (hx : x < B) (hy : y < B)\n  (e : Scores122.exposure n (i + 1) * ((i + 1) * B + x) = Scores122.exposure n (j + 1) * ((j + 1) * B + y)) :\n  i = j ∧ x = y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1917,
+    "audit_output": "'Scores122.extreme' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "FiniteFrame.transfer": {
+    "origin": "122/TWO-034 122/TWO-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/FiniteFrame.lean#L8",
+    "group": "LM11B-FiniteFrame",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic",
+      "Calibration"
+    ],
+    "module": "FiniteFrame",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "FiniteFrame.transfer {q : ℕ} [NeZero q] {B p : ℤ} (hp : 0 < p) {x y : ZMod q → ℤ} (hx : FiniteFrame.legal B x)\n  (hy : FiniteFrame.legal B y)\n  (eq : FiniteFrame.data (RingRecovery.mark 1 B p x) = FiniteFrame.data (RingRecovery.mark 1 B p y)) (d : ZMod q) :\n  x (-d) - y (-d) + B * (x (1 + d) - y (1 + d)) + (x d - y d + B * (x (1 - d) - y (1 - d))) =\n    p * (FiniteFrame.data x d - FiniteFrame.data y d)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1921,
+    "audit_output": "'FiniteFrame.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "FiniteFrame.liftMod": {
+    "origin": "122/TWO-034 122/TWO-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/FiniteFrame.lean#L19",
+    "group": "LM11B-FiniteFrame",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic",
+      "Calibration"
+    ],
+    "module": "FiniteFrame",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "FiniteFrame.liftMod {q : ℕ} [NeZero q] {x y : ZMod q → ℤ} (m : ℤ) (h : ∀ (i : ZMod q), m ∣ x i - y i) (d : ZMod q) :\n  m ∣ FiniteFrame.data x d - FiniteFrame.data y d",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1927,
+    "audit_output": "'FiniteFrame.liftMod' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "FiniteFrame.reserved": {
+    "origin": "122/TWO-034 122/TWO-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/FiniteFrame.lean#L33",
+    "group": "LM11B-FiniteFrame",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic",
+      "Calibration"
+    ],
+    "module": "FiniteFrame",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "FiniteFrame.reserved {q : ℕ} [NeZero q] {B p : ℤ} (b : 1 < B) (mode : p = B * B ∨ 2 < B ∧ p = B * B - 1)\n  {x y : ZMod q → ℤ} (hx : FiniteFrame.legal B x) (hy : FiniteFrame.legal B y)\n  (eq : FiniteFrame.data (RingRecovery.mark 1 B p x) = FiniteFrame.data (RingRecovery.mark 1 B p y)) : x = y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1930,
+    "audit_output": "'FiniteFrame.reserved' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "FiniteFrame.reflection": {
+    "origin": "122/TWO-034 122/TWO-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/FiniteFrame.lean#L71",
+    "group": "LM11B-FiniteFrame",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic",
+      "Calibration"
+    ],
+    "module": "FiniteFrame",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "FiniteFrame.reflection {q : ℕ} [NeZero q] (x : ZMod q → ℝ) :\n  (FiniteFrame.profile fun i => x (-i)) = FiniteFrame.profile x",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1934,
+    "audit_output": "'FiniteFrame.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "FiniteFrame.shortCollision": {
+    "origin": "122/TWO-034 122/TWO-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/FiniteFrame.lean#L81",
+    "group": "LM11B-FiniteFrame",
+    "objects": [
+      "Information",
+      "Observation",
+      "Reconstruction"
+    ],
+    "module": "FiniteFrame",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "FiniteFrame.shortCollision {q : ℕ} [NeZero q] (a : ℝ) (hq : 3 ≤ q) :\n  ∃ x y,\n    x ≠ y ∧\n      x 0 = a ∧\n        y 0 = a ∧\n          (∀ (i : ZMod q), i ≠ 0 → (x i = 0 ∨ x i = 1) ∧ (y i = 0 ∨ y i = 1)) ∧\n            FiniteFrame.profile x = FiniteFrame.profile y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1937,
+    "audit_output": "'FiniteFrame.shortCollision' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "FiniteFrame.scaling": {
+    "origin": "122/TWO-034 122/TWO-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/Fractional.lean#L8",
+    "group": "LM11B-Fractional",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic",
+      "Calibration"
+    ],
+    "module": "Fractional",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "FiniteFrame.scaling {q : ℕ} [NeZero q] (B p : ℤ) (hp : 0 < p) (x : ZMod q → ℤ) (d : ZMod q) :\n  ↑p ^ 2 * FiniteFrame.profile (FiniteFrame.fractional B p x) d = ↑(FiniteFrame.data (RingRecovery.mark 1 B p x) d)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1945,
+    "audit_output": "'FiniteFrame.scaling' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "FiniteFrame.recover": {
+    "origin": "122/TWO-034 122/TWO-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/Fractional.lean#L19",
+    "group": "LM11B-Fractional",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic",
+      "Calibration"
+    ],
+    "module": "Fractional",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "FiniteFrame.recover {q : ℕ} [NeZero q] {B p : ℤ} (b : 1 < B) (mode : p = B * B ∨ 2 < B ∧ p = B * B - 1)\n  {x y : ZMod q → ℤ} (hx : FiniteFrame.legal B x) (hy : FiniteFrame.legal B y)\n  (eq : FiniteFrame.profile (FiniteFrame.fractional B p x) = FiniteFrame.profile (FiniteFrame.fractional B p y)) : x = y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1948,
+    "audit_output": "'FiniteFrame.recover' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BoxRecovery.fewer": {
+    "origin": "122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/Quadratic.lean#L8",
+    "group": "LM11B-Quadratic",
+    "objects": [
+      "Information",
+      "Observation",
+      "Reconstruction"
+    ],
+    "module": "Quadratic",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "BoxRecovery.fewer {n m : ℕ} (R : ℝ) (hr : 0 < R) (h : m < n) (F : BoxRecovery.Vec n → BoxRecovery.Vec m)\n  (L : BoxRecovery.Vec n →ₗ[ℝ] BoxRecovery.Vec m) (diff : ∀ (x : BoxRecovery.Vec n), F x - F (-x) = L x) :\n  ∃ x y, BoxRecovery.inside R x ∧ BoxRecovery.inside R y ∧ x ≠ y ∧ F x = F y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1952,
+    "audit_output": "'BoxRecovery.fewer' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BoxRecovery.shortBox": {
+    "origin": "122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/Quadratic.lean#L43",
+    "group": "LM11B-Quadratic",
+    "objects": [
+      "Information",
+      "Observation",
+      "Reconstruction"
+    ],
+    "module": "Quadratic",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "BoxRecovery.shortBox {n q : ℕ} (R : ℝ) (hr : 0 < R) (short : q < 2 * n) (b : Fin (q / 2) → Fin q → ℝ)\n  (a : Fin (q / 2) → Fin q → BoxRecovery.Vec n →ₗ[ℝ] ℝ) :\n  ∃ x y,\n    BoxRecovery.inside R x ∧\n      BoxRecovery.inside R y ∧ x ≠ y ∧ BoxRecovery.observations b a x = BoxRecovery.observations b a y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1956,
+    "audit_output": "'BoxRecovery.shortBox' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BoxRecovery.productBound": {
+    "origin": "122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/Bounded.lean#L15",
+    "group": "LM11B-Bounded",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability",
+      "Geometry"
+    ],
+    "module": "Bounded",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "BoxRecovery.productBound {n : ℕ} {R : ℝ} {x y : BoxRecovery.Vec n} (hx : BoxRecovery.inside R x)\n  (hy : BoxRecovery.inside R y) (j k : Fin n) : |x j * x k - y j * y k| ≤ R * (|x j - y j| + |x k - y k|)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1962,
+    "audit_output": "'BoxRecovery.productBound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BoxRecovery.energyBound": {
+    "origin": "122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/Bounded.lean#L23",
+    "group": "LM11B-Bounded",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability",
+      "Geometry"
+    ],
+    "module": "Bounded",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "BoxRecovery.energyBound {n : ℕ} {R : ℝ} {x y : BoxRecovery.Vec n} (hx : BoxRecovery.inside R x)\n  (hy : BoxRecovery.inside R y) : |BoxRecovery.energy x - BoxRecovery.energy y| ≤ 2 * R * BoxRecovery.mass (x - y)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1965,
+    "audit_output": "'BoxRecovery.energyBound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BoxRecovery.diagBound": {
+    "origin": "122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/Bounded.lean#L33",
+    "group": "LM11B-Bounded",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability",
+      "Geometry"
+    ],
+    "module": "Bounded",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "BoxRecovery.diagBound {n : ℕ} (hn : 0 < n) {R : ℝ} {x y : BoxRecovery.Vec n} (hx : BoxRecovery.inside R x)\n  (hy : BoxRecovery.inside R y) :\n  ∑ i, |BoxRecovery.diag x i - BoxRecovery.diag y i| ≤ (2 * ↑n - 1) * R * BoxRecovery.mass (x - y)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1968,
+    "audit_output": "'BoxRecovery.diagBound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BoxRecovery.slot": {
+    "origin": "122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/Bounded.lean#L51",
+    "group": "LM11B-Bounded",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability",
+      "Geometry"
+    ],
+    "module": "Bounded",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "BoxRecovery.slot {n : ℕ} (j k : Fin n) (c : ℝ) : (∑ i, if ↑i + (↑j).dist ↑k = n then c else 0) = if j = k then 0 else c",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1972,
+    "audit_output": "'BoxRecovery.slot' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BoxRecovery.pairBound": {
+    "origin": "122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/Bounded.lean#L69",
+    "group": "LM11B-Bounded",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability",
+      "Geometry"
+    ],
+    "module": "Bounded",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "BoxRecovery.pairBound {n : ℕ} {R : ℝ} {x y : BoxRecovery.Vec n} (hx : BoxRecovery.inside R x)\n  (hy : BoxRecovery.inside R y) :\n  ∑ i, |BoxRecovery.pairs x i - BoxRecovery.pairs y i| ≤ (↑n - 1) * R * BoxRecovery.mass (x - y)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1974,
+    "audit_output": "'BoxRecovery.pairBound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BoxRecovery.noiseBound": {
+    "origin": "122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/Bounded.lean#L101",
+    "group": "LM11B-Bounded",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability",
+      "Geometry"
+    ],
+    "module": "Bounded",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "BoxRecovery.noiseBound {n : ℕ} (hn : 0 < n) {R : ℝ} {x y : BoxRecovery.Vec n} (hx : BoxRecovery.inside R x)\n  (hy : BoxRecovery.inside R y) :\n  BoxRecovery.mass (BoxRecovery.noise x - BoxRecovery.noise y) ≤ (3 * ↑n - 2) * R * BoxRecovery.mass (x - y)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1978,
+    "audit_output": "'BoxRecovery.noiseBound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BoxRecovery.stable": {
+    "origin": "122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/Bounded.lean#L115",
+    "group": "LM11B-Bounded",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability",
+      "Geometry"
+    ],
+    "module": "Bounded",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "BoxRecovery.stable {n : ℕ} (hn : 0 < n) {R : ℝ} (A : ℝ) {x y : BoxRecovery.Vec n} (hx : BoxRecovery.inside R x)\n  (hy : BoxRecovery.inside R y) :\n  (|A| - (3 * ↑n - 2) * R) * BoxRecovery.mass (x - y) ≤\n    BoxRecovery.mass (BoxRecovery.readings A x - BoxRecovery.readings A y)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1982,
+    "audit_output": "'BoxRecovery.stable' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BoxRecovery.unique": {
+    "origin": "122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/Bounded.lean#L130",
+    "group": "LM11B-Bounded",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability",
+      "Geometry"
+    ],
+    "module": "Bounded",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "BoxRecovery.unique {n : ℕ} (hn : 0 < n) {R A : ℝ} (hA : (3 * ↑n - 2) * R < |A|) {x y : BoxRecovery.Vec n}\n  (hx : BoxRecovery.inside R x) (hy : BoxRecovery.inside R y)\n  (same : BoxRecovery.readings A x = BoxRecovery.readings A y) : x = y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1987,
+    "audit_output": "'BoxRecovery.unique' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BoxRecovery.simplifyArc": {
+    "origin": "122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/Lag.lean#L21",
+    "group": "LM11B-Lag",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability",
+      "Geometry"
+    ],
+    "module": "Lag",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "BoxRecovery.simplifyArc {n : ℕ} (i : Fin n) (x : BoxRecovery.Vec n) :\n  BoxRecovery.arcProduct x (n - ↑i) = BoxRecovery.pairs x i",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1991,
+    "audit_output": "'BoxRecovery.simplifyArc' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BoxRecovery.markerAt": {
+    "origin": "122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/Lag.lean#L29",
+    "group": "LM11B-Lag",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability",
+      "Geometry"
+    ],
+    "module": "Lag",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "BoxRecovery.markerAt {n : ℕ} (i : Fin n) (A : ℝ) (x : BoxRecovery.Vec n) :\n  BoxRecovery.markerProduct A x (n - ↑i) = A * x i",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1994,
+    "audit_output": "'BoxRecovery.markerAt' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BoxRecovery.longArc": {
+    "origin": "122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/Lag.lean#L35",
+    "group": "LM11B-Lag",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability",
+      "Geometry"
+    ],
+    "module": "Lag",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "BoxRecovery.longArc {n : ℕ} (d : ℕ) (hd : n ≤ d) (x : BoxRecovery.Vec n) : BoxRecovery.arcProduct x d = 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1997,
+    "audit_output": "'BoxRecovery.longArc' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BoxRecovery.longMarker": {
+    "origin": "122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/Lag.lean#L42",
+    "group": "LM11B-Lag",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability",
+      "Geometry"
+    ],
+    "module": "Lag",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "BoxRecovery.longMarker {n : ℕ} (d : ℕ) (hd : n < d) (A : ℝ) (x : BoxRecovery.Vec n) :\n  BoxRecovery.markerProduct A x d = 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1999,
+    "audit_output": "'BoxRecovery.longMarker' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BoxRecovery.reduction": {
+    "origin": "122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/Lag.lean#L48",
+    "group": "LM11B-Lag",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability",
+      "Geometry"
+    ],
+    "module": "Lag",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "BoxRecovery.reduction {n : ℕ} (A : ℝ) (x : BoxRecovery.Vec n) :\n  BoxRecovery.adjusted A (BoxRecovery.arcD A x) = BoxRecovery.readings A x",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2002,
+    "audit_output": "'BoxRecovery.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BoxRecovery.stableArc": {
+    "origin": "122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/Lag.lean#L59",
+    "group": "LM11B-Lag",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability",
+      "Geometry"
+    ],
+    "module": "Lag",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "BoxRecovery.stableArc {n : ℕ} (hn : 0 < n) {R A : ℝ} (hA : (3 * ↑n - 2) * R < |A|) {x y : BoxRecovery.Vec n}\n  (hx : BoxRecovery.inside R x) (hy : BoxRecovery.inside R y) :\n  BoxRecovery.mass (x - y) ≤\n    BoxRecovery.mass (BoxRecovery.adjusted A (BoxRecovery.arcD A x) - BoxRecovery.adjusted A (BoxRecovery.arcD A y)) /\n      (|A| - (3 * ↑n - 2) * R)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2005,
+    "audit_output": "'BoxRecovery.stableArc' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BoxRecovery.recoverArc": {
+    "origin": "122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/Lag.lean#L65",
+    "group": "LM11B-Lag",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability",
+      "Geometry"
+    ],
+    "module": "Lag",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "BoxRecovery.recoverArc {n : ℕ} (hn : 0 < n) {R A : ℝ} (hA : (3 * ↑n - 2) * R < |A|) {x y : BoxRecovery.Vec n}\n  (hx : BoxRecovery.inside R x) (hy : BoxRecovery.inside R y)\n  (eq : ∀ (d : ℕ), 1 ≤ d → d ≤ n → BoxRecovery.arcD A x d = BoxRecovery.arcD A y d) : x = y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2011,
+    "audit_output": "'BoxRecovery.recoverArc' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BoxRecovery.shortCast": {
+    "origin": "122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/Cyclic.lean#L12",
+    "group": "LM11B-Cyclic",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability",
+      "Geometry"
+    ],
+    "module": "Cyclic",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "BoxRecovery.shortCast {n a b : ℕ} (ha : a < 2 * n) (hb : b < 2 * n) : ↑a = ↑b ↔ a = b",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2015,
+    "audit_output": "'BoxRecovery.shortCast' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BoxRecovery.evalOnArc": {
+    "origin": "122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/Cyclic.lean#L17",
+    "group": "LM11B-Cyclic",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability",
+      "Geometry"
+    ],
+    "module": "Cyclic",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "BoxRecovery.evalOnArc {n : ℕ} (hn : 0 < n) (A : ℝ) (x : BoxRecovery.Vec n) (i : ℕ) (hi : i < 2 * n) :\n  BoxRecovery.circle A x ↑i = (if i = n then A else 0) + ∑ j, if i = ↑j then x j else 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2017,
+    "audit_output": "'BoxRecovery.evalOnArc' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BoxRecovery.integrate": {
+    "origin": "122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/Cyclic.lean#L26",
+    "group": "LM11B-Cyclic",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability",
+      "Geometry"
+    ],
+    "module": "Cyclic",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "BoxRecovery.integrate {n : ℕ} [NeZero (2 * n)] (A : ℝ) (x : BoxRecovery.Vec n) (f : ZMod (2 * n) → ℝ) :\n  ∑ i, BoxRecovery.circle A x i * f i = A * f ↑n + ∑ j, x j * f ↑↑j",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2020,
+    "audit_output": "'BoxRecovery.integrate' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BoxRecovery.atPayload": {
+    "origin": "122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/Cyclic.lean#L34",
+    "group": "LM11B-Cyclic",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability",
+      "Geometry"
+    ],
+    "module": "Cyclic",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "BoxRecovery.atPayload {n : ℕ} (A : ℝ) (x : BoxRecovery.Vec n) (j : Fin n) : BoxRecovery.circle A x ↑↑j = x j",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2023,
+    "audit_output": "'BoxRecovery.atPayload' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BoxRecovery.atEnd": {
+    "origin": "122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/Cyclic.lean#L40",
+    "group": "LM11B-Cyclic",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability",
+      "Geometry"
+    ],
+    "module": "Cyclic",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "BoxRecovery.atEnd {n : ℕ} (hn : 0 < n) (A : ℝ) (x : BoxRecovery.Vec n) : BoxRecovery.circle A x ↑n = A",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2025,
+    "audit_output": "'BoxRecovery.atEnd' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BoxRecovery.directed": {
+    "origin": "122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/Cyclic.lean#L45",
+    "group": "LM11B-Cyclic",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability",
+      "Geometry"
+    ],
+    "module": "Cyclic",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "BoxRecovery.directed {n : ℕ} (x : BoxRecovery.Vec n) {d : ℕ} (hd : 0 < d) :\n  (∑ j, ∑ k, if ↑j + d = ↑k then x j * x k else 0) = BoxRecovery.arcProduct x d",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2027,
+    "audit_output": "'BoxRecovery.directed' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BoxRecovery.lagIdentity": {
+    "origin": "122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/Cyclic.lean#L58",
+    "group": "LM11B-Cyclic",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability",
+      "Geometry"
+    ],
+    "module": "Cyclic",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "BoxRecovery.lagIdentity {n : ℕ} [NeZero (2 * n)] (hn : 0 < n) (A : ℝ) (x : BoxRecovery.Vec n) (d : ℕ) (hd : 1 ≤ d)\n  (dn : d ≤ n) : FiniteFrame.profile (BoxRecovery.circle A x) ↑d = BoxRecovery.arcD A x d",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2030,
+    "audit_output": "'BoxRecovery.lagIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BoxRecovery.observedEq": {
+    "origin": "122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/Cyclic.lean#L90",
+    "group": "LM11B-Cyclic",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability",
+      "Geometry"
+    ],
+    "module": "Cyclic",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "BoxRecovery.observedEq {n : ℕ} [NeZero (2 * n)] (hn : 0 < n) (A : ℝ) (x : BoxRecovery.Vec n) :\n  BoxRecovery.observed A x = BoxRecovery.readings A x",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2033,
+    "audit_output": "'BoxRecovery.observedEq' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BoxRecovery.stableCircle": {
+    "origin": "122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/Cyclic.lean#L97",
+    "group": "LM11B-Cyclic",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability",
+      "Geometry"
+    ],
+    "module": "Cyclic",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "BoxRecovery.stableCircle {n : ℕ} [NeZero (2 * n)] (hn : 0 < n) {R A : ℝ} (hA : (3 * ↑n - 2) * R < |A|)\n  {x y : BoxRecovery.Vec n} (hx : BoxRecovery.inside R x) (hy : BoxRecovery.inside R y) :\n  BoxRecovery.mass (x - y) ≤\n    BoxRecovery.mass (BoxRecovery.observed A x - BoxRecovery.observed A y) / (|A| - (3 * ↑n - 2) * R)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2036,
+    "audit_output": "'BoxRecovery.stableCircle' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BoxRecovery.recoverCircle": {
+    "origin": "122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/Cyclic.lean#L103",
+    "group": "LM11B-Cyclic",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability",
+      "Geometry"
+    ],
+    "module": "Cyclic",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "BoxRecovery.recoverCircle {n : ℕ} [NeZero (2 * n)] (hn : 0 < n) {R A : ℝ} (hA : (3 * ↑n - 2) * R < |A|)\n  {x y : BoxRecovery.Vec n} (hx : BoxRecovery.inside R x) (hy : BoxRecovery.inside R y)\n  (eq :\n    ∀ (d : ℕ),\n      1 ≤ d →\n        d ≤ n → FiniteFrame.profile (BoxRecovery.circle A x) ↑d = FiniteFrame.profile (BoxRecovery.circle A y) ↑d) :\n  x = y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2041,
+    "audit_output": "'BoxRecovery.recoverCircle' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BoxRecovery.shortCircle": {
+    "origin": "122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/Short.lean#L6",
+    "group": "LM11B-Short",
+    "objects": [
+      "Information",
+      "Observation",
+      "Reconstruction"
+    ],
+    "module": "Short",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "BoxRecovery.shortCircle {n q : ℕ} [NeZero q] {R : ℝ} (hr : 0 < R) (short : q < 2 * n) (b : ZMod q → ℝ)\n  (a : ZMod q → BoxRecovery.Vec n →ₗ[ℝ] ℝ) :\n  ∃ x y,\n    BoxRecovery.inside R x ∧\n      BoxRecovery.inside R y ∧\n        x ≠ y ∧\n          ∀ (i : Fin (q / 2)),\n            FiniteFrame.profile (fun j => b j + (a j) x) (↑↑i + 1) =\n              FiniteFrame.profile (fun j => b j + (a j) y) (↑↑i + 1)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2049,
+    "audit_output": "'BoxRecovery.shortCircle' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "FiniteFrame.evenLag": {
+    "origin": "122/TWO-034 122/TWO-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/Half.lean#L5",
+    "group": "LM11B-Half",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic",
+      "Calibration"
+    ],
+    "module": "Half",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "FiniteFrame.evenLag {q : ℕ} [NeZero q] (x : ZMod q → ℝ) (d : ZMod q) :\n  FiniteFrame.profile x (-d) = FiniteFrame.profile x d",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2059,
+    "audit_output": "'FiniteFrame.evenLag' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "FiniteFrame.half": {
+    "origin": "122/TWO-034 122/TWO-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/Half.lean#L13",
+    "group": "LM11B-Half",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic",
+      "Calibration"
+    ],
+    "module": "Half",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "FiniteFrame.half {q : ℕ} [NeZero q] {x y : ZMod q → ℝ}\n  (eq : ∀ (i : Fin (q / 2)), FiniteFrame.profile x (↑↑i + 1) = FiniteFrame.profile y (↑↑i + 1)) :\n  FiniteFrame.profile x = FiniteFrame.profile y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2062,
+    "audit_output": "'FiniteFrame.half' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "FiniteFrame.recoverHalf": {
+    "origin": "122/TWO-034 122/TWO-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/LM11B.lean#L7",
+    "group": "LM11B-LM11B",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic",
+      "Calibration"
+    ],
+    "module": "LM11B",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "FiniteFrame.recoverHalf {q : ℕ} [NeZero q] {B p : ℤ} (b : 1 < B) (mode : p = B * B ∨ 2 < B ∧ p = B * B - 1)\n  {x y : ZMod q → ℤ} (hx : FiniteFrame.legal B x) (hy : FiniteFrame.legal B y)\n  (eq :\n    ∀ (i : Fin (q / 2)),\n      FiniteFrame.profile (FiniteFrame.fractional B p x) (↑↑i + 1) =\n        FiniteFrame.profile (FiniteFrame.fractional B p y) (↑↑i + 1)) :\n  x = y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2066,
+    "audit_output": "'FiniteFrame.recoverHalf' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BoxRecovery.shortFull": {
+    "origin": "122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11B/LM11B.lean#L15",
+    "group": "LM11B-LM11B",
+    "objects": [
+      "Information",
+      "Observation",
+      "Reconstruction"
+    ],
+    "module": "LM11B",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md",
+    "signature": "BoxRecovery.shortFull {n q : ℕ} [NeZero q] {R : ℝ} (hr : 0 < R) (short : q < 2 * n) (b : ZMod q → ℝ)\n  (a : ZMod q → BoxRecovery.Vec n →ₗ[ℝ] ℝ) :\n  ∃ x y,\n    BoxRecovery.inside R x ∧\n      BoxRecovery.inside R y ∧\n        x ≠ y ∧ (FiniteFrame.profile fun j => b j + (a j) x) = FiniteFrame.profile fun j => b j + (a j) y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2074,
+    "audit_output": "'BoxRecovery.shortFull' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.centered": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Phase.lean#L21",
+    "group": "LM11C-Phase",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "Phase",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.centered {q : ℕ} [NeZero q] (x : Phase122.Signal q) (m j : ℕ) :\n  ∑ i, ↑(Phase122.coeff m j i) * x i = ↑q * Phase122.residual x m j",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2081,
+    "audit_output": "'Phase122.centered' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.moment": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Phase.lean#L32",
+    "group": "LM11C-Phase",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "Phase",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.moment {q : ℕ} [NeZero q] (x : Phase122.Signal q) (r : Phase122.Row q) :\n  Phase122.form (Phase122.gram r) x = ↑q ^ 3 * Phase122.variance x r",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2084,
+    "audit_output": "'Phase122.moment' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.lagForm": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Phase.lean#L56",
+    "group": "LM11C-Phase",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "Phase",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.lagForm {q : ℕ} [NeZero q] (x : Phase122.Signal q) (d : ZMod q) :\n  Phase122.form (Phase122.target d) x = 2 * FiniteFrame.profile x d",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2087,
+    "audit_output": "'Phase122.lagForm' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.weighted": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Bridge.lean#L6",
+    "group": "LM11C-Bridge",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "Bridge",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.weighted {q : ℕ} [NeZero q] {W : Phase122.Weights q} {s : ℤ} (ok : Phase122.valid q s W)\n  (x : Phase122.Signal q) (d : Phase122.Row q) :\n  ∑ r, ↑(W d r) * (↑q ^ 3 * Phase122.variance x r) = ↑s * (2 * FiniteFrame.profile x (↑↑d + 1))",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2090,
+    "audit_output": "'Phase122.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.inversion": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Bridge.lean#L23",
+    "group": "LM11C-Bridge",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "Bridge",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.inversion {q : ℕ} [NeZero q] {W : Phase122.Weights q} {s : ℤ} (ok : Phase122.valid q s W) (hs : s ≠ 0)\n  (x : Phase122.Signal q) (d : Phase122.Row q) :\n  Phase122.decode s W (Phase122.variance x) d = FiniteFrame.profile x (↑↑d + 1)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2094,
+    "audit_output": "'Phase122.inversion' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.bridge": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Bridge.lean#L29",
+    "group": "LM11C-Bridge",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "Bridge",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.bridge {q : ℕ} [NeZero q] {W : Phase122.Weights q} {s : ℤ} (ok : Phase122.valid q s W) (hs : s ≠ 0)\n  {x y : Phase122.Signal q} (eq : Phase122.variance x = Phase122.variance y) :\n  FiniteFrame.profile x = FiniteFrame.profile y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2098,
+    "audit_output": "'Phase122.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.digits": {
+    "origin": "122/TWO-002 122/TWO-034 122/TWO-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Bridge.lean#L35",
+    "group": "LM11C-Bridge",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "Bridge",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.digits {q : ℕ} [NeZero q] {W : Phase122.Weights q} {s : ℤ} (ok : Phase122.valid q s W) (hs : s ≠ 0) {B p : ℤ}\n  (b : 1 < B) (mode : p = B * B ∨ 2 < B ∧ p = B * B - 1) {x y : ZMod q → ℤ} (hx : FiniteFrame.legal B x)\n  (hy : FiniteFrame.legal B y)\n  (eq : Phase122.variance (FiniteFrame.fractional B p x) = Phase122.variance (FiniteFrame.fractional B p y)) : x = y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2102,
+    "audit_output": "'Phase122.digits' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.box": {
+    "origin": "122/TWO-002 122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Bridge.lean#L42",
+    "group": "LM11C-Bridge",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability"
+    ],
+    "module": "Bridge",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.box {s : ℤ} {n : ℕ} [NeZero (2 * n)] {w : Phase122.Weights (2 * n)} (ok : Phase122.valid (2 * n) s w)\n  (hs : s ≠ 0) (hn : 0 < n) {R A : ℝ} (hA : (3 * ↑n - 2) * R < |A|) {x y : BoxRecovery.Vec n}\n  (hx : BoxRecovery.inside R x) (hy : BoxRecovery.inside R y)\n  (eq : Phase122.variance (BoxRecovery.circle A x) = Phase122.variance (BoxRecovery.circle A y)) : x = y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2107,
+    "audit_output": "'Phase122.box' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.inject": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Reverse.lean#L12",
+    "group": "LM11C-Reverse",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "Reverse",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.inject {q : ℕ} {W U : Phase122.Weights q} {t : ℤ} (ht : t ≠ 0) (inv : Phase122.left q t W U)\n  (f g : Phase122.Row q → ℝ) (h : ∀ (d : Phase122.Row q), ∑ r, ↑(W d r) * f r = ∑ r, ↑(W d r) * g r) : f = g",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2112,
+    "audit_output": "'Phase122.inject' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.equivalent": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Reverse.lean#L29",
+    "group": "LM11C-Reverse",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "Reverse",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.equivalent {q : ℕ} [NeZero q] (ok : Phase122.ready q) (x y : Phase122.Signal q) :\n  Phase122.variance x = Phase122.variance y ↔ FiniteFrame.profile x = FiniteFrame.profile y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2115,
+    "audit_output": "'Phase122.equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.collision": {
+    "origin": "122/TWO-002 122/TWO-034 122/TWO-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Reverse.lean#L38",
+    "group": "LM11C-Reverse",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "Reverse",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.collision {q : ℕ} [NeZero q] (ok : Phase122.ready q) (hq : 3 ≤ q) (a : ℝ) :\n  ∃ x y,\n    x ≠ y ∧\n      x 0 = a ∧\n        y 0 = a ∧\n          (∀ (i : ZMod q), i ≠ 0 → (x i = 0 ∨ x i = 1) ∧ (y i = 0 ∨ y i = 1)) ∧\n            Phase122.variance x = Phase122.variance y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2118,
+    "audit_output": "'Phase122.collision' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.shortRaw": {
+    "origin": "122/TWO-002 122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Use.lean#L6",
+    "group": "LM11C-Use",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability"
+    ],
+    "module": "Use",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.shortRaw {q n : ℕ} [NeZero q] {R : ℝ} (hr : 0 < R) (short : q < 2 * n) (b : Phase122.Signal q)\n  (a : ZMod q → BoxRecovery.Vec n →ₗ[ℝ] ℝ) :\n  ∃ x y,\n    BoxRecovery.inside R x ∧\n      BoxRecovery.inside R y ∧\n        x ≠ y ∧ (Phase122.variance fun j => b j + (a j) x) = Phase122.variance fun j => b j + (a j) y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2126,
+    "audit_output": "'Phase122.shortRaw' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.restoreEq": {
+    "origin": "122/TWO-002 122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Use.lean#L33",
+    "group": "LM11C-Use",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability"
+    ],
+    "module": "Use",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.restoreEq {n : ℕ} [NeZero (2 * n)] {s : ℤ} {w : Phase122.Weights (2 * n)} (ok : Phase122.valid (2 * n) s w)\n  (hs : s ≠ 0) (A : ℝ) (x : BoxRecovery.Vec n) :\n  Phase122.restored s w A (Phase122.variance (BoxRecovery.circle A x)) = BoxRecovery.observed A x",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2133,
+    "audit_output": "'Phase122.restoreEq' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.stableRaw": {
+    "origin": "122/TWO-002 122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Use.lean#L42",
+    "group": "LM11C-Use",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability"
+    ],
+    "module": "Use",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.stableRaw {n : ℕ} [NeZero (2 * n)] {s : ℤ} {w : Phase122.Weights (2 * n)} (ok : Phase122.valid (2 * n) s w)\n  (hs : s ≠ 0) (hn : 0 < n) {R A : ℝ} (hA : (3 * ↑n - 2) * R < |A|) {x y : BoxRecovery.Vec n}\n  (hx : BoxRecovery.inside R x) (hy : BoxRecovery.inside R y) :\n  BoxRecovery.mass (x - y) ≤\n    BoxRecovery.mass\n        (Phase122.restored s w A (Phase122.variance (BoxRecovery.circle A x)) -\n          Phase122.restored s w A (Phase122.variance (BoxRecovery.circle A y))) /\n      (|A| - (3 * ↑n - 2) * R)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2137,
+    "audit_output": "'Phase122.stableRaw' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.cert2": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L6",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.cert2 : Phase122.valid 2 1 Phase122.w2",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2146,
+    "audit_output": "'Phase122.cert2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.back2": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L8",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.back2 : Phase122.left 2 1 Phase122.w2 Phase122.u2",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2148,
+    "audit_output": "'Phase122.back2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.ring2": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L9",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.ring2 : Phase122.ready 2",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2150,
+    "audit_output": "'Phase122.ring2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.cert3": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L12",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.cert3 : Phase122.valid 3 3 Phase122.w3",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2152,
+    "audit_output": "'Phase122.cert3' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.back3": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L14",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.back3 : Phase122.left 3 1 Phase122.w3 Phase122.u3",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2154,
+    "audit_output": "'Phase122.back3' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.ring3": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L15",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.ring3 : Phase122.ready 3",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2156,
+    "audit_output": "'Phase122.ring3' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.cert4": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L18",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.cert4 : Phase122.valid 4 32 Phase122.w4",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2158,
+    "audit_output": "'Phase122.cert4' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.back4": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L20",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.back4 : Phase122.left 4 16 Phase122.w4 Phase122.u4",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2160,
+    "audit_output": "'Phase122.back4' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.ring4": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L21",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.ring4 : Phase122.ready 4",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2162,
+    "audit_output": "'Phase122.ring4' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.cert5": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L24",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.cert5 : Phase122.valid 5 25 Phase122.w5",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2164,
+    "audit_output": "'Phase122.cert5' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.back5": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L26",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.back5 : Phase122.left 5 5 Phase122.w5 Phase122.u5",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2166,
+    "audit_output": "'Phase122.back5' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.ring5": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L27",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.ring5 : Phase122.ready 5",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2168,
+    "audit_output": "'Phase122.ring5' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.cert6": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L30",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.cert6 : Phase122.valid 6 216 Phase122.w6",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2170,
+    "audit_output": "'Phase122.cert6' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.back6": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L32",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.back6 : Phase122.left 6 72 Phase122.w6 Phase122.u6",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2172,
+    "audit_output": "'Phase122.back6' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.ring6": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L33",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.ring6 : Phase122.ready 6",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2174,
+    "audit_output": "'Phase122.ring6' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.cert7": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L36",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.cert7 : Phase122.valid 7 98 Phase122.w7",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2176,
+    "audit_output": "'Phase122.cert7' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.back7": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L38",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.back7 : Phase122.left 7 14 Phase122.w7 Phase122.u7",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2178,
+    "audit_output": "'Phase122.back7' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.ring7": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L39",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.ring7 : Phase122.ready 7",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2180,
+    "audit_output": "'Phase122.ring7' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.cert8": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L42",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.cert8 : Phase122.valid 8 512 Phase122.w8",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2182,
+    "audit_output": "'Phase122.cert8' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.back8": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L44",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.back8 : Phase122.left 8 128 Phase122.w8 Phase122.u8",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2184,
+    "audit_output": "'Phase122.back8' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.ring8": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L45",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.ring8 : Phase122.ready 8",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2186,
+    "audit_output": "'Phase122.ring8' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.cert9": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L48",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.cert9 : Phase122.valid 9 729 Phase122.w9",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2188,
+    "audit_output": "'Phase122.cert9' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.back9": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L50",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.back9 : Phase122.left 9 81 Phase122.w9 Phase122.u9",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2190,
+    "audit_output": "'Phase122.back9' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.ring9": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L51",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.ring9 : Phase122.ready 9",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2192,
+    "audit_output": "'Phase122.ring9' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.cert10": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L54",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.cert10 : Phase122.valid 10 3000 Phase122.w10",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2194,
+    "audit_output": "'Phase122.cert10' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.back10": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L56",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.back10 : Phase122.left 10 600 Phase122.w10 Phase122.u10",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2196,
+    "audit_output": "'Phase122.back10' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.ring10": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L57",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.ring10 : Phase122.ready 10",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2198,
+    "audit_output": "'Phase122.ring10' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.cert11": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L60",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.cert11 : Phase122.valid 11 3025 Phase122.w11",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2200,
+    "audit_output": "'Phase122.cert11' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.back11": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L62",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.back11 : Phase122.left 11 275 Phase122.w11 Phase122.u11",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2202,
+    "audit_output": "'Phase122.back11' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.ring11": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L63",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.ring11 : Phase122.ready 11",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2204,
+    "audit_output": "'Phase122.ring11' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.cert12": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L66",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.cert12 : Phase122.valid 12 3456 Phase122.w12",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2206,
+    "audit_output": "'Phase122.cert12' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.back12": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L68",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.back12 : Phase122.left 12 576 Phase122.w12 Phase122.u12",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2208,
+    "audit_output": "'Phase122.back12' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.ring12": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Cases.lean#L69",
+    "group": "LM11C-Cases",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Cases",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.ring12 : Phase122.ready 12",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2210,
+    "audit_output": "'Phase122.ring12' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.cert13": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/More.lean#L6",
+    "group": "LM11C-More",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "More",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.cert13 : Phase122.valid 13 22477 Phase122.w13",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2212,
+    "audit_output": "'Phase122.cert13' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.back13": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/More.lean#L8",
+    "group": "LM11C-More",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "More",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.back13 : Phase122.left 13 1729 Phase122.w13 Phase122.u13",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2214,
+    "audit_output": "'Phase122.back13' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.ring13": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/More.lean#L9",
+    "group": "LM11C-More",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "More",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.ring13 : Phase122.ready 13",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2216,
+    "audit_output": "'Phase122.ring13' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.cert14": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/More.lean#L12",
+    "group": "LM11C-More",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "More",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.cert14 : Phase122.valid 14 49392 Phase122.w14",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2218,
+    "audit_output": "'Phase122.cert14' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.back14": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/More.lean#L14",
+    "group": "LM11C-More",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "More",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.back14 : Phase122.left 14 7056 Phase122.w14 Phase122.u14",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2220,
+    "audit_output": "'Phase122.back14' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.ring14": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/More.lean#L15",
+    "group": "LM11C-More",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "More",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.ring14 : Phase122.ready 14",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2222,
+    "audit_output": "'Phase122.ring14' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.cert15": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/More.lean#L18",
+    "group": "LM11C-More",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "More",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.cert15 : Phase122.valid 15 108000 Phase122.w15",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2224,
+    "audit_output": "'Phase122.cert15' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.back15": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/More.lean#L20",
+    "group": "LM11C-More",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "More",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.back15 : Phase122.left 15 7200 Phase122.w15 Phase122.u15",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2226,
+    "audit_output": "'Phase122.back15' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.ring15": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/More.lean#L21",
+    "group": "LM11C-More",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "More",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.ring15 : Phase122.ready 15",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2228,
+    "audit_output": "'Phase122.ring15' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.cert16": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/More.lean#L24",
+    "group": "LM11C-More",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "More",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.cert16 : Phase122.valid 16 40960 Phase122.w16",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2230,
+    "audit_output": "'Phase122.cert16' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.back16": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/More.lean#L26",
+    "group": "LM11C-More",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "More",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.back16 : Phase122.left 16 5120 Phase122.w16 Phase122.u16",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2232,
+    "audit_output": "'Phase122.back16' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.ring16": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/More.lean#L27",
+    "group": "LM11C-More",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "More",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.ring16 : Phase122.ready 16",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2234,
+    "audit_output": "'Phase122.ring16' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.cert17": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Large.lean#L6",
+    "group": "LM11C-Large",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Large",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.cert17 : Phase122.valid 17 2025312 Phase122.w17",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2236,
+    "audit_output": "'Phase122.cert17' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.back17": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Large.lean#L8",
+    "group": "LM11C-Large",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Large",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.back17 : Phase122.left 17 119136 Phase122.w17 Phase122.u17",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2238,
+    "audit_output": "'Phase122.back17' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.ring17": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Large.lean#L9",
+    "group": "LM11C-Large",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Large",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.ring17 : Phase122.ready 17",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2240,
+    "audit_output": "'Phase122.ring17' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.cert18": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Large.lean#L12",
+    "group": "LM11C-Large",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Large",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.cert18 : Phase122.valid 18 122472 Phase122.w18",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2242,
+    "audit_output": "'Phase122.cert18' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.back18": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Large.lean#L14",
+    "group": "LM11C-Large",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Large",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.back18 : Phase122.left 18 13608 Phase122.w18 Phase122.u18",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2244,
+    "audit_output": "'Phase122.back18' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.ring18": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Large.lean#L15",
+    "group": "LM11C-Large",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Large",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.ring18 : Phase122.ready 18",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2246,
+    "audit_output": "'Phase122.ring18' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.cert19": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Large.lean#L18",
+    "group": "LM11C-Large",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Large",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.cert19 : Phase122.valid 19 23733945 Phase122.w19",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2248,
+    "audit_output": "'Phase122.cert19' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.back19": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Large.lean#L20",
+    "group": "LM11C-Large",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Large",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.back19 : Phase122.left 19 1249155 Phase122.w19 Phase122.u19",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2250,
+    "audit_output": "'Phase122.back19' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.ring19": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Large.lean#L21",
+    "group": "LM11C-Large",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Large",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.ring19 : Phase122.ready 19",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2252,
+    "audit_output": "'Phase122.ring19' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.cert20": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Large.lean#L24",
+    "group": "LM11C-Large",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Large",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.cert20 : Phase122.valid 20 48000 Phase122.w20",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2254,
+    "audit_output": "'Phase122.cert20' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.back20": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Large.lean#L26",
+    "group": "LM11C-Large",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Large",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.back20 : Phase122.left 20 4800 Phase122.w20 Phase122.u20",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2256,
+    "audit_output": "'Phase122.back20' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.ring20": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/Large.lean#L27",
+    "group": "LM11C-Large",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Arithmetic"
+    ],
+    "module": "Large",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.ring20 : Phase122.ready 20",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2258,
+    "audit_output": "'Phase122.ring20' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Phase122.verifiedRange": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11C/LM11C.lean#L6",
+    "group": "LM11C-LM11C",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11C",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Phase122.verifiedRange {q : ℕ} [NeZero q] (lo : 2 ≤ q) (hi : q ≤ 20) : Phase122.ready q",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2260,
+    "audit_output": "'Phase122.verifiedRange' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.castCos": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L8",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.castCos {q : ℕ} [NeZero q] (n : ℕ) : Universal.cs ↑n = Real.cos (2 * Real.pi * ↑n / ↑q)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2262,
+    "audit_output": "'Universal.castCos' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.series": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L19",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.series {q : ℕ} [NeZero q] (a : ZMod q) :\n  HasSum (fun n => 1 / ↑n ^ 2 * Universal.cs (↑n * a)) (Real.pi ^ 2 * (1 / 6 - Universal.K a / ↑q ^ 2))",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2264,
+    "audit_output": "'Universal.series' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.allZ": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L42",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.allZ {q : ℕ} [NeZero q] (f : ZMod q → ℝ) : ∑ j ∈ Finset.range q, f ↑j = ∑ j, f j",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2267,
+    "audit_output": "'Universal.allZ' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.sawSub": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L52",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.sawSub {q : ℕ} [NeZero q] (j a : ZMod q) : ↑(j - a).val - ↑j.val = (if j.val < a.val then ↑q else 0) - ↑a.val",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2269,
+    "audit_output": "'Universal.sawSub' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.sample": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L65",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.sample {q : ℕ} [NeZero q] {j m : ℕ} (hj : j < q) (hm : 0 < m) (mq : m < q) (i : ZMod q) :\n  (∑ t ∈ Finset.range m, if Phase122.cell q m j t = i then 1 else 0) = if (↑j - ↑m * i).val < m then 1 else 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2271,
+    "audit_output": "'Universal.sample' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.zeroJump": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L111",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.zeroJump {q : ℕ} [NeZero q] (x : Phase122.Signal q) : ∑ i, Universal.jump x i = 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2274,
+    "audit_output": "'Universal.zeroJump' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.waveId": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L116",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.waveId {q : ℕ} [NeZero q] (x : Phase122.Signal q) {j m : ℕ} (hj : j < q) (hm : 0 < m) (mq : m < q) :\n  Universal.wave x ↑m ↑j = ↑q * Phase122.residual x m j",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2276,
+    "audit_output": "'Universal.waveId' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.normSaw": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L128",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.normSaw {q : ℕ} [NeZero q] (a : ZMod q) : ∑ j, (↑(j - a).val - ↑j.val) ^ 2 = ↑q * Universal.K a",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2279,
+    "audit_output": "'Universal.normSaw' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.normShift": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L147",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.normShift {q : ℕ} [NeZero q] (m i k : ZMod q) :\n  ∑ j, (↑(j - m * k).val - ↑(j - m * i).val) ^ 2 = ↑q * Universal.K (m * (k - i))",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2281,
+    "audit_output": "'Universal.normShift' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.energyId": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L155",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.energyId {q : ℕ} [NeZero q] (y f : Phase122.Signal q) (h : ∑ i, y i = 0) :\n  ∑ i, ∑ k, y i * y k * (f k - f i) ^ 2 = -2 * (∑ i, y i * f i) ^ 2",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2284,
+    "audit_output": "'Universal.energyId' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.profileCorr": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L170",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.profileCorr {q : ℕ} [NeZero q] (x : Phase122.Signal q) (d : ZMod q) :\n  FiniteFrame.profile x d = Universal.corr x 0 - Universal.corr x d",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2287,
+    "audit_output": "'Universal.profileCorr' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.symmetric": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L174",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.symmetric {q : ℕ} [NeZero q] (x : Phase122.Signal q) (d : ZMod q) : Universal.corr x (-d) = Universal.corr x d",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2290,
+    "audit_output": "'Universal.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.lapUnique": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L179",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.lapUnique {q : ℕ} [NeZero q] {x y : Phase122.Signal q} (h : Universal.lap x = Universal.lap y)\n  (z : x 0 = y 0) : x = y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2292,
+    "audit_output": "'Universal.lapUnique' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.reduce": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L204",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.reduce {q : ℕ} [NeZero q] (x f : Phase122.Signal q) :\n  ∑ i, ∑ k, x i * x k * f (k - i) = ∑ d, Universal.corr x d * f d",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2295,
+    "audit_output": "'Universal.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.csNeg": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L221",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.csNeg {q : ℕ} [NeZero q] (a : ZMod q) : Universal.cs (-a) = Universal.cs a",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2298,
+    "audit_output": "'Universal.csNeg' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.prod": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L231",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.prod {q : ℕ} [NeZero q] (a b : ZMod q) :\n  2 * Universal.cs a * Universal.cs b = Universal.cs (a + b) + Universal.cs (a - b)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2300,
+    "audit_output": "'Universal.prod' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.orth": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L245",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.orth {q : ℕ} [NeZero q] (a : ZMod q) : ∑ r, Universal.cs (r * a) = if a = 0 then ↑q else 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2303,
+    "audit_output": "'Universal.orth' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.Jlap": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L276",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.Jlap {q : ℕ} [NeZero q] (x : Phase122.Signal q) : Universal.J x = Universal.lap (FiniteFrame.profile x)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2305,
+    "audit_output": "'Universal.Jlap' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.sumJ": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L291",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.sumJ {q : ℕ} [NeZero q] (x : Phase122.Signal q) : ∑ d, Universal.J x d = 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2307,
+    "audit_output": "'Universal.sumJ' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.raw": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L300",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.raw {q : ℕ} [NeZero q] (x : Phase122.Signal q) (r : Phase122.Row q) :\n  Universal.weightedK x (↑↑r + 1) = -2 * ↑q ^ 2 * Phase122.variance x r",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2309,
+    "audit_output": "'Universal.raw' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.selfDual": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L342",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.selfDual {q : ℕ} [NeZero q] (x : Phase122.Signal q) (a : ZMod q) :\n  2 * Universal.spec (Universal.spec x) a = ↑q * x (-a) + ↑q * x a",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2312,
+    "audit_output": "'Universal.selfDual' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.specUnique": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L360",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.specUnique {q : ℕ} [NeZero q] {x y : Phase122.Signal q} (sx : ∀ (d : ZMod q), x (-d) = x d)\n  (sy : ∀ (d : ZMod q), y (-d) = y d) (e : Universal.spec x = Universal.spec y) : x = y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2315,
+    "audit_output": "'Universal.specUnique' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.dominance": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L375",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.dominance {q : ℕ} (f : ZMod q → ℝ) (m : ZMod q) (z : ℝ) (s : HasSum (Universal.mix f m) z)\n  (h : ∀ (k : ZMod q), |f k| ≤ |f m|) : (2 - Real.pi ^ 2 / 6) * |f m| ≤ |z|",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2318,
+    "audit_output": "'Universal.dominance' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.inject": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L393",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.inject {q : ℕ} [NeZero q] {f g : ZMod q → ℝ} (h : ∀ (m : ZMod q), HasSum (Universal.mix (f - g) m) 0) : f = g",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2321,
+    "audit_output": "'Universal.inject' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.fourier": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L407",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.fourier {q : ℕ} [NeZero q] (x : Phase122.Signal q) (m : ZMod q) :\n  HasSum (Universal.mix (Universal.spec (Universal.J x)) m) (-(Real.pi ^ 2 / ↑q ^ 2) * Universal.weightedK x m)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2323,
+    "audit_output": "'Universal.fourier' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.evenK": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L422",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.evenK {q : ℕ} [NeZero q] (x : Phase122.Signal q) (m : ZMod q) :\n  Universal.weightedK x (-m) = Universal.weightedK x m",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2326,
+    "audit_output": "'Universal.evenK' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.measured": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L434",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.measured {q : ℕ} [NeZero q] {x y : Phase122.Signal q} (eq : Phase122.variance x = Phase122.variance y) :\n  Universal.weightedK x = Universal.weightedK y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2329,
+    "audit_output": "'Universal.measured' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.powers": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L453",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.powers {q : ℕ} [NeZero q] {x y : Phase122.Signal q} (eq : Phase122.variance x = Phase122.variance y) :\n  Universal.spec (Universal.J x) = Universal.spec (Universal.J y)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2332,
+    "audit_output": "'Universal.powers' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.equiv": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L461",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.equiv {q : ℕ} [NeZero q] (x y : Phase122.Signal q) :\n  Phase122.variance x = Phase122.variance y ↔ FiniteFrame.profile x = FiniteFrame.profile y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2335,
+    "audit_output": "'Universal.equiv' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.digits": {
+    "origin": "122/TWO-002 122/TWO-034 122/TWO-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L482",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.digits {q : ℕ} [NeZero q] {B p : ℤ} (b : 1 < B) (mode : p = B * B ∨ 2 < B ∧ p = B * B - 1) {x y : ZMod q → ℤ}\n  (hx : FiniteFrame.legal B x) (hy : FiniteFrame.legal B y)\n  (eq : Phase122.variance (FiniteFrame.fractional B p x) = Phase122.variance (FiniteFrame.fractional B p y)) : x = y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2338,
+    "audit_output": "'Universal.digits' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.collision": {
+    "origin": "122/TWO-002 122/TWO-034 122/TWO-035",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L487",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.collision {q : ℕ} [NeZero q] (hq : 3 ≤ q) (a : ℝ) :\n  ∃ x y,\n    x ≠ y ∧\n      x 0 = a ∧\n        y 0 = a ∧\n          (∀ (i : ZMod q), i ≠ 0 → (x i = 0 ∨ x i = 1) ∧ (y i = 0 ∨ y i = 1)) ∧\n            Phase122.variance x = Phase122.variance y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2342,
+    "audit_output": "'Universal.collision' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.box": {
+    "origin": "122/TWO-002 122/TWO-048",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L493",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.box {n : ℕ} [NeZero (2 * n)] (hn : 0 < n) {R A : ℝ} (hA : (3 * ↑n - 2) * R < |A|) {x y : BoxRecovery.Vec n}\n  (hx : BoxRecovery.inside R x) (hy : BoxRecovery.inside R y)\n  (eq : Phase122.variance (BoxRecovery.circle A x) = Phase122.variance (BoxRecovery.circle A y)) : x = y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2350,
+    "audit_output": "'Universal.box' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.physicalSeries": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L500",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.physicalSeries {q : ℕ} [NeZero q] (x : Phase122.Signal q) (r : Phase122.Row q) :\n  HasSum (Universal.mix (Universal.spec (Universal.J x)) (↑↑r + 1)) (2 * Real.pi ^ 2 * Phase122.variance x r)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2354,
+    "audit_output": "'Universal.physicalSeries' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.spectralGain": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L514",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.spectralGain {q : ℕ} [NeZero q] (x y : Phase122.Signal q) {ε : ℝ} (pos : 0 ≤ ε)\n  (err : ∀ (r : Phase122.Row q), |Phase122.variance x r - Phase122.variance y r| ≤ ε) (k : ZMod q) :\n  |Universal.spec (Universal.J x) k - Universal.spec (Universal.J y) k| ≤ 2 * Real.pi ^ 2 * ε / (2 - Real.pi ^ 2 / 6)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2357,
+    "audit_output": "'Universal.spectralGain' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.jumpGain": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L548",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.jumpGain {q : ℕ} [NeZero q] (x y : Phase122.Signal q) {ε : ℝ} (pos : 0 ≤ ε)\n  (err : ∀ (r : Phase122.Row q), |Phase122.variance x r - Phase122.variance y r| ≤ ε) (d : ZMod q) :\n  |Universal.J x d - Universal.J y d| ≤ 2 * Real.pi ^ 2 * ε / (2 - Real.pi ^ 2 / 6)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2361,
+    "audit_output": "'Universal.jumpGain' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.rate": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L575",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.rate : 0 ≤ Universal.rho ∧ Universal.rho < 1",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2365,
+    "audit_output": "'Universal.rate' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.tailSum": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L579",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.tailSum {q : ℕ} [NeZero q] (f : Phase122.Signal q) (m : ZMod q) :\n  HasSum (fun n => Universal.mix f m (n + 2)) (Universal.tailOp f m)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2367,
+    "audit_output": "'Universal.tailSum' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.tailLip": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L588",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.tailLip {q : ℕ} [NeZero q] (f g : Phase122.Signal q) {B : ℝ} (h : ∀ (k : ZMod q), |f k - g k| ≤ B)\n  (m : ZMod q) : |Universal.tailOp f m - Universal.tailOp g m| ≤ Universal.rho * B",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2370,
+    "audit_output": "'Universal.tailLip' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.entryEq": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L607",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.entryEq {q : ℕ} [NeZero q] (x : Phase122.Signal q) (d : ℕ) (h : d ≤ q / 2) :\n  Universal.entry (Phase122.variance x) d = -(Real.pi ^ 2 / ↑q ^ 2) * Universal.weightedK x ↑d",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2373,
+    "audit_output": "'Universal.entryEq' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.liftEq": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L620",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.liftEq {q : ℕ} [NeZero q] (x : Phase122.Signal q) (m : ZMod q) :\n  Universal.liftV (Phase122.variance x) m = -(Real.pi ^ 2 / ↑q ^ 2) * Universal.weightedK x m",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2376,
+    "audit_output": "'Universal.liftEq' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.fixed": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L633",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.fixed {q : ℕ} [NeZero q] (x : Phase122.Signal q) (m : ZMod q) :\n  Universal.spec (Universal.J x) m =\n    Universal.liftV (Phase122.variance x) m - Universal.tailOp (Universal.spec (Universal.J x)) m",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2379,
+    "audit_output": "'Universal.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.geometric": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L641",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.geometric {q : ℕ} [NeZero q] (x : Phase122.Signal q) {B : ℝ}\n  (h : ∀ (k : ZMod q), |Universal.spec (Universal.J x) k| ≤ B) (n : ℕ) (m : ZMod q) :\n  |Universal.iterateV (Phase122.variance x) n m - Universal.spec (Universal.J x) m| ≤ Universal.rho ^ n * B",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2383,
+    "audit_output": "'Universal.geometric' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.converges": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L649",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation",
+      "Stability"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.converges {q : ℕ} [NeZero q] (x : Phase122.Signal q) (m : ZMod q) :\n  Filter.Tendsto (fun n => Universal.iterateV (Phase122.variance x) n m) Filter.atTop\n    (nhds (Universal.spec (Universal.J x) m))",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2387,
+    "audit_output": "'Universal.converges' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.decodeJump": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L662",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.decodeJump {q : ℕ} [NeZero q] (x : Phase122.Signal q) :\n  Universal.decodedJ (Phase122.variance x) = Universal.J x",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2391,
+    "audit_output": "'Universal.decodeJump' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Universal.decodeProfile": {
+    "origin": "122/TWO-002",
+    "description": "../LM15/../LM14/../LM13/../LM12/../LM11D/LM11D.lean#L677",
+    "group": "LM11D-LM11D",
+    "objects": [
+      "Reconstruction",
+      "Observation"
+    ],
+    "module": "LM11D",
+    "original": "../../GEN7/Run_122/duck_run_20261231T040120Z/peers/TWO/REPORT.md#L86",
+    "signature": "Universal.decodeProfile {q : ℕ} [NeZero q] (x : Phase122.Signal q) (n : ℕ) :\n  Universal.decodedD (Phase122.variance x) n = FiniteFrame.profile x ↑n",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 2394,
+    "audit_output": "'Universal.decodeProfile' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  }
+}

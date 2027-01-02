@@ -1,0 +1,16 @@
+THREE-001	checked	REPORT.md:1-7	Three-row tree uses supplied flags and four dev rows. Interventions concern prompts only.	audit.log trees and panels, REPORT.md synthesis
+THREE-002	checked	REPORT.md:9-13, corpus.jsonl, specialist.py:parse	Disjoint family split shares delete suffix and parser cards. Pilot exclusion concerns fit.	audit.log split counts, REPORT.md design
+THREE-003	checked	REPORT.md:15-23, check.py, scores.json	Direct denominator eight, four parsed modes sixteen. Context supplied after parsing.	audit.log means and counts, REPORT.md accounting
+THREE-004	checked	REPORT.md:25-27, repair_cases.jsonl, v2.py	Post-exposure named binding repairs three wrong and eight withheld errors.	audit.log repair_cases 9 to 20
+THREE-005	checked	REPORT.md:29-33, stress.jsonl, summarize.py	Extra operands accept either nonexecution action. CART reuses v1 flags.	audit.log stress, REPORT.md scoring
+THREE-006	checked	REPORT.md:35-37, ablate.py, ThreeRows.json	Ablations remove train states only, preserve four development examples.	audit.log feature counts
+THREE-007	checked	REPORT.md:39-43, gates.py, gates.log	Three necessary cells for antitone policy, separate from native depth selection.	audit.log named returns, LEAN_INDEX.md witnesses
+THREE-008	checked	REPORT.md:45-51, scope.jsonl, packets.py, validator.jsonl	Known prose repair and strict authored comparisons against gold.	audit.log scope and validator, REPORT.md teacher
+THREE-009	checked	REPORT.md:53-57, bounded.py, bound.jsonl	Full match removes 14 wrong proposals at four polite declines.	audit.log bound by source
+THREE-010	checked	REPORT.md:59-63, budget.py, budget.jsonl, teacher.sha256	No BOS body totals from retained counts. Separate DNS and vocabulary failures.	audit.log full through answer, REPORT.md teacher
+THREE-011	checked	REPORT.md:66-89, prospective.jsonl, q3_*.json, review0.json, review1.json	Oracle card and greedy decoding. Raw replies compared with corpus and Lab expressions.	audit.log card/demo and lab.log, REPORT.md panel
+THREE-012	checked	REPORT.md:90-101, salvage.py, salvage.log	Modal cell bounds sharp by independent choice. Unseen transfer separate.	audit.log ceilings and bar counts, LEAN_INDEX.md
+THREE-013	checked	REPORT.md:102-111, dispatch.py:route, dispatch.jsonl	Stateless strict grammar, full resubmission. One site declined even though accepted by Lab.	audit.log dispatch OK, lab.log actual returns
+THREE-014	checked	REPORT.md:112-117, counter_plan.jsonl, cf_*.json	First example question and answer jointly changed, third intact.	audit.py cf byte assertions, audit.log and lab.log 251/590
+THREE-015	corrected	REPORT.md:118-133 especially L129, q3_period2_1.json:30-32, order_*.json	Execute-first wrong valid 7/8 replaces 8/8. Period has extra argument and zero width.	audit.log demo badvalid, lab.log ValueError, REPORT.md panel
+THREE-016	checked	REPORT.md:134-140, ../FOUR/fraction_returns.jsonl, replay.py, replay.txt	Independent missing fraction trial, replay transcript and 52 normalized text bindings. Teacher gain open.	audit.log missing_* and audit.py token checks, UPDATE_INDEX.md

@@ -1,0 +1,1168 @@
+{
+  "LMScan.noise": {
+    "origin": "116/FOUR-240",
+    "description": "Exact bounds on delta for every natural q at least two.",
+    "group": "Scan",
+    "objects": [
+      "Complexity",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "LMScan.noise (q : ℕ) (hq : 2 ≤ q) : 16 * LMScan.delta q < 942 / 1000 ∧ (30 * LMScan.delta q) ^ 2 / 2 < 156 / 100",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 57,
+    "audit_output": "'LMScan.noise' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LMScan.cost": {
+    "origin": "116/FOUR-240",
+    "description": "Uniform squared costs on a subset give a cardinality inequality.",
+    "group": "Scan",
+    "objects": [
+      "Complexity",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "LMScan.cost.{u_1} {ι : Type u_1} (s t : Finset ι) (e : ι → ℚ) (c : ℚ) (sub : t ⊆ s) (pay : ∀ i ∈ t, c ≤ e i ^ 2) :\n  ↑t.card * c ≤ ∑ i ∈ s, e i ^ 2",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 59,
+    "audit_output": "'LMScan.cost' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LMScan.counts": {
+    "origin": "116/FOUR-240",
+    "description": "Six changes and 463 eligible sites from cost lower bounds and a strict energy budget.",
+    "group": "Scan",
+    "objects": [
+      "Complexity",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "LMScan.counts.{u_1} {ι : Type u_1} (s changed eligible : Finset ι) (e : ι → ℚ) (hc : changed ⊆ s) (he : eligible ⊆ s)\n  (miss : ∀ i ∈ changed, 1 / 2 ≤ |e i|) (near : ∀ i ∈ eligible, 58 / 1000 ≤ |e i|)\n  (budget : ∑ i ∈ s, e i ^ 2 < 156 / 100) : changed.card ≤ 6 ∧ eligible.card ≤ 463",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 62,
+    "audit_output": "'LMScan.counts' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LMScan.other_neighbor": {
+    "origin": "116/FOUR-240",
+    "description": "A changed integer is adjacent and its nearest distance exceeds 0.058.",
+    "group": "Scan",
+    "objects": [
+      "Complexity",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "LMScan.other_neighbor (z r : ℤ) (x : ℚ) (diff : z ≠ r) (close : |x - ↑z| < 942 / 1000) (nearest : |x - ↑r| ≤ |x - ↑z|) :\n  |z - r| = 1 ∧ 1 / 2 ≤ |x - ↑z| ∧ 58 / 1000 < |x - ↑r|",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 66,
+    "audit_output": "'LMScan.other_neighbor' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LMScan.scan": {
+    "origin": "116/FOUR-240",
+    "description": "Conditional finite-set bounds from pointwise and unweighted squared errors for rational estimates.",
+    "group": "Scan",
+    "objects": [
+      "Complexity",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "LMScan.scan.{u_1} {ι : Type u_1} (q : ℕ) (hq : 2 ≤ q) (s : Finset ι) (z r : ι → ℤ) (x : ι → ℚ)\n  (point : ∀ i ∈ s, |x i - ↑(z i)| ≤ 16 * LMScan.delta q)\n  (energy : ∑ i ∈ s, (x i - ↑(z i)) ^ 2 ≤ (30 * LMScan.delta q) ^ 2 / 2)\n  (nearest : ∀ i ∈ s, |x i - ↑(r i)| ≤ |x i - ↑(z i)|) :\n  {i ∈ s | z i ≠ r i}.card ≤ 6 ∧\n    {i ∈ s | 58 / 1000 < |x i - ↑(r i)|}.card ≤ 463 ∧ ∀ i ∈ s, z i ≠ r i → |z i - r i| = 1 ∧ 58 / 1000 < |x i - ↑(r i)|",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 69,
+    "audit_output": "'LMScan.scan' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LMScan.fixed": {
+    "origin": "116/FOUR-240",
+    "description": "A fixed site with the half-size error estimate cannot change.",
+    "group": "Scan",
+    "objects": [
+      "Complexity",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "LMScan.fixed (q : ℕ) (hq : 2 ≤ q) (z r : ℤ) (x : ℚ) (bound : |x - ↑z| ≤ 8 * LMScan.delta q)\n  (nearest : |x - ↑r| ≤ |x - ↑z|) : z = r",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 76,
+    "audit_output": "'LMScan.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LMScan.separate": {
+    "origin": "116/FOUR-243",
+    "description": "Strict radius separates a pair at distance at least 2/17.",
+    "group": "Scan",
+    "objects": [
+      "Complexity",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "LMScan.separate (x y obs : ℚ) (gap : 2 / 17 ≤ |x - y|) (hx : |x - obs| < 1 / 17) : 1 / 17 ≤ |y - obs|",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 79,
+    "audit_output": "'LMScan.separate' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LMScan.midpoint": {
+    "origin": "116/FOUR-243",
+    "description": "At inclusive radius a midpoint is compatible with both scalar predictions.",
+    "group": "Scan",
+    "objects": [
+      "Complexity",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "LMScan.midpoint : 2 / 17 ≤ |0 - 2 / 17| ∧ |0 - 1 / 17| ≤ 1 / 17 ∧ |2 / 17 - 1 / 17| ≤ 1 / 17",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 81,
+    "audit_output": "'LMScan.midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LMScan.tournament": {
+    "origin": "116/FOUR-243",
+    "description": "Pairwise selection preserves the true candidate through the whole list given separating readings and strict input accuracy.",
+    "group": "Scan",
+    "objects": [
+      "Complexity",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "LMScan.tournament.{u_1} {ι : Type u_1} {α : Type} (predict : α → ι → ℚ) (obs : ι → ℚ) (pick : α → α → ι)\n  (gap : ∀ (a b : α), a ≠ b → 2 / 17 ≤ |predict a (pick a b) - predict b (pick a b)|) (target : α)\n  (ok : ∀ (i : ι), |predict target i - obs i| < 1 / 17) (xs : List α) (a : α) (mem : target ∈ a :: xs) :\n  List.foldl (LMScan.duel predict obs pick) a xs = target",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 83,
+    "audit_output": "'LMScan.tournament' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LMScan.debits": {
+    "origin": "116/FOUR-241",
+    "description": "Both integer bucket charges lower-bound their real costs for rational distances. A flip costs at least 2500.",
+    "group": "Scan",
+    "objects": [
+      "Complexity",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "LMScan.debits (j : ℕ) (hj : 58 ≤ j) (hi : j ≤ 499) (t : ℚ) (l : ↑j / 1000 ≤ t) (u : t ≤ (↑j + 1) / 1000) :\n  ↑(LMScan.keep j) ≤ 10000 * t ^ 2 ∧ ↑(LMScan.flip j) ≤ 10000 * (1 - t) ^ 2 ∧ 2500 ≤ LMScan.flip j",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 88,
+    "audit_output": "'LMScan.debits' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LMScan.envelope": {
+    "origin": "116/FOUR-241",
+    "description": "For sorted buckets and signed demand, a table satisfying the stated inequalities bounds the feasible leaves. Numerical table verification separate.",
+    "group": "Scan",
+    "objects": [
+      "Complexity",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "LMScan.envelope (B : ℕ → ℤ → ℤ → ℕ) (stop : ∀ (m : ℕ) (s : ℤ), 0 ≤ s → 1 ≤ B m s 0)\n  (branch :\n    ∀ (m j : ℕ),\n      58 ≤ j →\n        j ≤ m →\n          ∀ (s d : ℤ),\n            B j (s - LMScan.keep j) d + max (B j (s - LMScan.flip j) (d + 1)) (B j (s - LMScan.flip j) (d - 1)) ≤\n              B m s d)\n  {m : ℕ} {xs : List (ℕ × ℤ)} (h : LMScan.Ordered m xs) (s d : ℤ) : LMScan.ways xs s d ≤ B m s d",
+    "axioms": [
+      "propext"
+    ],
+    "line": 91,
+    "audit_output": "'LMScan.envelope' depends on axioms: [propext]"
+  },
+  "LM119.cyclic_sum": {
+    "origin": "116S/S-THREE-001",
+    "description": "Signed mode sum over a primitive root.",
+    "group": "Observation",
+    "objects": [
+      "Geometry",
+      "Observation",
+      "Reconstruction"
+    ],
+    "module": "LM10",
+    "signature": "LM119.cyclic_sum {N : ℕ} {z : ℂ} (hz : IsPrimitiveRoot z N) (k : ℤ) :\n  ∑ j ∈ Finset.range N, (z ^ k) ^ j = if ↑N ∣ k then ↑N else 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 118,
+    "audit_output": "'LM119.cyclic_sum' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM119.short_block": {
+    "origin": "116S/S-THREE-001",
+    "description": "Short signed Fourier support isolates the constant term.",
+    "group": "Observation",
+    "objects": [
+      "Geometry",
+      "Observation",
+      "Reconstruction"
+    ],
+    "module": "LM10",
+    "signature": "LM119.short_block {N : ℕ} {z : ℂ} (hz : IsPrimitiveRoot z N) (s : Finset ℤ) (h : ∀ k ∈ s, k.natAbs < N) (c : ℤ → ℂ)\n  (phase : ℂ) : ∑ j ∈ Finset.range N, ∑ k ∈ s, c k * phase ^ k * (z ^ k) ^ j = if 0 ∈ s then c 0 * ↑N else 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 121,
+    "audit_output": "'LM119.short_block' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Catchup.tail_unique": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Bounded null sequences vanish under the stated harmonic tail condition.",
+    "group": "ClockRate",
+    "objects": [
+      "Arithmetic",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Catchup.tail_unique (d : ℕ → ℝ) (B : ℝ) (hb : ∀ (k : ℕ), |d k| ≤ B)\n  (tail : ∀ (b : ℝ), (∀ (k : ℕ), |d k| ≤ b) → ∀ (k : ℕ), |d k| ≤ b / 2) (k : ℕ) : d k = 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 124,
+    "audit_output": "'Catchup.tail_unique' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Catchup.harmonic_unique": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Bounded null sequences vanish under the stated harmonic tail condition.",
+    "group": "ClockRate",
+    "objects": [
+      "Arithmetic",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Catchup.harmonic_unique (d w : ℕ → ℝ) (B : ℝ) (hb : ∀ (k : ℕ), |d k| ≤ B) (hw : Summable fun j => |w j|)\n  (small : ∑' (j : ℕ), |w j| ≤ 1 / 2) (zero : ∀ (k : ℕ), HasSum (fun j => w j * d (k * (2 * j + 3))) (-d k)) (k : ℕ) :\n  d k = 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 127,
+    "audit_output": "'Catchup.harmonic_unique' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Catchup.odd_bound": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Derived stability of bounded coefficient differences under odd inverse-square domination. Scaled residual bound ε implies 4ε/3. Fourier model derivation separate.",
+    "group": "ClockRate",
+    "objects": [
+      "Arithmetic",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Catchup.odd_bound (w : ℕ → ℝ) (hw : ∀ (j : ℕ), |w j| ≤ 1 / (2 * ↑j + 3) ^ 2) :\n  (Summable fun j => |w j|) ∧ ∑' (j : ℕ), |w j| ≤ 1 / 4",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 131,
+    "audit_output": "'Catchup.odd_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Catchup.stable": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Derived stability of bounded coefficient differences under odd inverse-square domination. Scaled residual bound ε implies 4ε/3. Fourier model derivation separate.",
+    "group": "ClockRate",
+    "objects": [
+      "Arithmetic",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Catchup.stable (d w : ℕ → ℝ) (B ε : ℝ) (hb : ∀ (k : ℕ), |d k| ≤ B) (hw : ∀ (j : ℕ), |w j| ≤ 1 / (2 * ↑j + 3) ^ 2)\n  (err : ∀ (k : ℕ), |d k + ∑' (j : ℕ), w j * d (k * (2 * j + 3))| ≤ ε) (k : ℕ) : |d k| ≤ 4 * ε / 3",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 134,
+    "audit_output": "'Catchup.stable' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Catchup.worst_noise": {
+    "origin": "116R/R-ONE-314",
+    "description": "Worst scan noise at q=2 and rational error bounds only.",
+    "group": "Arithmetic",
+    "objects": [
+      "Arithmetic",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Catchup.worst_noise (q : ℕ) (hq : 2 ≤ q) : LMScan.delta q ≤ LMScan.delta 2",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 137,
+    "audit_output": "'Catchup.worst_noise' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Catchup.error_budget": {
+    "origin": "116R/R-ONE-314",
+    "description": "Worst scan noise at q=2 and rational error bounds only.",
+    "group": "Arithmetic",
+    "objects": [
+      "Arithmetic",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Catchup.error_budget (q : ℕ) (hq : 2 ≤ q) : 16 * LMScan.delta q < 942 / 1000 ∧ 450 * LMScan.delta q ^ 2 < 156 / 100",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 139,
+    "audit_output": "'Catchup.error_budget' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Catchup.blind": {
+    "origin": "115/ONE-108 115R/R-THREE-026 116S/S-THREE-001",
+    "description": "Phase blindness and exact first boundary difference for specified modes and equal edge amplitudes. Physical sensor expansion separate.",
+    "group": "Observation119",
+    "objects": [
+      "Calibration",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Catchup.blind {N : ℕ} {z : ℂ} (hz : IsPrimitiveRoot z N) (s : Finset ℤ) (h : ∀ k ∈ s, k.natAbs < N) (c : ℤ → ℂ)\n  (u v : ℂ) : Catchup.observe N z s c u = Catchup.observe N z s c v",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 189,
+    "audit_output": "'Catchup.blind' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Catchup.half_turn": {
+    "origin": "115/ONE-108 115R/R-THREE-026 116S/S-THREE-001",
+    "description": "Phase blindness and exact first boundary difference for specified modes and equal edge amplitudes. Physical sensor expansion separate.",
+    "group": "Observation119",
+    "objects": [
+      "Calibration",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Catchup.half_turn {N : ℕ} {z : ℂ} (hz : IsPrimitiveRoot z N) (u b : ℂ) (hu : u ^ N = -1) :\n  Catchup.edge N z 1 b - Catchup.edge N z u b = 4 * ↑N * b",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 192,
+    "audit_output": "'Catchup.half_turn' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Catchup.onset": {
+    "origin": "115/ONE-108 115R/R-THREE-026 116S/S-THREE-001",
+    "description": "Phase blindness and exact first boundary difference for specified modes and equal edge amplitudes. Physical sensor expansion separate.",
+    "group": "Observation119",
+    "objects": [
+      "Calibration",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Catchup.onset {N : ℕ} {z : ℂ} (hz : IsPrimitiveRoot z N) (s : Finset ℤ) (h : ∀ k ∈ s, k.natAbs < N) (c : ℤ → ℂ)\n  (u b : ℂ) (hu : u ^ N = -1) :\n  Catchup.observe N z s c 1 + Catchup.edge N z 1 b - (Catchup.observe N z s c u + Catchup.edge N z u b) = 4 * ↑N * b",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 195,
+    "audit_output": "'Catchup.onset' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Catchup.pivot": {
+    "origin": "116/TWO-76 116/TWO-77",
+    "description": "Unique four-rational pivot solution and exact two probability coefficients given the linear model.",
+    "group": "Observation119",
+    "objects": [
+      "Calibration",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Catchup.pivot (a b c d : ℚ) :\n  4 * a + 11 * b + 4 * c = 2 ∧ a + 4 * b + 4 * d = 0 ∧ 2 * a + 2 * c + 11 * d = -6 / 7 ∧ 2 * b + c + 2 * d = 4 / 7 ↔\n    a = -64 / 175 ∧ b = 334 / 1925 ∧ c = 68 / 175 ∧ d = -158 / 1925",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 199,
+    "audit_output": "'Catchup.pivot' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Catchup.probability": {
+    "origin": "116/TWO-76 116/TWO-77",
+    "description": "Unique four-rational pivot solution and exact two probability coefficients given the linear model.",
+    "group": "Observation119",
+    "objects": [
+      "Calibration",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Catchup.probability (a b c d : ℚ)\n  (h :\n    4 * a + 11 * b + 4 * c = 2 ∧ a + 4 * b + 4 * d = 0 ∧ 2 * a + 2 * c + 11 * d = -6 / 7 ∧ 2 * b + c + 2 * d = 4 / 7) :\n  a + 2 * c = 72 / 175 ∧ b + 2 * d = 18 / 1925",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 203,
+    "audit_output": "'Catchup.probability' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Catchup.no_atom": {
+    "origin": "116/TWO-69",
+    "description": "Nonnegative mass satisfying the two-step inequality vanishes. Derivation of inequality separate.",
+    "group": "Observation119",
+    "objects": [
+      "Calibration",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Catchup.no_atom (m : ℝ) (hm : 0 ≤ m) (h : m ≤ 28 / (2 + √11) ^ 2 * m) : m = 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 208,
+    "audit_output": "'Catchup.no_atom' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Quarter.full": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Triangular Fourier expansion",
+    "group": "LM07",
+    "objects": [
+      "Geometry",
+      "Reconstruction",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Quarter.full (x : ℝ) (a : 0 ≤ x) (b : x ≤ 1) : HasSum (fun n => Quarter.wave n x) (Real.pi ^ 2 * (x ^ 2 - x + 1 / 6))",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1076,
+    "audit_output": "'Quarter.full' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Quarter.firstHalf": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Triangular Fourier expansion",
+    "group": "LM07",
+    "objects": [
+      "Geometry",
+      "Reconstruction",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Quarter.firstHalf (x : ℝ) (a : 0 ≤ x) (b : x ≤ 1 / 2) :\n  HasSum (fun j => Quarter.wave (2 * j + 1) x) (Real.pi ^ 2 / 4 * (1 - 2 * x - 1 / 2))",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1078,
+    "audit_output": "'Quarter.firstHalf' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Quarter.reflect": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Triangular Fourier expansion",
+    "group": "LM07",
+    "objects": [
+      "Geometry",
+      "Reconstruction",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Quarter.reflect (n : ℕ) (x : ℝ) : Quarter.wave n (Quarter.dist x) = Quarter.wave n x",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1081,
+    "audit_output": "'Quarter.reflect' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Quarter.series": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Triangular Fourier expansion",
+    "group": "LM07",
+    "objects": [
+      "Geometry",
+      "Reconstruction",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Quarter.series (x : ℝ) : HasSum (fun j => Quarter.wave (2 * j + 1) x) (Real.pi ^ 2 / 4 * (Quarter.h x - 1 / 2))",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1083,
+    "audit_output": "'Quarter.series' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Quarter.bounds": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Integrated readings",
+    "group": "LM07",
+    "objects": [
+      "Geometry",
+      "Reconstruction",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Quarter.bounds (x : ℝ) : 0 ≤ Quarter.h x ∧ Quarter.h x ≤ 1",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1085,
+    "audit_output": "'Quarter.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Quarter.int_h": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Integrated readings",
+    "group": "LM07",
+    "objects": [
+      "Geometry",
+      "Reconstruction",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Quarter.int_h (μ : MeasureTheory.Measure ℝ) [MeasureTheory.IsProbabilityMeasure μ] (k : ℕ) (δ : ℝ) :\n  MeasureTheory.Integrable (fun x => Quarter.h (↑k * x + δ)) μ",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1087,
+    "audit_output": "'Quarter.int_h' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Quarter.average": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Integrated readings",
+    "group": "LM07",
+    "objects": [
+      "Geometry",
+      "Reconstruction",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Quarter.average (μ : MeasureTheory.Measure ℝ) [MeasureTheory.IsProbabilityMeasure μ] (k : ℕ) (δ : ℝ) :\n  HasSum (fun j => ∫ (x : ℝ), Quarter.wave (2 * j + 1) (↑k * x + δ) ∂μ) (Real.pi ^ 2 / 4 * (Quarter.prob μ k δ - 1 / 2))",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1090,
+    "audit_output": "'Quarter.average' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Quarter.aligned": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Integrated readings",
+    "group": "LM07",
+    "objects": [
+      "Geometry",
+      "Reconstruction",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Quarter.aligned (μ : MeasureTheory.Measure ℝ) [MeasureTheory.IsProbabilityMeasure μ] (k : ℕ) :\n  HasSum (fun j => Quarter.weight j * Quarter.C μ (k * (2 * j + 1))) (Real.pi ^ 2 / 4 * (Quarter.prob μ k 0 - 1 / 2))",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1093,
+    "audit_output": "'Quarter.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Quarter.phase": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Integrated readings",
+    "group": "LM07",
+    "objects": [
+      "Geometry",
+      "Reconstruction",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Quarter.phase (k j : ℕ) (x : ℝ) :\n  Real.cos (2 * Real.pi * (2 * ↑j + 1) * (↑k * x + 1 / 4)) =\n    (-1) ^ j * -Real.sin (2 * Real.pi * (↑k * (2 * ↑j + 1)) * x)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1096,
+    "audit_output": "'Quarter.phase' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Quarter.offset": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Integrated readings",
+    "group": "LM07",
+    "objects": [
+      "Geometry",
+      "Reconstruction",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Quarter.offset (μ : MeasureTheory.Measure ℝ) [MeasureTheory.IsProbabilityMeasure μ] (k : ℕ) :\n  HasSum (fun j => (-1) ^ j * Quarter.weight j * Quarter.S μ (k * (2 * j + 1)))\n    (Real.pi ^ 2 / 4 * (1 / 2 - Quarter.prob μ k (1 / 4)))",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1100,
+    "audit_output": "'Quarter.offset' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Quarter.rotate": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Half-label geometry",
+    "group": "LM07",
+    "objects": [
+      "Geometry",
+      "Reconstruction",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Quarter.rotate (v d : ℝ) (a : 0 ≤ v) (b : v < 1) :\n  Int.fract (v + d) = if v + Int.fract d < 1 then v + Int.fract d else v + Int.fract d - 1",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1104,
+    "audit_output": "'Quarter.rotate' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Quarter.low": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Half-label geometry",
+    "group": "LM07",
+    "objects": [
+      "Geometry",
+      "Reconstruction",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Quarter.low (d : ℝ) (h : Int.fract d ≤ 1 / 2) :\n  Quarter.agreeSet d = Set.Ico 0 (1 / 2 - Int.fract d) ∪ Set.Ico (1 / 2) (1 - Int.fract d)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1107,
+    "audit_output": "'Quarter.low' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Quarter.high": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Half-label geometry",
+    "group": "LM07",
+    "objects": [
+      "Geometry",
+      "Reconstruction",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Quarter.high (d : ℝ) (h : 1 / 2 ≤ Int.fract d) :\n  Quarter.agreeSet d = Set.Ico (1 - Int.fract d) (1 / 2) ∪ Set.Ico (3 / 2 - Int.fract d) 1",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1110,
+    "audit_output": "'Quarter.high' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Quarter.length_union": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Half-label geometry",
+    "group": "LM07",
+    "objects": [
+      "Geometry",
+      "Reconstruction",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Quarter.length_union (a b c d : ℝ) (u : a ≤ b) (v : b ≤ c) (w : c ≤ d) :\n  MeasureTheory.volume.real (Set.Ico a b ∪ Set.Ico c d) = b - a + (d - c)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1113,
+    "audit_output": "'Quarter.length_union' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Quarter.agreement": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Half-label geometry",
+    "group": "LM07",
+    "objects": [
+      "Geometry",
+      "Reconstruction",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Quarter.agreement (d : ℝ) : MeasureTheory.volume.real (Quarter.agreeSet d) = Quarter.h d",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1116,
+    "audit_output": "'Quarter.agreement' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Quarter.observation": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Half-label geometry",
+    "group": "LM07",
+    "objects": [
+      "Geometry",
+      "Reconstruction",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Quarter.observation (μ : MeasureTheory.Measure ℝ) (k : ℕ) (δ : ℝ) :\n  ∫ (u : ℝ), MeasureTheory.volume.real (Quarter.agreeSet (↑k * u + δ)) ∂μ = Quarter.prob μ k δ",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1118,
+    "audit_output": "'Quarter.observation' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Quarter.invert": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Uniform moment stability",
+    "group": "LM07",
+    "objects": [
+      "Geometry",
+      "Reconstruction",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Quarter.invert (x y w p q : ℕ → ℝ) (ε : ℝ) (hx : ∀ (k : ℕ), |x k| ≤ 1) (hy : ∀ (k : ℕ), |y k| ≤ 1) (w0 : w 0 = 1)\n  (hw : ∀ (j : ℕ), |w j| ≤ Quarter.weight j) (a : ∀ (k : ℕ), HasSum (fun j => w j * x (k * (2 * j + 1))) (p k))\n  (b : ∀ (k : ℕ), HasSum (fun j => w j * y (k * (2 * j + 1))) (q k)) (noise : ∀ (k : ℕ), |p k - q k| ≤ ε) (k : ℕ) :\n  |x k - y k| ≤ 4 * ε / 3",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1121,
+    "audit_output": "'Quarter.invert' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Quarter.C_bound": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Uniform moment stability",
+    "group": "LM07",
+    "objects": [
+      "Geometry",
+      "Reconstruction",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Quarter.C_bound (μ : MeasureTheory.Measure ℝ) [MeasureTheory.IsProbabilityMeasure μ] (k : ℕ) : |Quarter.C μ k| ≤ 1",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1126,
+    "audit_output": "'Quarter.C_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Quarter.S_bound": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Uniform moment stability",
+    "group": "LM07",
+    "objects": [
+      "Geometry",
+      "Reconstruction",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Quarter.S_bound (μ : MeasureTheory.Measure ℝ) [MeasureTheory.IsProbabilityMeasure μ] (k : ℕ) : |Quarter.S μ k| ≤ 1",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1128,
+    "audit_output": "'Quarter.S_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Quarter.stable_C": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Uniform moment stability",
+    "group": "LM07",
+    "objects": [
+      "Geometry",
+      "Reconstruction",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Quarter.stable_C (μ ν : MeasureTheory.Measure ℝ) [MeasureTheory.IsProbabilityMeasure μ]\n  [MeasureTheory.IsProbabilityMeasure ν] (ε : ℝ) (err : ∀ (k : ℕ), |Quarter.prob μ k 0 - Quarter.prob ν k 0| ≤ ε)\n  (k : ℕ) : |Quarter.C μ k - Quarter.C ν k| ≤ Real.pi ^ 2 * ε / 3",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1130,
+    "audit_output": "'Quarter.stable_C' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Quarter.stable_S": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Uniform moment stability",
+    "group": "LM07",
+    "objects": [
+      "Geometry",
+      "Reconstruction",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Quarter.stable_S (μ ν : MeasureTheory.Measure ℝ) [MeasureTheory.IsProbabilityMeasure μ]\n  [MeasureTheory.IsProbabilityMeasure ν] (ε : ℝ)\n  (err : ∀ (k : ℕ), |Quarter.prob μ k (1 / 4) - Quarter.prob ν k (1 / 4)| ≤ ε) (k : ℕ) :\n  |Quarter.S μ k - Quarter.S ν k| ≤ Real.pi ^ 2 * ε / 3",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1134,
+    "audit_output": "'Quarter.stable_S' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Quarter.wrap_cont": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Probability law modulo one",
+    "group": "LM07",
+    "objects": [
+      "Geometry",
+      "Reconstruction",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Quarter.wrap_cont : Continuous Quarter.wrap",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1139,
+    "audit_output": "'Quarter.wrap_cont' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Quarter.integ": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Probability law modulo one",
+    "group": "LM07",
+    "objects": [
+      "Geometry",
+      "Reconstruction",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Quarter.integ {E : Type} [NormedAddCommGroup E] [SecondCountableTopology E] {X : Type} [TopologicalSpace X]\n  [MeasurableSpace X] [OpensMeasurableSpace X] (μ : MeasureTheory.Measure X) [MeasureTheory.IsFiniteMeasure μ]\n  (f : X → E) (hf : Continuous f) (c : ℝ) (b : ∀ (x : X), ‖f x‖ ≤ c) : MeasureTheory.Integrable f μ",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1141,
+    "audit_output": "'Quarter.integ' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Quarter.unique": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Probability law modulo one",
+    "group": "LM07",
+    "objects": [
+      "Geometry",
+      "Reconstruction",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Quarter.unique (μ ν : MeasureTheory.Measure Quarter.Turn) [MeasureTheory.IsProbabilityMeasure μ]\n  [MeasureTheory.IsProbabilityMeasure ν]\n  (eq : ∀ (n : ℤ), (Quarter.avg μ) (AddCircle.fourier n) = (Quarter.avg ν) (AddCircle.fourier n)) : μ = ν",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1145,
+    "audit_output": "'Quarter.unique' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Quarter.coeff": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Probability law modulo one",
+    "group": "LM07",
+    "objects": [
+      "Geometry",
+      "Reconstruction",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Quarter.coeff (μ : MeasureTheory.Measure ℝ) [MeasureTheory.IsProbabilityMeasure μ] (n : ℕ) :\n  (Quarter.avg (MeasureTheory.Measure.map Quarter.wrap μ)) (AddCircle.fourier ↑n) =\n    ↑(Quarter.C μ n) + ↑(Quarter.S μ n) * Complex.I",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1149,
+    "audit_output": "'Quarter.coeff' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Quarter.identify": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Probability law modulo one",
+    "group": "LM07",
+    "objects": [
+      "Geometry",
+      "Reconstruction",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Quarter.identify (μ ν : MeasureTheory.Measure ℝ) [MeasureTheory.IsProbabilityMeasure μ]\n  [MeasureTheory.IsProbabilityMeasure ν] (a : ∀ (k : ℕ), Quarter.prob μ k 0 = Quarter.prob ν k 0)\n  (b : ∀ (k : ℕ), Quarter.prob μ k (1 / 4) = Quarter.prob ν k (1 / 4)) :\n  MeasureTheory.Measure.map Quarter.wrap μ = MeasureTheory.Measure.map Quarter.wrap ν",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1153,
+    "audit_output": "'Quarter.identify' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Quarter.recovery": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Probability law modulo one",
+    "group": "LM07",
+    "objects": [
+      "Geometry",
+      "Reconstruction",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Quarter.recovery (μ ν : MeasureTheory.Measure ℝ) [MeasureTheory.IsProbabilityMeasure μ]\n  [MeasureTheory.IsProbabilityMeasure ν]\n  (a :\n    ∀ (k : ℕ),\n      0 < k →\n        ∀ (δ : ℝ),\n          δ = 0 ∨ δ = 1 / 4 →\n            ∫ (u : ℝ), MeasureTheory.volume.real (Quarter.agreeSet (↑k * u + δ)) ∂μ =\n              ∫ (u : ℝ), MeasureTheory.volume.real (Quarter.agreeSet (↑k * u + δ)) ∂ν) :\n  MeasureTheory.Measure.map Quarter.wrap μ = MeasureTheory.Measure.map Quarter.wrap ν",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1158,
+    "audit_output": "'Quarter.recovery' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Quarter.even_h": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Opposite rates",
+    "group": "LM07",
+    "objects": [
+      "Geometry",
+      "Reconstruction",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Quarter.even_h (x : ℝ) : Quarter.h (-x) = Quarter.h x",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1169,
+    "audit_output": "'Quarter.even_h' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Quarter.contrast": {
+    "origin": "116/ONE-338 116R/R-TWO-066",
+    "description": "Opposite rates",
+    "group": "LM07",
+    "objects": [
+      "Geometry",
+      "Reconstruction",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Quarter.contrast :\n  (∀ (k : ℕ),\n      Quarter.prob (MeasureTheory.Measure.dirac (1 / 4)) k 0 =\n        Quarter.prob (MeasureTheory.Measure.dirac (-(1 / 4))) k 0) ∧\n    Quarter.prob (MeasureTheory.Measure.dirac (1 / 4)) 1 (1 / 4) = 0 ∧\n      Quarter.prob (MeasureTheory.Measure.dirac (-(1 / 4))) 1 (1 / 4) = 1",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1171,
+    "audit_output": "'Quarter.contrast' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Quarter.settings": {
+    "origin": "116/ONE-339 116R/R-TWO-067",
+    "description": "Setting count, necessary dimension and four-bin example",
+    "group": "LM07",
+    "objects": [
+      "Geometry",
+      "Reconstruction",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Quarter.settings (n : ℕ) : (n - 1) / 2 + n / 2 = n - 1",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1178,
+    "audit_output": "'Quarter.settings' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Quarter.necessary": {
+    "origin": "116/ONE-339 116R/R-TWO-067",
+    "description": "Setting count, necessary dimension and four-bin example",
+    "group": "LM07",
+    "objects": [
+      "Geometry",
+      "Reconstruction",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Quarter.necessary {n m : ℕ} (hn : 0 < n) (f : (Fin n → ℝ) →ₗ[ℝ] Fin m → ℝ)\n  (inj :\n    ∀ (x y : Fin n → ℝ),\n      (∀ (i : Fin n), 0 < x i) → (∀ (i : Fin n), 0 < y i) → ∑ i, x i = 1 → ∑ i, y i = 1 → f x = f y → x = y) :\n  n - 1 ≤ m",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1180,
+    "audit_output": "'Quarter.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Quarter.four": {
+    "origin": "116/ONE-339 116R/R-TWO-067",
+    "description": "Setting count, necessary dimension and four-bin example",
+    "group": "LM07",
+    "objects": [
+      "Geometry",
+      "Reconstruction",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "Quarter.four (a b c d : ℝ) :\n  a + b + c + d = 4 ∧\n      (3 * a + b + c + 3 * d) / 16 = 1 / 2 ∧\n        (a + b + 3 * c + 3 * d) / 16 = 5 / 8 ∧ (a + 3 * b + c + 3 * d) / 16 = 9 / 16 ↔\n    a = 1 / 4 ∧ b = 3 / 4 ∧ c = 5 / 4 ∧ d = 7 / 4",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1186,
+    "audit_output": "'Quarter.four' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Grid.folds": {
+    "origin": "116/ONE-339 116R/R-TWO-067",
+    "description": "Bin integrals and harmonic folding",
+    "group": "LM08",
+    "objects": [
+      "Geometry",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Grid.folds {N : ℕ} (p : 0 < N) (d : ℕ → ℝ) (a : Fin N → ℝ) (g : ℝ → ℝ) (σ : ℝ)\n  (shift : ∀ (x : ℝ) (i : ℕ), g (x + ↑i * (2 * Real.pi)) = g x) (flip : ∀ (x : ℝ), g (-x) = σ * g x)\n  (e : ∀ (k : ℕ), 2 * Real.pi * ↑k * d k = Grid.edge N a g k) : Grid.cyclic N d σ",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1192,
+    "audit_output": "'Grid.folds' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Grid.cfold": {
+    "origin": "116/ONE-339 116R/R-TWO-067",
+    "description": "Bin integrals and harmonic folding",
+    "group": "LM08",
+    "objects": [
+      "Geometry",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Grid.cfold {N : ℕ} {μ : MeasureTheory.Measure ℝ} (p : 0 < N) (b : Grid.bins N μ) : Grid.cyclic N (Quarter.C μ) (-1)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1196,
+    "audit_output": "'Grid.cfold' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Grid.sfold": {
+    "origin": "116/ONE-339 116R/R-TWO-067",
+    "description": "Bin integrals and harmonic folding",
+    "group": "LM08",
+    "objects": [
+      "Geometry",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Grid.sfold {N : ℕ} {μ : MeasureTheory.Measure ℝ} (p : 0 < N) (b : Grid.bins N μ) : Grid.cyclic N (Quarter.S μ) 1",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1198,
+    "audit_output": "'Grid.sfold' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Grid.shrink": {
+    "origin": "116/ONE-339 116R/R-TWO-067",
+    "description": "Finite contraction",
+    "group": "LM08",
+    "objects": [
+      "Geometry",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Grid.shrink {N : ℕ} {σ : ℝ} {d : ℕ → ℝ} (p : 0 < N) (s : σ = 1 ∨ σ = -1) (cy : Grid.cyclic N d σ) (z : d 0 = 0) (b : ℝ)\n  (bp : 0 ≤ b) (low : ∀ (k : ℕ), 0 < k → 2 * k < N ∨ σ = 1 ∧ 2 * k = N → |d k| ≤ b) (k : ℕ) : |d k| ≤ b",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1200,
+    "audit_output": "'Grid.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Grid.compressed": {
+    "origin": "116/ONE-339 116R/R-TWO-067",
+    "description": "Finite contraction",
+    "group": "LM08",
+    "objects": [
+      "Geometry",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Grid.compressed {N : ℕ} {σ : ℝ} {x y : ℕ → ℝ} (p : 0 < N) (s : σ = 1 ∨ σ = -1) (cx : Grid.cyclic N x σ)\n  (cy : Grid.cyclic N y σ) (z : x 0 = y 0) (hx : ∀ (k : ℕ), |x k| ≤ 1) (hy : ∀ (k : ℕ), |y k| ≤ 1) (w : ℕ → ℝ)\n  (w0 : w 0 = 1) (hw : ∀ (j : ℕ), |w j| ≤ Quarter.weight j)\n  (eq :\n    ∀ (k : ℕ),\n      0 < k →\n        2 * k < N ∨ σ = 1 ∧ 2 * k = N →\n          ∃ v, HasSum (fun j => w j * x (k * (2 * j + 1))) v ∧ HasSum (fun j => w j * y (k * (2 * j + 1))) v)\n  (k : ℕ) : x k = y k",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1203,
+    "audit_output": "'Grid.compressed' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Grid.sufficient": {
+    "origin": "116/ONE-339 116R/R-TWO-067",
+    "description": "Full circle identification from the finite schedule",
+    "group": "LM08",
+    "objects": [
+      "Geometry",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Grid.sufficient {N : ℕ} (p : 0 < N) (μ ν : MeasureTheory.Measure ℝ) [MeasureTheory.IsProbabilityMeasure μ]\n  [MeasureTheory.IsProbabilityMeasure ν] (u : Grid.bins N μ) (v : Grid.bins N ν)\n  (a : ∀ (k : ℕ), 0 < k → 2 * k < N → Quarter.prob μ k 0 = Quarter.prob ν k 0)\n  (b : ∀ (k : ℕ), 0 < k → 2 * k ≤ N → Quarter.prob μ k (1 / 4) = Quarter.prob ν k (1 / 4)) :\n  MeasureTheory.Measure.map Quarter.wrap μ = MeasureTheory.Measure.map Quarter.wrap ν",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1213,
+    "audit_output": "'Grid.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  }
+}

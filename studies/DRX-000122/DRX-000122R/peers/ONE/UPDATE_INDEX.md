@@ -1,0 +1,4 @@
+# Implementation handoff
+- THREE-050. Duck should print a full-return file path and truncation flag even with --full. gain.preview.txt was capped at 12000 characters. gain.full.json parsed in sensors.py. This preserves replay with a small storage and path-management cost.
+- TWO-054/056. Add exact rectangular elimination to SAMcalc returning rank, nullspace projected onto requested coordinates and fixed-arc offsets. nuisance.log shows why failing a square inverse discards recoverable payloads. Keep full rational pivots for reproducibility at additional memory cost.
+- THREE-006. A typed pair-difference API can route five-valued inputs through legal trit pairs, with explicit wrap convention. scan.py and the initial local wrap mistake motivate a regression at width two. This doubles forward calls if implemented by subtraction.

@@ -1,0 +1,78 @@
+THREE-44	checked	family.md §§Lower bound, Upper bound	Rank cancellation invariant and cheapest completion	Both costs have slope 2+c for M≥w. See ranks.md
+THREE-47	checked	product.md opening	Suffix sum telescopes and negative slope uses G≥0	Extension holds at c≥1 including zero first level. See ranks.md
+THREE-48	checked	product.md §THREE-48	Single light packing saturates outside budget	Gain decreases to positive harmonic tail divided by w. See ranks.md
+THREE-51	checked	staircase.md §§Lower certificate through Eventual periodicity	Batch tied levels and invert integer growth envelope	Both guards suffice and eventually hold for c>1. See ranks.md
+THREE-52	checked	guard_proof.md opening	Affine endpoints then translation by (7,15,18)	All d by scalar.py and scalar.txt lines 3–4. See ranks.md
+THREE-54	checked	price.py quote	Basic guard rejects final tie, branches for k=2,3 call direct formulas	Independent scalar.txt last line recovers 63586494518238 and basic miss. See ranks.md
+THREE-62	checked	guards.py certify and guards.txt lines 1–8	Count every d through 1000 by testing full affine intervals	scalar.py and scalar.txt reproduce both vectors. See ranks.md
+THREE-39	context	switch.md opening and family.md opening	Early slope question	Resolved at 67/20 by 44 and 52. See ranks.md
+THREE-55	context	guard_proof.md opening and guards.txt lines 1–8	Extended tests leave exceptions	scalar.txt preserves all missing budgets. See ranks.md
+THREE-56	context	staircase.md §Lower certificate	Replacing levels by H can cross d	Deadline and block repair verified. See ranks.md
+THREE-57	context	RESULTS_INDEX.md §THREE-57	Early finite slopes	Superseded by translation in 52. See ranks.md
+THREE-58	context	product.md opening	c below one forces negative first level	Skipping phases requires new analysis. See ranks.md
+THREE-35	checked	switch.md §Switched lower bound	Pair exposure 2/5 gives opposite slopes	Floor loses ≤1/7 in addition to continuation unit. See switches.md
+THREE-36	checked	switch.md §THREE-36	Count outside only	Gain 2/7 with floor loss ≤1/3. See switches.md
+THREE-37	checked	switch.md §THREE-37 and deeper.txt lines 1–26	Forced truth simulation and sorted losses	small.txt last five lines match both ranges and SAMcalc. See switches.md
+THREE-38	context	verifyseven.txt lines 4–7 and switch.md §THREE-36	Wrong half weights lose one mass	Unit singletons restore three. See switches.md
+THREE-40	checked	five.md §THREE-40	Balance pair packing lines at outside deadline	Gain (k−2)/(k²−3k+3). See switches.md
+THREE-41	checked	five.md §THREE-41	Two rank rises force tail and triple	Quota finish has bounded excess. See switches.md
+THREE-42	checked	five_exact.md §§Lower bound with rounding, Upper bound with terminal savings	D=1 saves one via positive leader	M=2 specialization and small.txt match 44 depths. See switches.md
+THREE-43	context	five_exact.md final paragraph	D=1 generic quota excess	Leader test repairs it. See switches.md
+THREE-49	checked	adjacent.md opening and adjacent.txt lines 1–18	First query singleton and rank two invariant	nd including n=3, small.txt. See switches.md
+THREE-50	checked	triples.md §§Lower bound, Upper bound and triples.txt lines 1–104	Cheapest pair and discrete crossing	New rank-only upper, retained prices and SAMcalc agree in small.txt. See switches.md
+THREE-01	checked	rings.py and rings.txt, RESULTS_INDEX.md §THREE-01	Union common parity reports	circles.txt recovers 35 classes on 392 rows. See rings.md
+THREE-02	checked	extreme.md paragraphs 3–6	Mark g blocks, compose both sides, divide by g	One residual component iff g≥2. See rings.md
+THREE-03	checked	slide.md block cases	Balanced selection intervals across a slide	Singleton and missing t=1 cases covered. See rings.md
+THREE-04	checked	arbitrary.md §Faults	Nested contiguous witnesses	Alternating distance n is only separation. See rings.md
+THREE-05	context	RESULTS_INDEX.md §THREE-05	Balanced census	circles.txt covers all 54. See rings.md
+THREE-06	checked	arbitrary.md §§Interior, Endpoints, Faults	Normalize sides then preserve incidence by boundary choices	Unequal composition and fault formulas hold. See rings.md
+THREE-07	context	RESULTS_INDEX.md §THREE-07	Unequal census	circles.txt all W through n=9. See rings.md
+THREE-08	checked	sizes.txt lines 1–2 and entropy.txt line 3	Subtract exact certified endpoints	census.txt both sessions match stated interval. See rings.md
+THREE-09	context	BAD.return.json control_outcome	Omit 264/392	FOUR_RING_BAD and THREE_RING_BAD FAILED_AS_DECLARED. See rings.md
+THREE-10	checked	repeat.md distance construction and boundary correction	Swap graph covers all short distances	Cycle, complete and tripartite optima attained. See rings.md
+THREE-11	checked	swaps.py orbit and swaps.txt lines 1–125	Complement of analytic distance sets	census.txt all 125 exceptions agree. See rings.md
+THREE-12	context	fixed.txt and RESULTS_INDEX.md §THREE-12	Schedule replay linked to 10	Analytic construction covers stated range. See rings.md
+THREE-61	context	repeat.md §Boundary correction	a=1 has every swap	n=4,f=1 gives 7. See rings.md
+THREE-13	context	adapt.txt and RESULTS_INDEX.md §THREE-13	Adaptive state budget exhausted on twelve cases	All 12 recovered by increased limit and independent rotation minimax. See boxes.md §Twelve, replay/expand.txt, cyclic.txt
+THREE-14	checked	adaptive.md §THREE-14	Two zero prefix and representative cancellations	A+2 for g≥3 independently by sweep. See boxes.md
+THREE-15	checked	adaptive.md §THREE-15	Forced prefix errors when current bit zero	3f+4 also follows from m=g+1. See boxes.md
+THREE-16	checked	sweep.md §§Lower bound, Upper bound	Least-read group then swap, cancellation reuses prefix	Recovered additive surcharge and exceptional last round. See boxes.md
+THREE-17	checked	sweep.md §THREE-17	Q≥gh, test single-group unanimity	A exact including f=0. See boxes.md
+THREE-18	context	RESULTS_INDEX.md §THREE-18	29 policy replays	Linked to sweep and two-box argument. See boxes.md
+THREE-19	checked	symmetric.py solve and symmetric.txt lines 1–28	Convex exchange restores mixed competitor touching live group	boxes.txt all retained costs agree. See boxes.md
+THREE-20	checked	wide.md §§Lower bound via sweeps, Last round and the extra reading	Rechoose group one reply earlier in equality case	Three-expression closed evaluation derived. See boxes.md
+THREE-21	checked	binary.md both paragraphs	Swap lower witnesses are mixed	Binary and named costs coincide. See boxes.md
+THREE-22	checked	symmetry_bound.md certificate argument	Translated majority union	Stronger A²≥n(f+1) for n≥16(f+1). See boxes.md
+THREE-23	context	RESULTS_INDEX.md §THREE-23	Binary replay and wide sweeps	Linked to 20 and 21. See boxes.md
+THREE-24	checked	shadow.md proof and shadow.txt	Gap average and one spare	boxes.txt full circular census matches. See boxes.md
+THREE-25	checked	offsets.py norms and offsets.txt lines 1–225	Strike affine orbits and union admissible pairs	boxes.txt every histogram matches. See boxes.md
+THREE-26	checked	maximal.md graph bound	Minimum closed neighborhood branch and equality	Equal cliques force matched boxes. See packing.md
+THREE-27	checked	transversal.md opening	Free third box and link empty indices	0,2,1 pooled classes by g. See packing.md
+THREE-28	checked	transversal.py count and transversal.txt lines 1–10	Radix exceeds full x degree	replay/transversal.txt matches and seven direct assertions pass. See packing.md
+THREE-29	context	transversal.md §Enumeration and transversal.txt line 2	x^8 and x^5 y collide at radix three	Extra 9 recovered. See packing.md
+THREE-30	checked	total.md §§31–34	Singleton loss plus pool size, separate degree two	Maximum m^g+1 or m²+2 only at matched boxes. See packing.md
+THREE-31	checked	total.md §THREE-31	Intermediate incidence excludes option or split senders collide	At least 1/m encodings fail. See packing.md
+THREE-32	checked	total.md §THREE-32	Discrete convexity and secant at 1,2	Terminal t(t−1)≥dg(g−1). See packing.md
+THREE-33	checked	total.md §THREE-33 and packcheck.txt lines 2–305	Convex log chord and 21>15 incidence	packing.txt matches 304 entries with sole tie repaired. See packing.md
+THREE-34	checked	total.md §THREE-34	Third mark supplies second spare	Cycle joins valid including g=3. See packing.md
+THREE-59	context	RESULTS_INDEX.md §THREE-59	Pairwise intersection Cauchy estimate	Recovered and superseded by 31–34. See packing.md
+THREE-45	context	RESULTS_INDEX.md §THREE-45 and mirror.txt lines 1–35	Five-site slope open in parent	New exact law and five.txt. See fork.md
+THREE-46	checked	fork.md §§Lower, Upper and mirror6.txt line 25	Two lead histories and rank-5 invariant	13/5, replay/fork.txt through 31. See fork.md
+THREE-53	checked	demo.py oracle and extended.py check	Literal infer branches	replay/demo.txt and replay/extended.txt all 33. See fork.md
+THREE-60	context	RESULTS_INDEX.md §THREE-60	Launcher and clipped display	Independent occurrence recorded in rings.md. See fork.md
+TWO-79	checked	joint_limit.md §Exactly on the step	Dark prefix then g+1 sites force cover jump	Limit 3g+1. See offsets.md
+TWO-80	checked	joint_limit.md §Bounded offsets	Stage quotas and cheapest completion delay	Original bound and stronger denominator g−r+δ. See offsets.md
+TWO-81	context	joint_limit.md §Bounded offsets final paragraph	Early activations can use residual completion	Additional offsets resolved. See offsets.md
+TWO-82	checked	integer.md opening and Certificates	Invert middle floor and maximize successive thresholds	Equivalent to THREE-51, seven_check.txt. See seven.md
+TWO-83	context	integer.md opening and mapped.txt lines 1–45	Ceiling changes feasibility	seven_check.txt exactly seven excesses. See seven.md
+TWO-84	checked	integer.md §Certificates	Translate adjacent trials and upper witnesses	40 lives add 134 from d=1. See seven.md
+TWO-85	checked	integer.md §§Lower policy, Upper policy	Mean loss and rank growth branches	replay/quickcert.txt covers all residues. See seven.md
+TWO-86	checked	integer.md §Short certificate and seven.txt line 8	8/5 below 2 so equality allowed	Eight direct layers suffice, 101309 recorded states. See seven.md
+TWO-87	checked	seven_price.py price and seven_price.txt line 7	Scale d=40 certificate	replay/large.txt matches. See seven.md
+TWO-88	checked	observe.py Observer and observe.txt lines 4–6	Map clipped rank to sorted original site	replay/example.txt leaves two singletons. See seven.md
+TWO-89	checked	observer_check.py run and observer_check.txt lines 1–10	All small error subsets and five schedules thereafter	replay/observer_check.txt 4662 agree. See seven.md
+TWO-90	checked	duel.py duel and duel.txt lines 1–43	Answer for lower-life member	replay/duel.txt and seven_check.txt all 43. See seven.md
+TWO-93	context	RESULTS_INDEX.md §TWO-93	Single pattern misses switched bound	3 vs 67/20 as in switches.md. See seven.md
+TWO-91	context	METHOD_NOTES.md paragraphs 2–5	Launcher path and optional LP environment	Run menu supplied, launcher problem repeated. See REPORT.md
+TWO-92	context	REPORT.md §Evidence and open questions	General periodicity and mask compression	Specific weight games only, see seven.md. See REPORT.md
+TWO-94	context	METHOD_NOTES.md final paragraph	Three displayed JSON cuts at 12000	AB, AA, GAP complete return keys and COMPLETED status confirmed, see rings.md for recurrence. See REPORT.md

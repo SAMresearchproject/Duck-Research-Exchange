@@ -1,0 +1,7 @@
+# Installation leads only
+
+Paths below use parent peer names. No installed changes.
+
+* ONE/UPDATE_INDEX.md lines 2–3,10. Add the 27-seed scan decoder with explicit side-input access and original-bearing order. Store outcome labels and the two plan-selection inputs in replay bundles. check.log and compare cover the tables and byte comparisons. Benefit is reproducibility at the cost of extra metadata and up to 27 traversals. Keep late-phase streaming, clock and sparse-plan proposals outside these fresh-copy results.
+* THREE/UPDATE_INDEX.md lines 2–5. Expose a public integer convolution and dyadic square lift, using XOR columns for stride planning. For other lengths report affine nullity before allocating the exact list. Parent decoder.log and extend.log show why. Polynomial lifting is dyadic, and the generic binary filter may still need exponential expansion. Use selected rows before full-mask arrays as in THREE-021. Sampling weight caching is an independent engineering suggestion.
+* FOUR/UPDATE_INDEX.md lines 2–10. Separate exact rank decisions from finite-bit inference, retain multiplicities, and return transparent mass in unknown-law mode. twin.log and FOUR-034 give test cases. Tag counts require new data. Keep pilot inversion distinct from centered residue decoding, with both constants on zero input. cyclic.log supports checked branching advice with two native axioms. Period tables and samplers have their original finite scope. No DI or Duck controller change needed.

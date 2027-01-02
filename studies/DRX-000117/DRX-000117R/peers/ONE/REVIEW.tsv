@@ -1,0 +1,77 @@
+FOUR-1	checked	REPORT.md:50-60	Half-turn lower bound and attainable omitted block	REPORT.md §A derives exact threshold including r=0
+FOUR-2	checked	REPORT.md:62-64	All translates generate subgroup	REPORT.md §A identifies exact cycles at L₀
+FOUR-3	checked	REPORT.md:66-86; scan.py; demo.py	Moving endpoint maximizes admissible length as start advances	replay/scan.txt and replay/demo.txt reproduce staircase and jump, REPORT.md Reproduction
+FOUR-4	checked	REPORT.md:68; entropy.full.json	Uniform phase induces eight equal masses	entropy.return ONE_PHASE8 certified log 8, REPORT.md Reproduction
+FOUR-5	context	REPORT.md:68; edge.txt	Linear extrapolation drops complete half-turn payment	REPORT.md §A gives 29 vs 17
+FOUR-15	checked	REPORT.md:32-38; decode.py	Neighbor terminates carry or borrow	REPORT.md §B and replay/decode.txt all k=2..11
+FOUR-16	checked	REPORT.md:40-42	Zero correlation graph triangle free	REPORT.md §B odd residues persist modulo eight
+FOUR-17	checked	REPORT.md:44-46; truth.py	Gap normalization preserves witness existence	REPORT.md §B and replay/truth.txt costs 4,6,7,8
+FOUR-6	checked	REPORT.md:88-94	Exceptional average forces periodicity and deletion costs ≤4z	REPORT.md §C derives ch≥12z
+FOUR-7	context	REPORT.md:96-98; sparse.py	Distinct subsets omit repeats	replay/sparse.txt confirms both hits, §C
+FOUR-8	checked	REPORT.md:100-102; repeated.py	Half-turn union and z≤h−1	REPORT.md §C and replay/repeated.txt
+FOUR-9	checked	REPORT.md:104-108; folded.py	Four-block dot products and rotation preserve distance	replay/folded.txt and replay/gap.txt D=13 exhausts 3095038, §C
+FOUR-10	checked	REPORT.md:110-112; all15.py; lift.py	Unique one-hole class by alternative recursion	REPORT.md §C replay/d.txt 16 failed lifts and replay/gap.txt independent count
+FOUR-11	checked	REPORT.md:114-122; descend.py	Prefix interval exhausts lifts, odd differences tested separately	REPORT.md §C replay/d.txt seven D=19 classes at 256
+FOUR-12	checked	REPORT.md:124-130	Chord estimate yields M(A/z)^D<1 eventually	REPORT.md §D checks strict contraction and logarithmic converse
+FOUR-13	checked	REPORT.md:132-134; trie.py	Prefix pruning and cyclic closure	REPORT.md §D replay/17.txt t21.txt t23.txt recover census
+FOUR-14	checked	REPORT.md:136-138; greedy.py	Integer weights scale by v^(4D)	REPORT.md §D replay/greedy.txt all 12 hits
+FOUR-18	checked	REPORT.md:140-146; lie.py	Child difference r−1 counts spent mismatch continuation	REPORT.md §E replay/lie.txt policies verify, k=4 uses FOUR-19
+FOUR-19	checked	REPORT.md:148-158	Normalized zero path forces impossible fourth split	REPORT.md §E replay/balance.txt and replay/lie.txt recover k=10,11
+FOUR-66	checked	REPORT.md:160-164	Corrected coefficient restores alternating valuations	REPORT.md §E replay/balance.txt excludes q=31 and all perfect lengths s≥3. verify26.txt supplies depth 32
+FOUR-20	context	REPORT.md:166-172	FOUR-66 supersedes fifth score interpretation	REPORT.md §E replay/balance.txt recovers 52 spurious zeros
+FOUR-21	context	REPORT.md:172	Odd mixed offset reverses both replies	REPORT.md §E parity check, superseded route
+FOUR-22	checked	REPORT.md:174-178	Even propagation extends by one on a truthful misdecode	REPORT.md §F replay/repair.txt verifies masks
+FOUR-23	checked	REPORT.md:180-192	Distinct nonzero signatures imply disjoint local marking	REPORT.md §F replay/sign.txt checks shifts and both marks
+FOUR-24	checked	REPORT.md:194-196; robust.py; stress.py	Repeat stored offsets and split live set	REPORT.md §F replay/robust.txt and replay/stress.txt
+FOUR-25	context	REPORT.md:196	A removed anchor can stall separation	REPORT.md §F live pair forces strict shrink
+FOUR-26	checked	REPORT.md:198-209	Change and stay matrices give Fibonacci counts	REPORT.md §F replay/fib.txt checks four maximizers
+FOUR-27	checked	REPORT.md:211-227	≤2^e phases by branching only after faults	REPORT.md §F pair contraction and transcript converse
+FOUR-28	checked	REPORT.md:229-231; allbudget.py	Scaled weights and truthful constant skips	REPORT.md §F replay/allbudget.txt 20 policies verified
+FOUR-29	checked	REPORT.md:233-247	Four-site consistency plus price-three certificate and quartet	REPORT.md §G replay/certificate.txt gives W=4. REPORT.md Fractional rigidity and A uniform gap characterize all maximizers
+FOUR-30	checked	REPORT.md:249-263	Strict slack contradicts optimizer, projection controls loss	REPORT.md §G dual lower and regularized upper
+FOUR-31	checked	REPORT.md:265-269	Adjacent restriction reduces to 64, exhaustive normalized collisions	REPORT.md §H replay/fixed.txt and replay/blocks_direct.py
+FOUR-32	checked	REPORT.md:271-281	Upper complement leaves neighbor changes invariant	REPORT.md §H replay/blocks_direct.txt verifies all three patterns
+FOUR-33	context	REPORT.md:283-285	Folded separator need not resolve polarity	REPORT.md §H replay/blocks.txt and replay/signs64.txt replay/signs128.txt
+FOUR-34	context	REPORT.md:285	Undo doubled-ring overflow before applying actual carry	REPORT.md §H replay/blocks_direct.txt includes missed example
+FOUR-35	checked	REPORT.md:287-295	Queue packet exchange preserves deficit and capacity	REPORT.md §G,I replay/stock.txt
+FOUR-36	checked	REPORT.md:297-303	Dual cap automatic for every nonmatching row	REPORT.md §G explicit excess S+W(C−1)
+FOUR-37	checked	REPORT.md:305-311	Triple adversary plus spare-primary invariant	REPORT.md §I replay/mini.txt verifies 14 policies
+FOUR-38	context	REPORT.md:311	Skip forced successor and recompute merged costs	REPORT.md §I replay/mini.py and replay/mini.txt
+FOUR-39	checked	REPORT.md:313-317	Exchange cannot cross termination threshold	REPORT.md §I replay/stock.txt reproduces 4480 paths
+FOUR-40	checked	REPORT.md:319-333	Adjusted positive-part norm and block domination	REPORT.md §I derives both limits for arbitrary labels
+FOUR-41	checked	REPORT.md:339-343	Drop a primary and restore spare plus partial prefix	REPORT.md §J replay/cert16check.txt checks all paths
+FOUR-42	checked	REPORT.md:345-355	One-life reset only and ordered prefix closure	REPORT.md §J replay/replay32.txt 690 states and quartet quantifiers
+FOUR-43	context	REPORT.md:357-359	Six-place stock needs separate reset check	REPORT.md §J final graph audit
+FOUR-44	context	REPORT.md:361-363	Unanimous pairs fail at 32 gaps 2,14	REPORT.md §J replay/quartet.txt recovers 64 lower. replay/threefree.txt extends delay to n≥256
+FOUR-45	checked	REPORT.md:365-381	Positive entropy optimizer and signed-life decrement	REPORT.md §J derives drop and binary terminal rebate. uniform.txt and uniform.return improve the upper
+FOUR-46	checked	REPORT.md:383-385; enclosure.py	Endpoint floors and corrected terminal allowance	REPORT.md §J replay/enclosure.txt and rebate.txt 4075586
+FOUR-47	checked	REPORT.md:387-389; costs.py	Accumulate twice before once	REPORT.md §J replay/costs.txt confirms 828
+FOUR-65	context	REPORT.md:335-337	Triangle separation does not count approach time	REPORT.md §J distinguishes stop from cost
+FOUR-48	checked	REPORT.md:391-406	Residue starters plus half-turn extension	REPORT.md §K replay/levels.txt and replay/floor128.txt
+FOUR-49	checked	REPORT.md:408-414	Nonnegative slack pruning preserves every cyclic gap pattern	REPORT.md §K replay/g13.txt and replay/checkgaps.txt
+FOUR-50	context	REPORT.md:412	Endpoint copies at m reduce to zero	REPORT.md §K explicit D=1 illustration
+FOUR-51	checked	REPORT.md:416-420	Two parity projections and odd masks exhaustive	REPORT.md §K replay/lifts14.txt lifts15.txt lifts21.txt lifts22.txt
+FOUR-52	checked	REPORT.md:422-426	Surplus walk and independent verification	REPORT.md §K replay/witnesses.txt including rejected proposals
+FOUR-53	checked	REPORT.md:428-430	Full periods and distinct residues give independent binary lifts	REPORT.md §K replay/catalog_stats.txt
+FOUR-54	checked	REPORT.md:432-434	Terminal frames and duplicate late flips preserved	REPORT.md §K replay/viewer.txt and byte comparison
+FOUR-55	checked	REPORT.md:436-440	Policy DAG replay meets scaled quartet lower	REPORT.md §K replay/tf.log
+FOUR-56	checked	REPORT.md:442-444	Counting excludes 13 and larger budgets bracketed	REPORT.md §K replay/wide.log. replay/f17.check f21.check f25.check and g128_6.txt through g128_8.txt extend the exact table
+FOUR-63	context	REPORT.md:444	Search cap and restricted branching cannot decide endpoints	REPORT.md §K retains [17,18] and [21,22]. new 128-site policies close both intervals
+FOUR-64	checked	REPORT.md:519-521	Tour recovers both adjacent class counts	REPORT.md §K replay/tour.txt replay/tour128.txt
+FOUR-57	checked	REPORT.md:446-454	Quarter boundary and exact lifts by even restriction	REPORT.md §L replay/center.txt. seven_counts.txt supplies the double-cover boundary
+FOUR-58	checked	REPORT.md:456-472	Matched bit pairs bound total detection by s	REPORT.md §L replay/pairsig.txt. six_sig.txt and REPORT.md Six signatures reduce the alphabet
+FOUR-59	checked	REPORT.md:474-485	Last competing row plus pair lower and retry upper	REPORT.md §L derives iterated values. REPORT.md Exact integer pricing supplies joint equality
+FOUR-60	checked	REPORT.md:487-493	Reflected primal and dual constraints all evaluated	REPORT.md §L replay/fracverify.txt and newfrac.txt through k=12
+FOUR-61	checked	REPORT.md:495-513	Boundary interval and linear rectangle descendants	REPORT.md §L replay/cone.txt active 6 then 0. exact_limit.txt and integer.txt attain 5/2
+FOUR-62	context	REPORT.md:515-517	Child third coordinate must negate first	REPORT.md §L replay/cone.py corrected shape. new seed7.txt resolves the price
+TWO-68	context	rank.md Cost before resolution and Finishing; rank.py	Equal thresholds comparison	REPORT.md §M replay/rank.txt prices 39,78,117,156
+TWO-69	checked	rank.md Sharpening; sharpen.py	Terminal triple cover after threshold hits	REPORT.md §M replay/sharpen.txt guarantees 34,68,102,135
+TWO-70	checked	sharp.md:5-22,84-90	m=3 specializes rank and staged bounds	REPORT.md §M replay/family.txt gives 67/20
+TWO-71	checked	sharp.md:5-82; net.md Pruning and Induction	Cumulative floor averaging, last maximum growth, TWO-58 scaling	REPORT.md §M derives both finite bounds
+TWO-72	checked	sharp.md:84-90	Log decrease beats extra factor	REPORT.md §M peak and harmonic expansion
+TWO-73	context	family.py thresholds; family_issue.txt	Empty suffix must retain rational zero	REPORT.md §M replay/family.py and replay/family.txt
+TWO-74	context	family_check.py rank and table; family_check.txt	Finite policy is not always optimal	REPORT.md §M replay/family_check.txt reproduces limits. replay/family_extend.txt resolves the two capped comparisons
+TWO-75	checked	joint_limit.md:5-9	Every m-subset appears, balance smallest m	REPORT.md §N and replay/family_check.txt
+TWO-76	checked	joint_limit.md:11-21; gain.py	Relative slopes cross before monotone tail	REPORT.md §N replay/gain.txt unique minimum m=14
+TWO-77	checked	joint_limit.md:23-32	Tie extrema plus singleton delay	REPORT.md §N derives rank bound
+TWO-78	checked	joint_limit.md:34-40	Ceiling stability on specified sides	REPORT.md §N explicit rank and rates. REPORT.md Exact low-budget equality adds one to the lower

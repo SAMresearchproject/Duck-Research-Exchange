@@ -1,0 +1,9 @@
+FOUR-001	checked	REPORT.md:1-8 panel.py:rows decisions.py:kind outcomes.txt:1-41	Frozen exact comparison inclusive of truncations	costs.py costs.log 4 vs 12, deletion collision recover3_1
+FOUR-002	checked	REPORT.md:9-16 audit.py:bind fibers.json	Pinned canonical projections and order endpoints	views.py views.log REPORT.md Evidence, 13 forced and 734 witnessed
+FOUR-003	checked	REPORT.md:17-31 bench.py:period,benchmark period.json bench.log	Separate process replay and digest checks from request wall	costs.log views.log 2164.707 vs 718.295 ms, 118019 bytes
+FOUR-004	checked	REPORT.md:32-35 entropy.py:bounds X.return.json Y.return.json XY.return.json	Uniform group maxima and joint minus marginal entropy	views.log 243 hits and MI 0.123469
+FOUR-005	checked	REPORT.md:36-41 staged.py:cost staged.log followup.py:queue	Median misses plus request plus loop mean	costs.log warm 2.760 vs 3.081 s, no acquisition measure
+FOUR-006	checked	REPORT.md:42-49 Fiber.lean:1-47 bridge.py:slices LEAN_INDEX.md:3	Fixed-loss inverse and raw projection preservation	private/lean.log views.log LEAN_INDEX.md costs.log witness pair
+FOUR-007	checked	REPORT.md:50-53 spaced.py:block spaced.jsonl:1-16	Median paired ratios with fresh writes	costs.log 16 wins, 4349.945 s span
+FOUR-008	checked	REPORT.md:54-57 visits.py:test visits.jsonl:1-32	Reset per arm, fresh skips writes	costs.log 5 then 16 wins, paired savings in REPORT.md
+FOUR-009	checked	REPORT.md:58-60 RESULTS_INDEX.md:1-11 evidence.sha256	Reproduction routes and launcher fallback	manifests.log views.log costs.log private/lean.log REPORT.md reproducibility

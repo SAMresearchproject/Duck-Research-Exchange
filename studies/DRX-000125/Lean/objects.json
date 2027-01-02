@@ -1,0 +1,545 @@
+{
+  "LM13.cube_cancel_three": {
+    "origin": "125R/ONE reviewing FOUR-012 FOUR-013",
+    "description": "../LM15/../LM14/../LM13/A.lean#L7",
+    "group": "LM13-A",
+    "objects": [
+      "Arithmetic",
+      "Reconstruction"
+    ],
+    "module": "A",
+    "original": "../../GEN7/Run_125R/duck_run_20270101T211210Z/peers/ONE/REPORT.md",
+    "signature": "LM13.cube_cancel_three {a c : ℤ} {j : ℕ} (hc : ¬3 ∣ c) (h : 3 * 3 ^ j ∣ a ^ 3 - c ^ 3) : 3 ^ j ∣ a - c",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3168,
+    "audit_output": "'LM13.cube_cancel_three' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM13.recoverNum": {
+    "origin": "125R/ONE reviewing FOUR-012 FOUR-013",
+    "description": "../LM15/../LM14/../LM13/A.lean#L28",
+    "group": "LM13-A",
+    "objects": [
+      "Arithmetic",
+      "Reconstruction"
+    ],
+    "module": "A",
+    "original": "../../GEN7/Run_125R/duck_run_20270101T211210Z/peers/ONE/REPORT.md",
+    "signature": "LM13.recoverNum {a c b : ℤ} {s t : LM13.Stage} {j : ℕ} (hb : b = 3 ^ j) (h3 : 3 ∣ b) (ha : ¬3 ∣ a) (hc : ¬3 ∣ c)\n  (pa : 0 < a) (pc : 0 < c) (la : a < b) (lc : c < b) (h : LM13.num s a b = LM13.num t c b) : a = c ∧ s = t",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3170,
+    "audit_output": "'LM13.recoverNum' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM13.State.mult": {
+    "origin": "125R/ONE reviewing FOUR-012 FOUR-013",
+    "description": "../LM15/../LM14/../LM13/A.lean#L67",
+    "group": "LM13-A",
+    "objects": [
+      "Arithmetic",
+      "Reconstruction"
+    ],
+    "module": "A",
+    "original": "../../GEN7/Run_125R/duck_run_20270101T211210Z/peers/ONE/REPORT.md",
+    "signature": "LM13.State.mult (p : LM13.State) : 3 ∣ 3 ^ p.k",
+    "axioms": [
+      "propext"
+    ],
+    "line": 3173,
+    "audit_output": "'LM13.State.mult' depends on axioms: [propext]"
+  },
+  "LM13.interior": {
+    "origin": "125R/ONE reviewing FOUR-012 FOUR-013",
+    "description": "../LM15/../LM14/../LM13/A.lean#L69",
+    "group": "LM13-A",
+    "objects": [
+      "Arithmetic",
+      "Reconstruction"
+    ],
+    "module": "A",
+    "original": "../../GEN7/Run_125R/duck_run_20270101T211210Z/peers/ONE/REPORT.md",
+    "signature": "LM13.interior (s : LM13.Stage) {a b : ℤ} (pa : 0 < a) (la : a < b) : 0 < LM13.num s a b ∧ LM13.num s a b < b ^ 3",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3175,
+    "audit_output": "'LM13.interior' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM13.value_step": {
+    "origin": "125R/ONE reviewing FOUR-012 FOUR-013",
+    "description": "../LM15/../LM14/../LM13/A.lean#L95",
+    "group": "LM13-A",
+    "objects": [
+      "Arithmetic",
+      "Reconstruction"
+    ],
+    "module": "A",
+    "original": "../../GEN7/Run_125R/duck_run_20270101T211210Z/peers/ONE/REPORT.md",
+    "signature": "LM13.value_step (s : LM13.Stage) (p : LM13.State) :\n  LM13.value (LM13.step s p) =\n    match s with\n    | 0 => LM13.value p ^ 3\n    | 1 => LM13.value p ^ 2 * (3 - 2 * LM13.value p)\n    | x => 1 - (1 - LM13.value p) ^ 3",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3177,
+    "audit_output": "'LM13.value_step' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM13.unique_den": {
+    "origin": "125R/ONE reviewing FOUR-012 FOUR-013",
+    "description": "../LM15/../LM14/../LM13/A.lean#L102",
+    "group": "LM13-A",
+    "objects": [
+      "Arithmetic",
+      "Reconstruction"
+    ],
+    "module": "A",
+    "original": "../../GEN7/Run_125R/duck_run_20270101T211210Z/peers/ONE/REPORT.md",
+    "signature": "LM13.unique_den {p q : LM13.State} (h : LM13.value p = LM13.value q) : p.k ≤ q.k",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3184,
+    "audit_output": "'LM13.unique_den' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM13.value_injective": {
+    "origin": "125R/ONE reviewing FOUR-012 FOUR-013",
+    "description": "../LM15/../LM14/../LM13/A.lean#L112",
+    "group": "LM13-A",
+    "objects": [
+      "Arithmetic",
+      "Reconstruction"
+    ],
+    "module": "A",
+    "original": "../../GEN7/Run_125R/duck_run_20270101T211210Z/peers/ONE/REPORT.md",
+    "signature": "LM13.value_injective : Function.Injective LM13.value",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3186,
+    "audit_output": "'LM13.value_injective' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM13.growth": {
+    "origin": "125R/ONE reviewing FOUR-012 FOUR-013",
+    "description": "../LM15/../LM14/../LM13/A.lean#L124",
+    "group": "LM13-A",
+    "objects": [
+      "Arithmetic",
+      "Reconstruction"
+    ],
+    "module": "A",
+    "original": "../../GEN7/Run_125R/duck_run_20270101T211210Z/peers/ONE/REPORT.md",
+    "signature": "LM13.growth (p : LM13.State) (w : List LM13.Stage) : (LM13.run p w).k = p.k * 3 ^ w.length",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3188,
+    "audit_output": "'LM13.growth' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM13.recover": {
+    "origin": "125R/ONE reviewing FOUR-012 FOUR-013",
+    "description": "../LM15/../LM14/../LM13/A.lean#L129",
+    "group": "LM13-A",
+    "objects": [
+      "Arithmetic",
+      "Reconstruction"
+    ],
+    "module": "A",
+    "original": "../../GEN7/Run_125R/duck_run_20270101T211210Z/peers/ONE/REPORT.md",
+    "signature": "LM13.recover (p : LM13.State) (w v : List LM13.Stage) (h : LM13.run p w = LM13.run p v) : w = v",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3190,
+    "audit_output": "'LM13.recover' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM13.program_injective": {
+    "origin": "125R/ONE reviewing FOUR-012 FOUR-013",
+    "description": "../LM15/../LM14/../LM13/A.lean#L150",
+    "group": "LM13-A",
+    "objects": [
+      "Arithmetic",
+      "Reconstruction"
+    ],
+    "module": "A",
+    "original": "../../GEN7/Run_125R/duck_run_20270101T211210Z/peers/ONE/REPORT.md",
+    "signature": "LM13.program_injective (p : LM13.State) : Function.Injective fun w => LM13.value (LM13.run p w.reverse)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3192,
+    "audit_output": "'LM13.program_injective' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM13.factor_iff": {
+    "origin": "125R/THREE reviewing ONE-002 ONE-003",
+    "description": "../LM15/../LM14/../LM13/B.lean#L6",
+    "group": "LM13-B",
+    "objects": [
+      "Information",
+      "Observation"
+    ],
+    "module": "B",
+    "original": "../../GEN7/Run_125R/duck_run_20270101T211210Z/peers/THREE/REPORT.md",
+    "signature": "LM13.factor_iff {X Y Z : Type} [Inhabited Z] (o : X → Y) (f : X → Z) : (∃ g, f = g ∘ o) ↔ LM13.Sufficient o f",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3194,
+    "audit_output": "'LM13.factor_iff' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM13.collision": {
+    "origin": "125R/THREE reviewing ONE-002 ONE-003",
+    "description": "../LM15/../LM14/../LM13/B.lean#L17",
+    "group": "LM13-B",
+    "objects": [
+      "Information",
+      "Observation"
+    ],
+    "module": "B",
+    "original": "../../GEN7/Run_125R/duck_run_20270101T211210Z/peers/THREE/REPORT.md",
+    "signature": "LM13.collision {X Y Z : Type} {o : X → Y} {f : X → Z} {x y : X} (e : o x = o y) (d : f x ≠ f y) (g : Y → Z) :\n  g (o x) ≠ f x ∨ g (o y) ≠ f y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3196,
+    "audit_output": "'LM13.collision' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM13.cache_safe": {
+    "origin": "125R/THREE reviewing ONE-002 ONE-003",
+    "description": "../LM15/../LM14/../LM13/B.lean#L22",
+    "group": "LM13-B",
+    "objects": [
+      "Information",
+      "Observation"
+    ],
+    "module": "B",
+    "original": "../../GEN7/Run_125R/duck_run_20270101T211210Z/peers/THREE/REPORT.md",
+    "signature": "LM13.cache_safe {X Y Z I : Type} (o : X → Y) (f : I → X → Z) (g : I → Y → Z) (ok : ∀ (i : I) (x : X), g i (o x) = f i x)\n  (i : I) : LM13.Sufficient o (f i)",
+    "axioms": [],
+    "line": 3199,
+    "audit_output": "'LM13.cache_safe' does not depend on any axioms"
+  },
+  "LM13.teaching_iff": {
+    "origin": "125R/ONE reviewing FOUR-009 FOUR-010",
+    "description": "../LM15/../LM14/../LM13/C.lean#L6",
+    "group": "LM13-C",
+    "objects": [
+      "Strategy",
+      "Information"
+    ],
+    "module": "C",
+    "original": "../../GEN7/Run_125R/duck_run_20270101T211210Z/peers/ONE/REPORT.md",
+    "signature": "LM13.teaching_iff {H X Y : Type} (f : H → X → Y) (h : H) (s : Set X) :\n  LM13.Teaches f h s ↔ ∀ (g : H), g ≠ h → ∃ x ∈ s, f g x ≠ f h x",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3202,
+    "audit_output": "'LM13.teaching_iff' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM13.policy_count": {
+    "origin": "125R/ONE reviewing FOUR-009 FOUR-010",
+    "description": "../LM15/../LM14/../LM13/C.lean#L21",
+    "group": "LM13-C",
+    "objects": [
+      "Strategy",
+      "Information"
+    ],
+    "module": "C",
+    "original": "../../GEN7/Run_125R/duck_run_20270101T211210Z/peers/ONE/REPORT.md",
+    "signature": "LM13.policy_count : Fintype.card LM13.Policy = 96",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3205,
+    "audit_output": "'LM13.policy_count' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM13.positive_unique": {
+    "origin": "125R/ONE reviewing FOUR-009 FOUR-010",
+    "description": "../LM15/../LM14/../LM13/C.lean#L22",
+    "group": "LM13-C",
+    "objects": [
+      "Strategy",
+      "Information"
+    ],
+    "module": "C",
+    "original": "../../GEN7/Run_125R/duck_run_20270101T211210Z/peers/ONE/REPORT.md",
+    "signature": "LM13.positive_unique (m : Fin 6) (r d : Bool) :\n  LM13.positive (m, r, d, true, true) = [1, 0, 0] ↔ m = 0 ∧ r = true ∧ d = true",
+    "axioms": [
+      "propext"
+    ],
+    "line": 3207,
+    "audit_output": "'LM13.positive_unique' depends on axioms: [propext]"
+  },
+  "LM13.three_lessons": {
+    "origin": "125R/ONE reviewing FOUR-009 FOUR-010",
+    "description": "../LM15/../LM14/../LM13/C.lean#L32",
+    "group": "LM13-C",
+    "objects": [
+      "Strategy",
+      "Information"
+    ],
+    "module": "C",
+    "original": "../../GEN7/Run_125R/duck_run_20270101T211210Z/peers/ONE/REPORT.md",
+    "signature": "LM13.three_lessons (s : Set (Fin 3)) : LM13.Teaches LM13.lesson LM13.ideal s ↔ s = Set.univ",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3210,
+    "audit_output": "'LM13.three_lessons' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM13.witness_bound": {
+    "origin": "125R/ONE reviewing FOUR-009 FOUR-010",
+    "description": "../LM15/../LM14/../LM13/C.lean#L53",
+    "group": "LM13-C",
+    "objects": [
+      "Strategy",
+      "Information"
+    ],
+    "module": "C",
+    "original": "../../GEN7/Run_125R/duck_run_20270101T211210Z/peers/ONE/REPORT.md",
+    "signature": "LM13.witness_bound {H X Y : Type} [DecidableEq X] (f : H → X → Y) (h : H) (s : Finset X) (t : LM13.Teaches f h ↑s)\n  (g : Fin 3 → H) (diff : ∀ (i : Fin 3), g i ≠ h)\n  (disjoint : ∀ (i j : Fin 3) (x : X), f (g i) x ≠ f h x → f (g j) x ≠ f h x → i = j) : 3 ≤ s.card",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3212,
+    "audit_output": "'LM13.witness_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM13.two_with_default": {
+    "origin": "125R/ONE reviewing FOUR-009 FOUR-010",
+    "description": "../LM15/../LM14/../LM13/C.lean#L72",
+    "group": "LM13-C",
+    "objects": [
+      "Strategy",
+      "Information"
+    ],
+    "module": "C",
+    "original": "../../GEN7/Run_125R/duck_run_20270101T211210Z/peers/ONE/REPORT.md",
+    "signature": "LM13.two_with_default (s : Set (Fin 3)) : LM13.unanimous s 0 ∧ LM13.unanimous s 1 ↔ 0 ∈ s ∧ 1 ∈ s",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3216,
+    "audit_output": "'LM13.two_with_default' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM13.choice_unresolved": {
+    "origin": "125R/ONE reviewing FOUR-009 FOUR-010",
+    "description": "../LM15/../LM14/../LM13/C.lean#L82",
+    "group": "LM13-C",
+    "objects": [
+      "Strategy",
+      "Information"
+    ],
+    "module": "C",
+    "original": "../../GEN7/Run_125R/duck_run_20270101T211210Z/peers/ONE/REPORT.md",
+    "signature": "LM13.choice_unresolved : ¬LM13.unanimous {0, 1} 2",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3218,
+    "audit_output": "'LM13.choice_unresolved' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM13.antichain": {
+    "origin": "125R/THREE reviewing ONE-002 ONE-003",
+    "description": "../LM15/../LM14/../LM13/D.lean#L17",
+    "group": "LM13-D",
+    "objects": [
+      "Observation",
+      "Reconstruction"
+    ],
+    "module": "D",
+    "original": "../../GEN7/Run_125R/duck_run_20270101T211210Z/peers/THREE/REPORT.md",
+    "signature": "LM13.antichain : LM13.routes.length = 9 ∧ LM13.routes.Nodup ∧ ∀ a ∈ LM13.routes, ∀ b ∈ LM13.routes, a ⊆ b → a = b",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3220,
+    "audit_output": "'LM13.antichain' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM13.frontier": {
+    "origin": "125R/THREE reviewing ONE-002 ONE-003",
+    "description": "../LM15/../LM14/../LM13/D.lean#L22",
+    "group": "LM13-D",
+    "objects": [
+      "Observation",
+      "Reconstruction"
+    ],
+    "module": "D",
+    "original": "../../GEN7/Run_125R/duck_run_20270101T211210Z/peers/THREE/REPORT.md",
+    "signature": "LM13.frontier (s : LM13.Mask) : LM13.Sufficient (LM13.view s) LM13.loss ↔ ∃ r ∈ LM13.routes, r ⊆ s",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3222,
+    "audit_output": "'LM13.frontier' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM13.minimal_routes": {
+    "origin": "125R/THREE reviewing ONE-002 ONE-003",
+    "description": "../LM15/../LM14/../LM13/D.lean#L53",
+    "group": "LM13-D",
+    "objects": [
+      "Observation",
+      "Reconstruction"
+    ],
+    "module": "D",
+    "original": "../../GEN7/Run_125R/duck_run_20270101T211210Z/peers/THREE/REPORT.md",
+    "signature": "LM13.minimal_routes (s : LM13.Mask) :\n  (LM13.Sufficient (LM13.view s) LM13.loss ∧ ∀ t ⊆ s, LM13.Sufficient (LM13.view t) LM13.loss → t = s) ↔ s ∈ LM13.routes",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3224,
+    "audit_output": "'LM13.minimal_routes' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM13.raw_frontier": {
+    "origin": "125R/THREE reviewing ONE-002 ONE-003",
+    "description": "../LM15/../LM14/../LM13/D.lean#L74",
+    "group": "LM13-D",
+    "objects": [
+      "Observation",
+      "Reconstruction"
+    ],
+    "module": "D",
+    "original": "../../GEN7/Run_125R/duck_run_20270101T211210Z/peers/THREE/REPORT.md",
+    "signature": "LM13.raw_frontier {X Y : Type} (s : LM13.Mask) (raw : X → Y) (orders : X → LM13.Orders)\n  (extract : ∀ (x y : X), raw x = raw y → LM13.view s (orders x) = LM13.view s (orders y))\n  (ties :\n    ∀ w ∈ LM13.Witnesses, LM13.view s w.1 = LM13.view s w.2 → ∃ x y, raw x = raw y ∧ orders x = w.1 ∧ orders y = w.2) :\n  LM13.Sufficient raw (LM13.loss ∘ orders) ↔ ∃ r ∈ LM13.routes, r ⊆ s",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3227,
+    "audit_output": "'LM13.raw_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM13.fixed_width": {
+    "origin": "125R/ONE reviewing FOUR-012 FOUR-013",
+    "description": "../LM15/../LM14/../LM13/E.lean#L7",
+    "group": "LM13-E",
+    "objects": [
+      "Complexity",
+      "Information"
+    ],
+    "module": "E",
+    "original": "../../GEN7/Run_125R/duck_run_20270101T211210Z/peers/ONE/REPORT.md",
+    "signature": "LM13.fixed_width {X Y : Type} [Fintype X] [Inhabited Y] (f : X → Y) (inj : Function.Injective f) (b : ℕ) :\n  LM13.Encodes f b ↔ Fintype.card X ≤ 2 ^ b",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3233,
+    "audit_output": "'LM13.fixed_width' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM13.stage_budget": {
+    "origin": "125R/ONE reviewing FOUR-012 FOUR-013",
+    "description": "../LM15/../LM14/../LM13/E.lean#L23",
+    "group": "LM13-E",
+    "objects": [
+      "Complexity",
+      "Information"
+    ],
+    "module": "E",
+    "original": "../../GEN7/Run_125R/duck_run_20270101T211210Z/peers/ONE/REPORT.md",
+    "signature": "LM13.stage_budget (p : LM13.State) (n b : ℕ) : LM13.Encodes (LM13.outcome p n) b ↔ 3 ^ n ≤ 2 ^ b",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3236,
+    "audit_output": "'LM13.stage_budget' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM13.eight_stages": {
+    "origin": "125R/ONE reviewing FOUR-012 FOUR-013",
+    "description": "../LM15/../LM14/../LM13/E.lean#L31",
+    "group": "LM13-E",
+    "objects": [
+      "Complexity",
+      "Information"
+    ],
+    "module": "E",
+    "original": "../../GEN7/Run_125R/duck_run_20270101T211210Z/peers/ONE/REPORT.md",
+    "signature": "LM13.eight_stages : LM13.Encodes (LM13.outcome LM13.third 8) 13 ∧ ¬LM13.Encodes (LM13.outcome LM13.third 8) 12",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3238,
+    "audit_output": "'LM13.eight_stages' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM13.six_orders": {
+    "origin": "125R/ONE reviewing FOUR-012 FOUR-013",
+    "description": "../LM15/../LM14/../LM13/E.lean#L33",
+    "group": "LM13-E",
+    "objects": [
+      "Complexity",
+      "Information"
+    ],
+    "module": "E",
+    "original": "../../GEN7/Run_125R/duck_run_20270101T211210Z/peers/ONE/REPORT.md",
+    "signature": "LM13.six_orders (f : Equiv.Perm (Fin 3) → ℚ) (h : Function.Injective f) : LM13.Encodes f 3 ∧ ¬LM13.Encodes f 2",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3240,
+    "audit_output": "'LM13.six_orders' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM13.no_uniform_budget": {
+    "origin": "125R/ONE reviewing FOUR-012 FOUR-013",
+    "description": "../LM15/../LM14/../LM13/E.lean#L37",
+    "group": "LM13-E",
+    "objects": [
+      "Complexity",
+      "Information"
+    ],
+    "module": "E",
+    "original": "../../GEN7/Run_125R/duck_run_20270101T211210Z/peers/ONE/REPORT.md",
+    "signature": "LM13.no_uniform_budget (p : LM13.State) (b : ℕ) : ¬LM13.Encodes (LM13.outcome p (b + 1)) b",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3242,
+    "audit_output": "'LM13.no_uniform_budget' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  }
+}

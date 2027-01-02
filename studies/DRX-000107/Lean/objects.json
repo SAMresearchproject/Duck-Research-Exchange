@@ -1,0 +1,74 @@
+{
+  "BinaryRH.moments": {
+    "origin": "Companion 3–4",
+    "description": "../LMRH02/Registers.lean",
+    "group": "LMRH02",
+    "objects": [
+      "Arithmetic",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "BinaryRH.moments (runs : List ℕ) : 2 * BinaryRH.W runs = BinaryRH.Sp runs 2 + BinaryRH.Sp runs 1",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1254,
+    "audit_output": "'BinaryRH.moments' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BinaryRH.persistence": {
+    "origin": "Companion 3–4",
+    "description": "../LMRH02/Registers.lean",
+    "group": "LMRH02",
+    "objects": [
+      "Arithmetic",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "BinaryRH.persistence (runs : List ℕ) (n : ℕ) (h : 128 * BinaryRH.W runs ≤ n) : 64 * BinaryRH.Sp runs 2 ≤ n",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1256,
+    "audit_output": "'BinaryRH.persistence' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "BinaryRH.cap": {
+    "origin": "Companion 5",
+    "description": "../LMRH02/Registers.lean",
+    "group": "LMRH02",
+    "objects": [
+      "Arithmetic",
+      "Stability"
+    ],
+    "module": "LM10",
+    "signature": "BinaryRH.cap (x : ℕ → ℕ) (N B L : ℕ) (h : ∀ i < N, x i ≤ L) :\n  min B L * ∑ i ∈ Finset.range N, x i ≤ L * ∑ i ∈ Finset.range N, min (x i) B",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1258,
+    "audit_output": "'BinaryRH.cap' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Radial.run_route": {
+    "origin": "Companion 3–4,15",
+    "description": "../LMRH04/Bridges.lean",
+    "group": "LMRH04",
+    "objects": [
+      "Arithmetic",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Radial.run_route (runs : ℕ → List ℕ)\n  (lower : 0 < Radial.excess → ∀ᶠ (n : ℕ) in Filter.atTop, n < 64 * BinaryRH.Sp (runs n) 2)\n  (hits : ∃ᶠ (n : ℕ) in Filter.atTop, 128 * BinaryRH.W (runs n) ≤ n) : RiemannHypothesis",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1329,
+    "audit_output": "'Radial.run_route' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  }
+}

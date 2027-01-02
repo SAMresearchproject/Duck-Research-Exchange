@@ -1,0 +1,128 @@
+{
+  "LM124.scanBound": {
+    "origin": "Run 124 · TWO",
+    "description": "LM124.lean#L10",
+    "group": "LM124",
+    "objects": [
+      "Strategy",
+      "Certificates"
+    ],
+    "module": "LM124",
+    "original": "../../GEN7/Run_124/duck_run_20261231T102949Z/peers/TWO/REPORT.md",
+    "signature": "LM124.scanBound (p best : ℕ) (xs : List (ℕ × ℕ)) (z : ℕ) :\n  LM124.scan p best xs ≤ z ↔ best ≤ z ∧ ∀ v ∈ LM124.quotes p xs, v ≤ z",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "line": 3749,
+    "audit_output": "'LM124.scanBound' depends on axioms: [propext, Quot.sound]"
+  },
+  "LM124.scanAttained": {
+    "origin": "Run 124 · TWO",
+    "description": "LM124.lean#L17",
+    "group": "LM124",
+    "objects": [
+      "Strategy",
+      "Certificates"
+    ],
+    "module": "LM124",
+    "original": "../../GEN7/Run_124/duck_run_20261231T102949Z/peers/TWO/REPORT.md",
+    "signature": "LM124.scanAttained (p best : ℕ) (xs : List (ℕ × ℕ)) : LM124.scan p best xs ∈ best :: LM124.quotes p xs",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3752,
+    "audit_output": "'LM124.scanAttained' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM124.costIdentity": {
+    "origin": "Run 124 · TWO",
+    "description": "LM124.lean#L29",
+    "group": "LM124",
+    "objects": [
+      "Strategy",
+      "Certificates"
+    ],
+    "module": "LM124",
+    "original": "../../GEN7/Run_124/duck_run_20261231T102949Z/peers/TWO/REPORT.md",
+    "signature": "LM124.costIdentity (r c g : ℕ) (h : g ≤ r) : ((LM124.coordinate r c g).1 + c * if g = 0 then 1 else 0) = c * (r + 1 - g)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3754,
+    "audit_output": "'LM124.costIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM124.exactReadout": {
+    "origin": "Run 124 · THREE",
+    "description": "LM124.lean#L32",
+    "group": "LM124",
+    "objects": [
+      "Strategy",
+      "Certificates"
+    ],
+    "module": "LM124",
+    "original": "../../GEN7/Run_124/duck_run_20261231T102949Z/peers/THREE/REPORT.md",
+    "signature": "LM124.exactReadout {X Y : Type} (a : X → Y) (inv : Y → X) (ok : ∀ (x : X), inv (a x) = x) (x : X) (b : Y) :\n  a x = b ↔ x = inv b ∧ a (inv b) = b",
+    "axioms": [
+      "propext"
+    ],
+    "line": 3756,
+    "audit_output": "'LM124.exactReadout' depends on axioms: [propext]"
+  },
+  "LM124.cyclicStep": {
+    "origin": "Run 124 · THREE",
+    "description": "LM124.lean#L38",
+    "group": "LM124",
+    "objects": [
+      "Strategy",
+      "Certificates"
+    ],
+    "module": "LM124",
+    "original": "../../GEN7/Run_124/duck_run_20261231T102949Z/peers/THREE/REPORT.md",
+    "signature": "LM124.cyclicStep (a c y : ℤ) : (2 * c - 2 * a - (2 * c - 2 * a - y) % 7) % 7 = y % 7",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 3759,
+    "audit_output": "'LM124.cyclicStep' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LM124.varianceUpdate": {
+    "origin": "Run 124 · ONE",
+    "description": "LM124.lean#L39",
+    "group": "LM124",
+    "objects": [
+      "Strategy",
+      "Certificates"
+    ],
+    "module": "LM124",
+    "original": "../../GEN7/Run_124/duck_run_20261231T102949Z/peers/ONE/REPORT.md",
+    "signature": "LM124.varianceUpdate (n s q x : ℤ) : (n + 1) * (q + x * x) - (s + x) ^ 2 = n * q - s ^ 2 + q + n * x ^ 2 - 2 * s * x",
+    "axioms": [
+      "propext"
+    ],
+    "line": 3761,
+    "audit_output": "'LM124.varianceUpdate' depends on axioms: [propext]"
+  },
+  "LM124.varianceMerge": {
+    "origin": "Run 124 · ONE",
+    "description": "LM124.lean#L41",
+    "group": "LM124",
+    "objects": [
+      "Strategy",
+      "Certificates"
+    ],
+    "module": "LM124",
+    "original": "../../GEN7/Run_124/duck_run_20261231T102949Z/peers/ONE/REPORT.md",
+    "signature": "LM124.varianceMerge (n s q m t r : ℤ) :\n  (n + m) * (q + r) - (s + t) ^ 2 = n * q - s ^ 2 + (m * r - t ^ 2) + n * r + m * q - 2 * s * t",
+    "axioms": [
+      "propext"
+    ],
+    "line": 3763,
+    "audit_output": "'LM124.varianceMerge' depends on axioms: [propext]"
+  }
+}

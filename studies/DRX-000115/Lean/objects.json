@@ -1,0 +1,364 @@
+{
+  "DuckPilot.digit_cost": {
+    "origin": "115R/R-TWO-192",
+    "description": "Product identity for lists of ternary digits. Interpreting the products as optimal costs requires the parent storage and query theorems.",
+    "group": "Digit",
+    "objects": [
+      "Complexity",
+      "Erasures",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "DuckPilot.digit_cost (xs : List (Fin 3)) :\n  DuckPilot.distance xs * DuckPilot.queries xs * 3 ^ List.count 1 xs = 3 ^ xs.length * 4 ^ List.count 1 xs",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1,
+    "audit_output": "'DuckPilot.digit_cost' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "DuckPilot.erasure_gain": {
+    "origin": "115R/R-TWO-192",
+    "description": "Strict ordering of the two explicit visibility polynomials on (0,1). The model-to-polynomial derivation is separate.",
+    "group": "Digit",
+    "objects": [
+      "Complexity",
+      "Erasures",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "DuckPilot.erasure_gain (p : ℝ) (hp : 0 < p) (hq : p < 1) : 3 * p ^ 6 - 2 * p ^ 9 < (3 * p ^ 2 - 2 * p ^ 3) ^ 3",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 4,
+    "audit_output": "'DuckPilot.erasure_gain' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LMProbe.centered": {
+    "origin": "115/TWO-07",
+    "description": "Integer congruence implies equality in a short interval.",
+    "group": "Probe",
+    "objects": [
+      "Information",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "LMProbe.centered {B m x y : ℤ} (hm : 2 * B < m) (hx : -B ≤ x ∧ x ≤ B) (hy : -B ≤ y ∧ y ≤ B) (h : x ≡ y [ZMOD m]) : x = y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 8,
+    "audit_output": "'LMProbe.centered' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LMProbe.interval": {
+    "origin": "115/TWO-07",
+    "description": "Sharp injectivity threshold on the centered integer interval.",
+    "group": "Probe",
+    "objects": [
+      "Information",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "LMProbe.interval (B m : ℤ) (pos : 0 < m) :\n  (∀ (x y : ℤ), -B ≤ x ∧ x ≤ B → -B ≤ y ∧ y ≤ B → x ≡ y [ZMOD m] → x = y) ↔ 2 * B + 1 ≤ m",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 10,
+    "audit_output": "'LMProbe.interval' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LMProbe.axis": {
+    "origin": "115/TWO-07",
+    "description": "Every horizontal lattice point through radius a+b-1 belongs to the open difference region.",
+    "group": "Probe",
+    "objects": [
+      "Information",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "LMProbe.axis (a b t : ℤ) (ha : 0 < a) (hb : 0 < b) (ht : -(a + b - 1) ≤ t ∧ t ≤ a + b - 1) : LMProbe.inside a b (t, 0)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 13,
+    "audit_output": "'LMProbe.axis' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LMProbe.box": {
+    "origin": "115/TWO-07",
+    "description": "All integer points in the region satisfy both coordinate bounds.",
+    "group": "Probe",
+    "objects": [
+      "Information",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "LMProbe.box (a b : ℤ) (ha : 0 < a) (hb : 0 < b) (w : LMProbe.Point) (h : LMProbe.inside a b w) :\n  (-(a + b - 1) ≤ w.1 ∧ w.1 ≤ a + b - 1) ∧ -(a + b - 1) ≤ w.2 ∧ w.2 ≤ a + b - 1",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 15,
+    "audit_output": "'LMProbe.box' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LMProbe.digit": {
+    "origin": "115/TWO-01",
+    "description": "A common input contribution and matching residues force identical balanced output digits.",
+    "group": "Probe",
+    "objects": [
+      "Information",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "LMProbe.digit {a b : ℤ} (unit : ↑a ^ 2 + ↑b ^ 2 ≠ 0) {w v x y z u t : LMProbe.Point} (h : LMProbe.step a b w x y u)\n  (g : LMProbe.step a b v x z t) (eq : LMProbe.same 3 w v) : y = z",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 18,
+    "audit_output": "'LMProbe.digit' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LMProbe.advance": {
+    "origin": "115/TWO-07",
+    "description": "Same reply reduces the modulus by a factor of three.",
+    "group": "Probe",
+    "objects": [
+      "Information",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "LMProbe.advance {m a b : ℤ} {w v x y u t : LMProbe.Point} (h : LMProbe.step a b w x y u)\n  (g : LMProbe.step a b v x y t) : LMProbe.same (3 * m) w v ↔ LMProbe.same m u t",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 21,
+    "audit_output": "'LMProbe.advance' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LMProbe.transcript": {
+    "origin": "115/TWO-07",
+    "description": "Equal length-k transcripts iff both coordinates coincide modulo 3^k for any output-dependent policy.",
+    "group": "Probe",
+    "objects": [
+      "Information",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "LMProbe.transcript {a b : ℤ} (unit : ↑a ^ 2 + ↑b ^ 2 ≠ 0) (F : LMProbe.Machine)\n  (legal : ∀ (w x : LMProbe.Point), LMProbe.step a b w x (F w x).1 (F w x).2) (P : LMProbe.Policy) (k : ℕ)\n  (hist : List LMProbe.Point) (w v : LMProbe.Point) :\n  LMProbe.trace F P k hist w = LMProbe.trace F P k hist v ↔ LMProbe.same (3 ^ k) w v",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 24,
+    "audit_output": "'LMProbe.transcript' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LMProbe.sharp": {
+    "origin": "115/TWO-07",
+    "description": "Sharp injectivity threshold for all integer points in the open difference region. Reachability from zero is a separate parent premise.",
+    "group": "Probe",
+    "objects": [
+      "Information",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "LMProbe.sharp (a b : ℤ) (ha : 0 < a) (hb : 0 < b) (unit : ↑a ^ 2 + ↑b ^ 2 ≠ 0) (F : LMProbe.Machine)\n  (legal : ∀ (w x : LMProbe.Point), LMProbe.step a b w x (F w x).1 (F w x).2) (P : LMProbe.Policy) (k : ℕ) :\n  Set.InjOn (LMProbe.trace F P k []) {w | LMProbe.inside a b w} ↔ 2 * (a + b) - 1 ≤ 3 ^ k",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 29,
+    "audit_output": "'LMProbe.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LMProbe.bal_spec": {
+    "origin": "115/TWO-01",
+    "description": "Balanced representative interval and congruence.",
+    "group": "Probe",
+    "objects": [
+      "Information",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "LMProbe.bal_spec (z : ℤ) : (-1 ≤ LMProbe.bal z ∧ LMProbe.bal z ≤ 1) ∧ LMProbe.bal z ≡ z [ZMOD 3]",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 33,
+    "audit_output": "'LMProbe.bal_spec' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LMProbe.exists_machine": {
+    "origin": "115/TWO-01",
+    "description": "Existence of a total legal digit machine when the norm is invertible modulo three.",
+    "group": "Probe",
+    "objects": [
+      "Information",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "LMProbe.exists_machine (a b : ℤ) (unit : ↑a ^ 2 + ↑b ^ 2 ≠ 0) :\n  ∃ F, ∀ (w x : LMProbe.Point), LMProbe.step a b w x (F w x).1 (F w x).2",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 35,
+    "audit_output": "'LMProbe.exists_machine' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LMProbe.reverse_step": {
+    "origin": "115/TWO-01",
+    "description": "Inverse update with conjugated coefficients.",
+    "group": "Probe",
+    "objects": [
+      "Information",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "LMProbe.reverse_step {a b : ℤ} {w y u : LMProbe.Point} {x : LMProbe.PairDigit}\n  (h : LMProbe.step a b w (LMProbe.input a b x) y u) :\n  LMProbe.step a (-b) (-w) (a * y.1 - b * y.2, b * y.1 + a * y.2) (↑x) (-u)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 38,
+    "audit_output": "'LMProbe.reverse_step' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LMProbe.perm": {
+    "origin": "115/TWO-01",
+    "description": "The digit map is bijective for every carry under the unit condition.",
+    "group": "Probe",
+    "objects": [
+      "Information",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "LMProbe.perm {a b : ℤ} (F : LMProbe.Machine) (legal : ∀ (w x : LMProbe.Point), LMProbe.step a b w x (F w x).1 (F w x).2)\n  (unit : ↑a ^ 2 + ↑b ^ 2 ≠ 0) (w : LMProbe.Point) : Function.Bijective (LMProbe.emit F legal w)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 42,
+    "audit_output": "'LMProbe.perm' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LMProbe.uniform": {
+    "origin": "115/TWO-07",
+    "description": "Input and output words are in bijection at any length for each fixed initial state. Uniform counting interpretation.",
+    "group": "Probe",
+    "objects": [
+      "Information",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "LMProbe.uniform {a b : ℤ} (F : LMProbe.Machine)\n  (legal : ∀ (w x : LMProbe.Point), LMProbe.step a b w x (F w x).1 (F w x).2) (unit : ↑a ^ 2 + ↑b ^ 2 ≠ 0) (n : ℕ)\n  (w : LMProbe.Point) : Function.Bijective (LMProbe.output F legal n w)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 45,
+    "audit_output": "'LMProbe.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LMProbe.norm_unit": {
+    "origin": "115/TWO-01",
+    "description": "Coprimality implies the required norm condition modulo three.",
+    "group": "Probe",
+    "objects": [
+      "Information",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "LMProbe.norm_unit (a b : ℤ) (cop : a.gcd b = 1) : ↑a ^ 2 + ↑b ^ 2 ≠ 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 49,
+    "audit_output": "'LMProbe.norm_unit' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "LMProbe.examples": {
+    "origin": "115/TWO-07",
+    "description": "The (4,1) and (4,3) two-probe distinction and three-probe sufficiency for (4,3).",
+    "group": "Probe",
+    "objects": [
+      "Information",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "LMProbe.examples (F G : LMProbe.Machine) (hF : ∀ (w x : LMProbe.Point), LMProbe.step 4 1 w x (F w x).1 (F w x).2)\n  (hG : ∀ (w x : LMProbe.Point), LMProbe.step 4 3 w x (G w x).1 (G w x).2) (P : LMProbe.Policy) :\n  Set.InjOn (LMProbe.trace F P 2 []) {w | LMProbe.inside 4 1 w} ∧\n    ¬Set.InjOn (LMProbe.trace G P 2 []) {w | LMProbe.inside 4 3 w} ∧\n      Set.InjOn (LMProbe.trace G P 3 []) {w | LMProbe.inside 4 3 w}",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 51,
+    "audit_output": "'LMProbe.examples' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Catchup.blind": {
+    "origin": "115/ONE-108 115R/R-THREE-026 116S/S-THREE-001",
+    "description": "Phase blindness and exact first boundary difference for specified modes and equal edge amplitudes. Physical sensor expansion separate.",
+    "group": "Observation119",
+    "objects": [
+      "Calibration",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Catchup.blind {N : ℕ} {z : ℂ} (hz : IsPrimitiveRoot z N) (s : Finset ℤ) (h : ∀ k ∈ s, k.natAbs < N) (c : ℤ → ℂ)\n  (u v : ℂ) : Catchup.observe N z s c u = Catchup.observe N z s c v",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 189,
+    "audit_output": "'Catchup.blind' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Catchup.half_turn": {
+    "origin": "115/ONE-108 115R/R-THREE-026 116S/S-THREE-001",
+    "description": "Phase blindness and exact first boundary difference for specified modes and equal edge amplitudes. Physical sensor expansion separate.",
+    "group": "Observation119",
+    "objects": [
+      "Calibration",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Catchup.half_turn {N : ℕ} {z : ℂ} (hz : IsPrimitiveRoot z N) (u b : ℂ) (hu : u ^ N = -1) :\n  Catchup.edge N z 1 b - Catchup.edge N z u b = 4 * ↑N * b",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 192,
+    "audit_output": "'Catchup.half_turn' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Catchup.onset": {
+    "origin": "115/ONE-108 115R/R-THREE-026 116S/S-THREE-001",
+    "description": "Phase blindness and exact first boundary difference for specified modes and equal edge amplitudes. Physical sensor expansion separate.",
+    "group": "Observation119",
+    "objects": [
+      "Calibration",
+      "Observation"
+    ],
+    "module": "LM10",
+    "signature": "Catchup.onset {N : ℕ} {z : ℂ} (hz : IsPrimitiveRoot z N) (s : Finset ℤ) (h : ∀ k ∈ s, k.natAbs < N) (c : ℤ → ℂ)\n  (u b : ℂ) (hu : u ^ N = -1) :\n  Catchup.observe N z s c 1 + Catchup.edge N z 1 b - (Catchup.observe N z s c u + Catchup.edge N z u b) = 4 * ↑N * b",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 195,
+    "audit_output": "'Catchup.onset' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  }
+}

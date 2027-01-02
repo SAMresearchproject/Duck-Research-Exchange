@@ -1,0 +1,5 @@
+# Parent proposal reconciliation
+
+- ONE/UPDATE_INDEX.md, ONE-005,026–028,047–052. Add wheel consistency and streaming table validation to SAMcalc with explicit writer and reader phase flags. bounds.log and audit.log provide regressions. Cache one reduced transition relation to reuse masks, at the cost of retaining the timing convention and preprocessing.
+- TWO/UPDATE_INDEX.md, TWO-030,074–076. Preserve failed width proposals and certified endpoint comparisons separately when retrying precision. TWO/threshold.log and attempts/threshold.py show why. Extra interval work buys a reproducible sign certificate. Complete Duck return export would avoid preview loss as documented for TWO_PACKET_RATE outside this assignment.
+- FOUR/UPDATE_INDEX.md, FOUR-003,008–009,016,025. Support labeled rational pilot lists and centered residue decoding separately. Validate the layout and both constant branches. Common denominators increase integer sizes. Type panel inversion should return multiplicities and transparent mass explicitly to prevent label overinterpretation. finite.log checks collision inputs. No DI changes identified.

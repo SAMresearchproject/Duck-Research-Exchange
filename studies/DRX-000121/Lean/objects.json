@@ -1,0 +1,1023 @@
+{
+  "Threshold.richLower": {
+    "origin": "121/FOUR_Budget",
+    "description": "FOUR_Budget.lean#L3",
+    "group": "LM10-replay",
+    "objects": [
+      "Certificates",
+      "Complexity",
+      "Faults",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Threshold.richLower (b m h : ℕ) (m0 : m = b) (h0 : b < h) : 2 * b + 1 ≤ m + h",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1550,
+    "audit_output": "'Threshold.richLower' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Threshold.tailMiss": {
+    "origin": "121/FOUR_Budget",
+    "description": "FOUR_Budget.lean#L4",
+    "group": "LM10-replay",
+    "objects": [
+      "Certificates",
+      "Complexity",
+      "Faults",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Threshold.tailMiss (b m h : ℕ) (a : m = b + 1) (c : h ≤ b) : 68 + 350 * (m + h) ≤ (2 * b + 1) * 350 + 68",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1552,
+    "audit_output": "'Threshold.tailMiss' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Threshold.tailHit": {
+    "origin": "121/FOUR_Budget",
+    "description": "FOUR_Budget.lean#L6",
+    "group": "LM10-replay",
+    "objects": [
+      "Certificates",
+      "Complexity",
+      "Faults",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Threshold.tailHit (b m h e : ℕ) (a : m ≤ b) (c : h + e = b + 1) (d : 1 ≤ b - m + e) :\n  68 + 350 * (m + h) + (2 * (b - m) + 1) * (5 + 18 + 68) ≤ (2 * b + 1) * 350 + 68",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1554,
+    "audit_output": "'Threshold.tailHit' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Threshold.exactLast": {
+    "origin": "121/FOUR_Budget",
+    "description": "FOUR_Budget.lean#L8",
+    "group": "LM10-replay",
+    "objects": [
+      "Certificates",
+      "Complexity",
+      "Faults",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Threshold.exactLast (b m h e : ℕ) (a : m ≤ b) (c : h + e = b + 1) (d : b - m + e = 0) :\n  m = b ∧ e = 0 ∧ m + h = 2 * b + 1",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1557,
+    "audit_output": "'Threshold.exactLast' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Depth.lower0": {
+    "origin": "121/FOUR_Depth",
+    "description": "FOUR_Depth.lean#L7",
+    "group": "LM10-replay",
+    "objects": [
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Depth.lower0 (L : ℕ) : Depth.envelope L ≤ 0 + 199 * L",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1560,
+    "audit_output": "'Depth.lower0' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Depth.lower1": {
+    "origin": "121/FOUR_Depth",
+    "description": "FOUR_Depth.lean#L11",
+    "group": "LM10-replay",
+    "objects": [
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Depth.lower1 (L : ℕ) : Depth.envelope L ≤ 995 + 141 * L",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1562,
+    "audit_output": "'Depth.lower1' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Depth.lower2": {
+    "origin": "121/FOUR_Depth",
+    "description": "FOUR_Depth.lean#L15",
+    "group": "LM10-replay",
+    "objects": [
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Depth.lower2 (L : ℕ) : Depth.envelope L ≤ 3582 + 120 * L",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1564,
+    "audit_output": "'Depth.lower2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Depth.lower3": {
+    "origin": "121/FOUR_Depth",
+    "description": "FOUR_Depth.lean#L19",
+    "group": "LM10-replay",
+    "objects": [
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Depth.lower3 (L : ℕ) : Depth.envelope L ≤ 3533 + 120 * L",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1566,
+    "audit_output": "'Depth.lower3' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Depth.lower4": {
+    "origin": "121/FOUR_Depth",
+    "description": "FOUR_Depth.lean#L23",
+    "group": "LM10-replay",
+    "objects": [
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Depth.lower4 (L : ℕ) : Depth.envelope L ≤ 13532 + 101 * L",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1568,
+    "audit_output": "'Depth.lower4' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Depth.lower5": {
+    "origin": "121/FOUR_Depth",
+    "description": "FOUR_Depth.lean#L27",
+    "group": "LM10-replay",
+    "objects": [
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Depth.lower5 (L : ℕ) : Depth.envelope L ≤ 10583 + 101 * L",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1570,
+    "audit_output": "'Depth.lower5' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Depth.lower6": {
+    "origin": "121/FOUR_Depth",
+    "description": "FOUR_Depth.lean#L31",
+    "group": "LM10-replay",
+    "objects": [
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Depth.lower6 (L : ℕ) : Depth.envelope L ≤ 11742 + 101 * L",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1572,
+    "audit_output": "'Depth.lower6' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Depth.lower7": {
+    "origin": "121/FOUR_Depth",
+    "description": "FOUR_Depth.lean#L35",
+    "group": "LM10-replay",
+    "objects": [
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Depth.lower7 (L : ℕ) : Depth.envelope L ≤ 11693 + 101 * L",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1574,
+    "audit_output": "'Depth.lower7' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Depth.lower8": {
+    "origin": "121/FOUR_Depth",
+    "description": "FOUR_Depth.lean#L39",
+    "group": "LM10-replay",
+    "objects": [
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Depth.lower8 (L : ℕ) : Depth.envelope L ≤ 69650 + 91 * L",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1576,
+    "audit_output": "'Depth.lower8' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Depth.lower9": {
+    "origin": "121/FOUR_Depth",
+    "description": "FOUR_Depth.lean#L43",
+    "group": "LM10-replay",
+    "objects": [
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Depth.lower9 (L : ℕ) : Depth.envelope L ≤ 50345 + 91 * L",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1578,
+    "audit_output": "'Depth.lower9' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Depth.lower10": {
+    "origin": "121/FOUR_Depth",
+    "description": "FOUR_Depth.lean#L47",
+    "group": "LM10-replay",
+    "objects": [
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Depth.lower10 (L : ℕ) : Depth.envelope L ≤ 45582 + 91 * L",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1580,
+    "audit_output": "'Depth.lower10' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Depth.lower11": {
+    "origin": "121/FOUR_Depth",
+    "description": "FOUR_Depth.lean#L51",
+    "group": "LM10-replay",
+    "objects": [
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Depth.lower11 (L : ℕ) : Depth.envelope L ≤ 45533 + 91 * L",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1582,
+    "audit_output": "'Depth.lower11' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Depth.lower12": {
+    "origin": "121/FOUR_Depth",
+    "description": "FOUR_Depth.lean#L55",
+    "group": "LM10-replay",
+    "objects": [
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Depth.lower12 (L : ℕ) : Depth.envelope L ≤ 48882 + 91 * L",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1584,
+    "audit_output": "'Depth.lower12' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Depth.lower13": {
+    "origin": "121/FOUR_Depth",
+    "description": "FOUR_Depth.lean#L59",
+    "group": "LM10-replay",
+    "objects": [
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Depth.lower13 (L : ℕ) : Depth.envelope L ≤ 45933 + 91 * L",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1586,
+    "audit_output": "'Depth.lower13' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Depth.lower14": {
+    "origin": "121/FOUR_Depth",
+    "description": "FOUR_Depth.lean#L63",
+    "group": "LM10-replay",
+    "objects": [
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Depth.lower14 (L : ℕ) : Depth.envelope L ≤ 47092 + 91 * L",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1588,
+    "audit_output": "'Depth.lower14' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Depth.lower15": {
+    "origin": "121/FOUR_Depth",
+    "description": "FOUR_Depth.lean#L67",
+    "group": "LM10-replay",
+    "objects": [
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Depth.lower15 (L : ℕ) : Depth.envelope L ≤ 47043 + 91 * L",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1590,
+    "audit_output": "'Depth.lower15' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "SignFold.bounds": {
+    "origin": "121/FOUR_Lemma",
+    "description": "FOUR_Lemma.lean#L6",
+    "group": "LM10-replay",
+    "objects": [
+      "Arithmetic",
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "SignFold.bounds (B t : ℤ) (b : 3 ≤ B) (lo : -2 ≤ t) (hi : 2 * t < 5 * B - 4) :\n  0 ≤ SignFold.mag B t ∧\n    SignFold.mag B t < B ∧\n      (t = -SignFold.mag B t ∨\n        t = SignFold.mag B t ∨ t = 2 * B - 1 - SignFold.mag B t ∨ t = 2 * B - 1 + SignFold.mag B t)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1592,
+    "audit_output": "'SignFold.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "SignFold.splitSq": {
+    "origin": "121/FOUR_Lemma",
+    "description": "FOUR_Lemma.lean#L12",
+    "group": "LM10-replay",
+    "objects": [
+      "Arithmetic",
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "SignFold.splitSq (B L q e : ℤ) : L + B * (2 * q + e) - 2 = L + q + B * e - 2 + (2 * B - 1) * q",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1598,
+    "audit_output": "'SignFold.splitSq' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "SignFold.unique": {
+    "origin": "121/FOUR_Lemma",
+    "description": "FOUR_Lemma.lean#L17",
+    "group": "LM10-replay",
+    "objects": [
+      "Arithmetic",
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "SignFold.unique (B x y : ℤ) (hx : 0 ≤ x ∧ x < B) (hy : 0 ≤ y ∧ y < B) (h : x = y ∨ x + y = 2 * B - 1) : x = y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1600,
+    "audit_output": "'SignFold.unique' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "SignFold.cover": {
+    "origin": "121/FOUR_Lemma",
+    "description": "FOUR_Lemma.lean#L21",
+    "group": "LM10-replay",
+    "objects": [
+      "Arithmetic",
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "SignFold.cover (B x : ℤ) (hx : 0 ≤ x ∧ x < 2 * B - 1) : ∃ y, 0 ≤ y ∧ y < B ∧ (x = y ∨ x + y = 2 * B - 1)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1602,
+    "audit_output": "'SignFold.cover' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "ImageWidth.localCount": {
+    "origin": "121/FOUR_Width",
+    "description": "FOUR_Width.lean#L3",
+    "group": "LM10-replay",
+    "objects": [
+      "Arithmetic",
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "ImageWidth.localCount (q pairs size : ℕ) (u v : ℤ) (h : 8 * ↑pairs = ↑q - u - 4 - 2 - 2 * v)\n  (h2 : 2 * (size + 1 + pairs) = q + 1) : 8 * ↑size = 3 * ↑q + 2 + u + 2 * v",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1604,
+    "audit_output": "'ImageWidth.localCount' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "ImageWidth.density": {
+    "origin": "121/FOUR_Width",
+    "description": "FOUR_Width.lean#L8",
+    "group": "LM10-replay",
+    "objects": [
+      "Arithmetic",
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "ImageWidth.density (q size : ℕ) (u v : ℤ) (h : 8 * ↑size = 3 * ↑q + 2 + u + 2 * v) (hu : u ≤ 1) (hv : v ≤ 1)\n  (hq : 7 ≤ q) : 28 * size ≤ 13 * q",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1607,
+    "audit_output": "'ImageWidth.density' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "ImageWidth.twoFactors": {
+    "origin": "121/FOUR_Width",
+    "description": "FOUR_Width.lean#L13",
+    "group": "LM10-replay",
+    "objects": [
+      "Arithmetic",
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "ImageWidth.twoFactors (x y q r k total M : ℕ) (u : 28 * x ≤ 13 * q) (v : 28 * y ≤ 13 * r) (hc : total ≤ x * y * k)\n  (hm : M = q * r * k) (hp : 0 < M) : 4 * total < M",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1610,
+    "audit_output": "'ImageWidth.twoFactors' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "ImageWidth.primeCase": {
+    "origin": "121/FOUR_Width",
+    "description": "FOUR_Width.lean#L26",
+    "group": "LM10-replay",
+    "objects": [
+      "Arithmetic",
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "ImageWidth.primeCase (q size h : ℕ) (a : 8 * size = 3 * q + 3) (b : q + 1 = 8 * h) :\n  size = 3 * h ∧ 2 * h < size ∧ size ≤ 4 * h",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1613,
+    "audit_output": "'ImageWidth.primeCase' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Chain.bound": {
+    "origin": "121/ONE_Cost",
+    "description": "ONE_Cost.lean#L8",
+    "group": "LM10-replay",
+    "objects": [
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Chain.bound {D b n cost : ℕ} (p : Chain.Bill D b n cost) : cost ≤ (b + 1) * n + b * D",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1616,
+    "audit_output": "'Chain.bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Chain.debit": {
+    "origin": "121/ONE_Cost",
+    "description": "ONE_Cost.lean#L17",
+    "group": "LM10-replay",
+    "objects": [
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Chain.debit (r replies top correct : ℕ) (h : replies = r + top) (hc : correct ≤ top) (hf : replies ≤ correct + r) :\n  correct = top ∧ replies = correct + r",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1618,
+    "audit_output": "'Chain.debit' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Chain.win": {
+    "origin": "121/ONE_Cost",
+    "description": "ONE_Cost.lean#L22",
+    "group": "LM10-replay",
+    "objects": [
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Chain.win (r replies top correct : ℕ) (hw : r < top) (hf : replies ≤ correct + r)\n  (hd : correct ≠ top → correct + top ≤ replies) : correct = top",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1621,
+    "audit_output": "'Chain.win' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Hybrid.bound": {
+    "origin": "121/ONE_Hybrid",
+    "description": "ONE_Hybrid.lean#L14",
+    "group": "LM10-replay",
+    "objects": [
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Hybrid.bound {r n c : ℕ} (h : Hybrid.Bill r n c) : (r = 0 → c ≤ 3 * n + 4) ∧ (r = 1 → c ≤ 2 * n + 3) ∧ (r = 2 → c = n)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1624,
+    "audit_output": "'Hybrid.bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Hybrid.lower": {
+    "origin": "121/ONE_Hybrid",
+    "description": "ONE_Hybrid.lean#L18",
+    "group": "LM10-replay",
+    "objects": [
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Hybrid.lower (n l prior final : ℕ) (last : 1 ≤ l) (fits : l ≤ n) (h : 3 * (n - l) ≤ prior) (hf : 7 * l ≤ final) :\n  3 * n + 4 ≤ prior + final",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1626,
+    "audit_output": "'Hybrid.lower' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Hybrid.capped": {
+    "origin": "121/ONE_Hybrid",
+    "description": "ONE_Hybrid.lean#L21",
+    "group": "LM10-replay",
+    "objects": [
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Hybrid.capped (f e u v w z x y c : ℕ) (badA : u + w ≤ f) (badB : v + w ≤ f)\n  (calls : c ≤ z + x + y + u * (e + 1) + v * (e + 1) + w * (2 * e + 1)) (disagreements : z + x + y ≤ 2 * e) :\n  c + 1 ≤ 2 * f * (e + 1) + 2 * e + 1",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1629,
+    "audit_output": "'Hybrid.capped' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Recovery.capacity": {
+    "origin": "121/ONE_Lemma",
+    "description": "ONE_Lemma.lean#L7",
+    "group": "LM10-replay",
+    "objects": [
+      "Certificates",
+      "Complexity",
+      "Faults",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Recovery.capacity (D : ℕ) (ls : List ℕ) (h : Recovery.Good D ls) : ls.sum + D ≤ 2 ^ ls.length * D",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1633,
+    "audit_output": "'Recovery.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Recovery.attain": {
+    "origin": "121/ONE_Lemma",
+    "description": "ONE_Lemma.lean#L17",
+    "group": "LM10-replay",
+    "objects": [
+      "Certificates",
+      "Complexity",
+      "Faults",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Recovery.attain (D k n : ℕ) (hd : 0 < D) (hl : k ≤ n) (hu : n + D ≤ 2 ^ k * D) :\n  ∃ ls, Recovery.Good D ls ∧ ls.length = k ∧ ls.sum = n",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1635,
+    "audit_output": "'Recovery.attain' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Separation.spare": {
+    "origin": "121/ONE_Separation",
+    "description": "ONE_Separation.lean#L6",
+    "group": "LM10-replay",
+    "objects": [
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Separation.spare {I Q A : Type} [DecidableEq A] {T : LM09.Table I Q A} {b B : ℕ} {x y : LM09.Score I} (q : Q)\n  (next : ∀ (a : A), T.Can b (B - T.price q) (LM09.Table.bump T.left q a x) (LM09.Table.bump T.right q a y)) (i : I)\n  (hx : x i ≤ b) (hy : y i ≤ b) : b - x i ≤ B - T.price q",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1638,
+    "audit_output": "'Separation.spare' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Separation.last": {
+    "origin": "121/ONE_Separation",
+    "description": "ONE_Separation.lean#L23",
+    "group": "LM10-replay",
+    "objects": [
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Separation.last {I Q A : Type} [DecidableEq A] {T : LM09.Table I Q A} {b B : ℕ} {x y : LM09.Score I}\n  (ok : T.Can b B x y) (alive : ∃ i, x i ≤ b ∧ y i ≤ b) {S : Type} (X Y : S → LM09.Score I) (V : S → ℕ)\n  (step :\n    ∀ (s : S) (q : Q),\n      ∃ a t, X t = LM09.Table.bump T.left q a (X s) ∧ Y t = LM09.Table.bump T.right q a (Y s) ∧ V s ≤ T.price q + V t)\n  (terminal : ∀ (s : S), LM09.Table.Done b (X s) (Y s) → ∀ (i : I), V s ≤ b - X s i) (s : S) (ex : x = X s)\n  (ey : y = Y s) : V s ≤ B",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1642,
+    "audit_output": "'Separation.last' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Separation.screens": {
+    "origin": "121/ONE_Separation",
+    "description": "ONE_Separation.lean#L65",
+    "group": "LM10-replay",
+    "objects": [
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Separation.screens {J K Q : Type} [Fintype K] {T : LM09.Table (J × K) Q Bool} {b B a : ℕ} {d : LM09.Score J}\n  (P : ℕ → LM09.Score J → ℕ)\n  (endBound :\n    ∀ (x : ℕ) (y : LM09.Score J) (z : LM09.Score K),\n      LM09.Table.Done b (Separation.L { x := x, y := y, z := z }) (Separation.R { x := x, y := y, z := z }) →\n        P x y ≤ ∑ k, z k + (b - x))\n  (left : ∀ (i : J × K) (q : Q), T.left i q = false)\n  (menu :\n    ∀ (q : Q),\n      (∃ f, (∀ (i : J × K), T.right i q = f i.2) ∧ (∑ k, if f k = true then 1 else 0) ≤ T.price q) ∨\n        ∃ g,\n          (∀ (i : J × K), T.right i q = g i.1) ∧\n            ∀ (x : ℕ) (y : LM09.Score J),\n              ∃ r, P x y ≤ T.price q + P (x + if false = r then 0 else 1) fun j => y j + if g j = r then 0 else 1)\n  (ok : T.Can b B (fun x => a) fun i => d i.1) (live : ∃ i, a ≤ b ∧ d i.1 ≤ b) : P a d ≤ B",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1650,
+    "audit_output": "'Separation.screens' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Separation.coverage": {
+    "origin": "121/ONE_Separation",
+    "description": "ONE_Separation.lean#L112",
+    "group": "LM10-replay",
+    "objects": [
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Separation.coverage {J K : Type} [Fintype K] (P : ℕ → LM09.Score J → ℕ) (b : ℕ)\n  (gone : ∀ (x : ℕ) (y : LM09.Score J), b < x → P x y = 0)\n  (stop : ∀ (x : ℕ) (y : LM09.Score J), x ≤ b → ∃ j, P x y ≤ Fintype.card K * (b + 1 - y j) + (b - x)) (x : ℕ)\n  (y : LM09.Score J) (z : LM09.Score K)\n  (h : LM09.Table.Done b (Separation.L { x := x, y := y, z := z }) (Separation.R { x := x, y := y, z := z })) :\n  P x y ≤ ∑ k, z k + (b - x)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1666,
+    "audit_output": "'Separation.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "MP.fixed": {
+    "origin": "121/THREE_Residual",
+    "description": "THREE_Residual.lean#L12",
+    "group": "LM10-replay",
+    "objects": [
+      "Arithmetic",
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "MP.fixed {I Q : Type} (T : LM09.Table I Q Bool) {b B : ℕ} {x y : LM09.Score I}\n  (zero : ∀ (i : I) (q : Q), T.left i q = false) (qs : List Q) (pay : MP.bill T qs ≤ B)\n  (sep : ∀ (i : I), 2 * b + 1 ≤ x i + y i + MP.hits T i qs) : T.Can b B x y",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1673,
+    "audit_output": "'MP.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "MP.extract": {
+    "origin": "121/THREE_Residual",
+    "description": "THREE_Residual.lean#L29",
+    "group": "LM10-replay",
+    "objects": [
+      "Arithmetic",
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "MP.extract {I Q : Type} (T : LM09.Table I Q Bool) {b B : ℕ} {x y : LM09.Score I}\n  (zero : ∀ (i : I) (q : Q), T.left i q = false) (z : I)\n  (common : ∀ (q : Q), T.right z q = true → ∀ (i : I), T.right i q = true) (ok : T.Can b B x y)\n  (same : ∀ (i : I), x i = x z) (live : x z ≤ b) (anchor : x z < b → y z ≤ b) :\n  ∃ qs, MP.bill T qs ≤ B ∧ ∀ (i : I), 2 * b + 1 ≤ x i + y i + MP.hits T i qs",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1677,
+    "audit_output": "'MP.extract' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "MP.priceSum": {
+    "origin": "121/THREE_Residual",
+    "description": "THREE_Residual.lean#L72",
+    "group": "LM10-replay",
+    "objects": [
+      "Arithmetic",
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "MP.priceSum {I Q : Type} (T : LM09.Table I Q Bool) (rows : Finset I) (w : I → ℕ) (qs : List Q)\n  (upper : ∀ q ∈ qs, (∑ i ∈ rows, w i * if T.right i q = true then 1 else 0) ≤ T.price q) :\n  ∑ i ∈ rows, w i * MP.hits T i qs ≤ MP.bill T qs",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "line": 1683,
+    "audit_output": "'MP.priceSum' depends on axioms: [propext, Quot.sound]"
+  },
+  "MP.tightSum": {
+    "origin": "121/THREE_Residual",
+    "description": "THREE_Residual.lean#L82",
+    "group": "LM10-replay",
+    "objects": [
+      "Arithmetic",
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "MP.tightSum {I Q : Type} (T : LM09.Table I Q Bool) (rows : Finset I) (w : I → ℕ) (qs : List Q)\n  (tight : ∀ q ∈ qs, (∑ i ∈ rows, w i * if T.right i q = true then 1 else 0) = T.price q) :\n  ∑ i ∈ rows, w i * MP.hits T i qs = MP.bill T qs",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "line": 1687,
+    "audit_output": "'MP.tightSum' depends on axioms: [propext, Quot.sound]"
+  },
+  "MP.extras": {
+    "origin": "121/THREE_Residual",
+    "description": "THREE_Residual.lean#L92",
+    "group": "LM10-replay",
+    "objects": [
+      "Arithmetic",
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "MP.extras {I Q : Type} (T : LM09.Table I Q Bool) (i : I) (qs : List Q) (q : Q) (n : ℕ)\n  (full : ∀ (a : I), T.right a q = true) :\n  MP.hits T i (qs ++ List.replicate n q) = MP.hits T i qs + n ∧\n    MP.bill T (qs ++ List.replicate n q) = MP.bill T qs + n * T.price q",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1691,
+    "audit_output": "'MP.extras' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "MP.cleanPrice": {
+    "origin": "121/THREE_Residual",
+    "description": "THREE_Residual.lean#L106",
+    "group": "LM10-replay",
+    "objects": [
+      "Arithmetic",
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "MP.cleanPrice {I Q : Type} (T : LM09.Table I Q Bool) (b h : ℕ) (hb : h ≤ b) (y : LM09.Score I)\n  (zero : ∀ (i : I) (q : Q), T.left i q = false) (z : I)\n  (common : ∀ (q : Q), T.right z q = true → ∀ (i : I), T.right i q = true) (q : Q)\n  (full : ∀ (i : I), T.right i q = true) (pos : List Q) (rows : Finset I) (w : I → ℕ)\n  (consistent : ∀ (i : I), h ≤ y i + MP.hits T i pos) (anchor : y z ≤ b) (rowEq : ∀ i ∈ rows, h = y i + MP.hits T i pos)\n  (upper : ∀ (r : Q), (∑ i ∈ rows, w i * if T.right i r = true then 1 else 0) ≤ T.price r)\n  (tight : ∀ r ∈ q :: pos, (∑ i ∈ rows, w i * if T.right i r = true then 1 else 0) = T.price r) (B : ℕ) :\n  T.Can b B (fun x => h) y ↔ MP.bill T pos + (2 * b + 1 - 2 * h) * T.price q ≤ B",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1696,
+    "audit_output": "'MP.cleanPrice' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Endpoint.twoRoots": {
+    "origin": "121/TWO_Lemma",
+    "description": "TWO_Lemma.lean#L3",
+    "group": "LM10-replay",
+    "objects": [
+      "Arithmetic",
+      "Complexity",
+      "Information"
+    ],
+    "module": "LM10",
+    "signature": "Endpoint.twoRoots {R : Type} [CommRing R] [IsDomain R] (p k : ℕ) (hk : 2 * k = p + 1) (hm : 2 ^ p = 1) (x : R) :\n  x ^ 2 - 2 = 0 ↔ x = 2 ^ k ∨ x = -2 ^ k",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1705,
+    "audit_output": "'Endpoint.twoRoots' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Endpoint121.shortcut": {
+    "origin": "121/EndpointFull",
+    "description": "EndpointFull.lean#L5",
+    "group": "LM10",
+    "objects": [
+      "Arithmetic",
+      "Certificates",
+      "Complexity"
+    ],
+    "module": "LM10",
+    "signature": "Endpoint121.shortcut (p : ℕ) (h : 3 ≤ p) (odd : Odd p) :\n  Nat.Prime (mersenne p) ↔\n    LucasLehmer.sZMod p (p - 3) = 2 ^ ((p + 1) / 2) ∨ LucasLehmer.sZMod p (p - 3) = -2 ^ ((p + 1) / 2)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1708,
+    "audit_output": "'Endpoint121.shortcut' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Checkpoint121.peak_le": {
+    "origin": "121/Checkpoint121",
+    "description": "Checkpoint121.lean#L15",
+    "group": "LM10",
+    "objects": [
+      "Certificates",
+      "Complexity",
+      "Faults"
+    ],
+    "module": "LM10",
+    "signature": "Checkpoint121.peak_le {xs : List ℕ} (pos : ∀ j ∈ xs, 0 < j) (D : ℕ) : Checkpoint121.peak xs ≤ D ↔ Recovery.Good D xs",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1712,
+    "audit_output": "'Checkpoint121.peak_le' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Checkpoint121.clean": {
+    "origin": "121/Checkpoint121",
+    "description": "Checkpoint121.lean#L25",
+    "group": "LM10",
+    "objects": [
+      "Certificates",
+      "Complexity",
+      "Faults"
+    ],
+    "module": "LM10",
+    "signature": "Checkpoint121.clean (xs : List ℕ) (b : ℕ) : Checkpoint121.Charge xs b ((b + 1) * xs.sum)",
+    "axioms": [
+      "propext"
+    ],
+    "line": 1714,
+    "audit_output": "'Checkpoint121.clean' depends on axioms: [propext]"
+  },
+  "Checkpoint121.worst": {
+    "origin": "121/Checkpoint121",
+    "description": "Checkpoint121.lean#L31",
+    "group": "LM10",
+    "objects": [
+      "Certificates",
+      "Complexity",
+      "Faults"
+    ],
+    "module": "LM10",
+    "signature": "Checkpoint121.worst (xs : List ℕ) (b : ℕ) : Checkpoint121.Charge xs b ((b + 1) * xs.sum + b * Checkpoint121.peak xs)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1716,
+    "audit_output": "'Checkpoint121.worst' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Checkpoint121.upper": {
+    "origin": "121/Checkpoint121",
+    "description": "Checkpoint121.lean#L50",
+    "group": "LM10",
+    "objects": [
+      "Certificates",
+      "Complexity",
+      "Faults"
+    ],
+    "module": "LM10",
+    "signature": "Checkpoint121.upper {xs : List ℕ} {b cost D : ℕ} (c : Checkpoint121.Charge xs b cost) (g : Recovery.Good D xs) :\n  cost ≤ (b + 1) * xs.sum + b * D",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1718,
+    "audit_output": "'Checkpoint121.upper' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Checkpoint121.minimax": {
+    "origin": "121/Checkpoint121",
+    "description": "Checkpoint121.lean#L61",
+    "group": "LM10",
+    "objects": [
+      "Certificates",
+      "Complexity",
+      "Faults"
+    ],
+    "module": "LM10",
+    "signature": "Checkpoint121.minimax (n k b D : ℕ) (hk : 0 < k) (hn : k ≤ n) (cap : n + D ≤ 2 ^ k * D)\n  (tight : ∀ d < D, 2 ^ k * d < n + d) : IsLeast {W | Checkpoint121.feasible n k b W} ((b + 1) * n + b * D)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1721,
+    "audit_output": "'Checkpoint121.minimax' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Checkpoint121.exactPrice": {
+    "origin": "121/Checkpoint121",
+    "description": "Checkpoint121.lean#L90",
+    "group": "LM10",
+    "objects": [
+      "Certificates",
+      "Complexity",
+      "Faults"
+    ],
+    "module": "LM10",
+    "signature": "Checkpoint121.exactPrice (n k b : ℕ) (hk : 0 < k) (hn : k ≤ n) :\n  IsLeast {W | Checkpoint121.feasible n k b W} ((b + 1) * n + b * ((n - 1) / (2 ^ k - 1) + 1))",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1724,
+    "audit_output": "'Checkpoint121.exactPrice' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Checkpoint121.unitGap": {
+    "origin": "121/Checkpoint121",
+    "description": "Checkpoint121.lean#L104",
+    "group": "LM10",
+    "objects": [
+      "Certificates",
+      "Complexity",
+      "Faults"
+    ],
+    "module": "LM10",
+    "signature": "Checkpoint121.unitGap (n k b : ℕ) (hk : 0 < k) (hn : k ≤ n) (fits : n < 2 ^ k) :\n  IsLeast {W | Checkpoint121.feasible n k b W} ((b + 1) * n + b)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "line": 1727,
+    "audit_output": "'Checkpoint121.unitGap' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  }
+}
